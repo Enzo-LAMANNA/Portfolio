@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:09:01.567804+00:00",
+  "updated_at": "2026-11-28T19:46:30.337373+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,50 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-272728",
+      "title": "SAP : des pirates ciblent son code source sur GitHub avec l'aide de l'IA",
+      "description": "SAP confirme un incident de sécurité informatique. Selon Der Spiegel, les attaquants ont ciblé les dépôts GitHub de l'éditeur allemand en dérobant des jetons d'authentification d'employés, probablement via une IA agentique. À ce stade, aucune donnée commerciale client ne semble compromise.",
+      "link": "https://www.zdnet.fr/actualites/sap-des-pirates-ciblent-son-code-source-sur-github-avec-laide-de-lia-508869.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-11-28T10:11:58+00:00",
+      "published_ts": 1795860718,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "SAP, un éditeur de logiciels allemand majeur, a récemment fait l'objet d'un incident de sécurité informatique ciblant ses dépôts GitHub. Pour comprendre, GitHub est une plateforme en ligne très utilisée par les développeurs pour stocker, partager et collaborer sur du code source, tandis qu'un jeton d'authentification fonctionne comme un mot de passe numérique temporaire permettant d'accéder à des systèmes informatiques sans avoir à retaper ses identifiants.",
+        "quoi": "Selon des informations rapportées par Der Spiegel et confirmées par SAP, des cybercriminels ont pris pour cible les dépôts GitHub de l'entreprise. Les attaquants sont parvenus à dérober des jetons d'authentification appartenant à des employés, un mode opératoire qui aurait été mené à bien en s'aidant d'une IA agentique, c'est-à-dire une intelligence artificielle capable d'agir de manière autonome pour accomplir des tâches complexes. Heureusement, à ce stade de l'incident, aucune donnée commerciale appartenant aux clients de SAP ne semble avoir été compromise.",
+        "pourquoi": "Cet incident met en scène l'éditeur allemand SAP d'un côté, dont les infrastructures de développement ont été visées, et des attaquants de l'autre, qui exploitent des technologies de pointe comme l'intelligence artificielle pour automatiser et optimiser leurs cyberattaques. La motivation derrière cette intrusion est stratégique et technique, puisque le vol de jetons d'authentification sur des plateformes de code source permet généralement de s'immiscer dans les processus de développement, de contourner les mesures de sécurité traditionnelles et de cibler la propriété intellectuelle des entreprises.",
+        "consequence": "Pour l'éditeur SAP, cet incident oblige les équipes de sécurité et les administrateurs systèmes à révoquer d'urgence les jetons compromis, à auditer l'accès aux dépôts GitHub et à renforcer la surveillance face à l'utilisation croissante d'intelligences artificielles malveillantes par les pirates. Du point de vue des clients, l'absence actuelle de compromission de leurs données commerciales évite une crise majeure, mais l'événement rappelle à l'ensemble de l'écosystème informatique la vulnérabilité des chaînes d'approvisionnement logicielles et la nécessité de protéger rigoureusement les accès des collaborateurs.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8440007",
+      "title": "Test CMF Speaker M de Nothing : une enceinte Bluetooth à 99 € qui surpasse Bose et Sony",
+      "description": "Les enceintes d'entrée de gamme CMF de Nothing prouvent qu'un système audio abordable n'est pas forcément ennuyeux ni limité.",
+      "link": "https://www.zdnet.fr/actualites/test-cmf-speaker-m-de-nothing-une-enceinte-bluetooth-a-99-e-qui-surpasse-bose-et-sony-508850.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-11-28T04:11:37+00:00",
+      "published_ts": 1795839097,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le marché de l'audio nomade est dominé par des technologies sans fil comme le Bluetooth, un protocole de communication radio court rayon permettant de relier des appareils entre eux. Les enceintes Bluetooth d'entrée de gamme peinent souvent à rivaliser avec les cadors du secteur comme Bose ou Sony en matière de qualité sonore.",
+        "quoi": "La marque Nothing a lancé l'enceinte CMF Speaker M, vendue au prix de 99 euros, qui parvient à surclasser des modèles concurrents de marques pourtant établies comme Bose et Sony. L'article met en avant qu'un positionnement tarifaire abordable ne rime plus nécessairement avec des limitations techniques ou un design ennuyeux.",
+        "pourquoi": "La marque Nothing cherche à se positionner stratégiquement sur le segment des appareils technologiques au design audacieux et au rapport qualité-prix agressif. Cette dynamique pousse les fabricants historiques à revoir leurs offres d'entrée de gamme pour faire face à une concurrence de plus en plus inventive.",
+        "consequence": "Pour les utilisateurs finaux, cette tendance se traduit par l'accès à de meilleures performances audio sans avoir à investir des sommes importantes dans du matériel haut de gamme. Pour les entreprises du secteur, cette percée de nouveaux acteurs oblige les géants traditionnels à innover plus rapidement pour conserver leurs parts de marché.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-390885",
       "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
@@ -2697,54 +2741,6 @@
         "quoi": "Un test en avant-première de la version 27.04 d'Ubuntu révèle des améliorations notables en termes de performances globales. L'utilisateur rapporte un gain de vitesse perceptible lors de l'utilisation quotidienne du système, suggérant des optimisations sous le capot avant la sortie officielle prévue en avril.",
         "pourquoi": "Canonical, l'éditeur derrière Ubuntu, travaille continuellement sur le développement de son système pour rester compétitif face aux autres environnements informatiques. Cette démarche vise à améliorer l'expérience utilisateur et l'efficacité du système, répondant ainsi aux attentes de la communauté des développeurs et des utilisateurs finaux.",
         "consequence": "Pour les utilisateurs finaux, cette mise à jour promet une interface plus réactive et une meilleure fluidité dans les tâches quotidiennes. Pour les administrateurs systèmes, ces optimisations pourraient se traduire par une gestion plus efficace des ressources matérielles sur les parcs informatiques utilisant cette distribution.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8718578",
-      "title": "NGINX2Root : deux failles critiques permettent de prendre le contrôle d’un serveur NGINX",
-      "description": "Failles NGINX : CVE-2026-123007 et CVE-2026-123633 permettent d'exécuter du code à distance via HTTP/2. Voici les versions à installer et comment vous protéger.",
-      "link": "https://www.it-connect.fr/nginx2root-failles-cve-2026-123007-rce/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Nginx",
-        "Vulnérabilité"
-      ],
-      "published_at": "2026-11-18T19:59:23+00:00",
-      "published_ts": 1795031963,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "NGINX est un logiciel serveur web extrêmement populaire, utilisé pour héberger des sites internet et gérer le trafic réseau. Cette actualité concerne le protocole HTTP/2, une version optimisée du langage utilisé par les navigateurs pour communiquer avec les serveurs, qui permet un chargement plus rapide des pages web.",
-        "quoi": "Deux vulnérabilités critiques, référencées sous les identifiants CVE-2026-123007 et CVE-2026-123633, ont été identifiées au sein du serveur NGINX. Ces failles permettent à un attaquant distant d'exécuter du code arbitraire sur le serveur en exploitant des faiblesses dans la gestion du protocole HTTP/2.",
-        "pourquoi": "Ces failles ont été découvertes dans le cadre de la recherche en cybersécurité, poussant les développeurs de NGINX à réagir rapidement pour protéger l'infrastructure mondiale. La criticité de ces vulnérabilités impose une intervention immédiate, car elles touchent le cœur même du serveur, rendant les systèmes vulnérables à des intrusions malveillantes.",
-        "consequence": "Pour les administrateurs systèmes, l'impact est majeur : ils doivent impérativement mettre à jour leurs instances NGINX vers les versions corrigées pour éviter une prise de contrôle totale du serveur. Pour les entreprises, ne pas appliquer ces correctifs expose leurs données et leurs services à un risque élevé de compromission, pouvant mener à des fuites d'informations ou à l'arrêt complet de leurs services en ligne.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6577503",
-      "title": "Windows Server 2028 : Microsoft durcit Server Core par défaut, pour plus de sécurité",
-      "description": "Avec Windows Server 2028, Server Core est durci dès l'installation (SMB, TLS, WinRM, RDP, etc.). Ce qui change et comment le gérer, voici ce qu'il faut savoir.",
-      "link": "https://www.it-connect.fr/windows-server-2028-server-core-durci-par-defaut/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Cybersécurité",
-        "Microsoft",
-        "Windows Server"
-      ],
-      "published_at": "2026-11-18T15:59:12+00:00",
-      "published_ts": 1795017552,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Microsoft prépare le lancement de Windows Server 2028, la prochaine version de son système d'exploitation destiné aux serveurs d'entreprise. Dans ce cadre, l'éditeur se concentre sur 'Server Core', une version allégée du système qui ne possède pas d'interface graphique pour réduire la surface d'attaque, et sur des protocoles critiques comme SMB (partage de fichiers), TLS (chiffrement des communications), WinRM (gestion à distance) et RDP (accès au bureau à distance).",
-        "quoi": "Avec Windows Server 2028, Microsoft a décidé de durcir la configuration par défaut de Server Core dès l'installation initiale. Cela signifie que les protocoles et services réseau essentiels, tels que SMB, TLS, WinRM et RDP, seront désormais configurés avec des paramètres de sécurité plus stricts et restrictifs dès la sortie de boîte.",
-        "pourquoi": "Cette initiative est portée par Microsoft dans une stratégie de sécurité 'Secure by Default', visant à réduire proactivement les risques d'intrusion. En durcissant ces protocoles dès l'installation, l'éditeur cherche à limiter les erreurs de configuration humaine et à protéger les infrastructures contre les vecteurs d'attaque courants qui exploitent des paramètres par défaut trop permissifs.",
-        "consequence": "Pour les administrateurs systèmes et réseaux, ce changement implique une phase d'adaptation nécessaire pour apprendre à gérer ces nouvelles configurations sécurisées lors du déploiement. Si cela renforce considérablement la posture de sécurité globale des entreprises, cela nécessite également une meilleure maîtrise technique pour éviter que ces restrictions par défaut ne bloquent des services légitimes au sein du réseau.",
         "generated_by": "gemini"
       }
     }
