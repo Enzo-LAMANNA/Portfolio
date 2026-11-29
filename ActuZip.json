@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:41:09.809804+00:00",
+  "updated_at": "2026-11-29T20:13:06.072892+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,30 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-8546978",
+      "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+      "description": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Azure",
+        "Cybersécurité",
+        "Microsoft"
+      ],
+      "published_at": "2026-11-29T13:15:25+00:00",
+      "published_ts": 1795958125,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Une faille de sécurité majeure a été découverte dans le service Azure API Management Classic de Microsoft, une passerelle informatique utilisée par les organisations pour gérer l'authentification et les accès à leurs API. Pour bien comprendre, une API est une interface logicielle permettant à des applications de communiquer entre elles, tandis que les secrets et clés d'API agissent comme des mots de passe numériques indispensables pour autoriser ces échanges de données.",
+        "quoi": "Microsoft a découvert le 18 novembre 2026 une vulnérabilité (référencée MZK9-GH0) dans les versions historiques d'Azure API Management et a déployé un correctif dès le lendemain pour bloquer son exploitation. Cependant, l'entreprise a reconnu que des tiers non autorisés avaient pu accéder à des secrets stockés avant le correctif, touchant notamment le célèbre service Have I Been Pwned et des entreprises norvégiennes du secteur de l'énergie comme Equinor et Skagerak.",
+        "pourquoi": "L'incident est survenu en raison d'une faille technique combinée à des configurations spécifiques jugées à risque, telles que l'absence d'intégration réseau recommandée ou le stockage direct des secrets dans APIM au lieu d'utiliser un coffre-fort numérique sécurisé comme Azure Key Vault. Des acteurs malveillants non identifiés ont activement profité de ces failles pour tenter de récupérer les secrets centralisés au sein de ces passerelles.",
+        "consequence": "Les impacts sont directs pour les administrateurs et les utilisateurs finaux : Troy Hunt, le fondateur de Have I Been Pwned, a dû alerter par e-mail tous ses abonnés disposant d'une clé API active pour les inciter à la vigilance. Les entreprises touchées doivent auditer leurs systèmes et renouveler leurs secrets compromis, tandis que les autorités nationales de sécurité, à l'instar de la NSM en Norvège, montent au créneau pour suivre de près ces cybermenaces ciblant des infrastructures énergétiques critiques.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-272728",
       "title": "SAP : des pirates ciblent son code source sur GitHub avec l'aide de l'IA",
@@ -2719,28 +2743,6 @@
         "quoi": "L'outil propose d'attribuer une valeur financière directe au travail effectué par les agents IA intégrés dans l'écosystème Microsoft 365. L'annonce souligne toutefois une distinction cruciale entre la valeur théorique estimée par l'algorithme et les économies réelles constatées sur le budget opérationnel de l'entreprise.",
         "pourquoi": "Microsoft cherche à légitimer l'investissement massif des entreprises dans ses solutions d'IA en rendant le retour sur investissement (ROI) plus tangible et mesurable. Cette démarche stratégique vise à rassurer les décideurs financiers sur la rentabilité des outils d'automatisation face à des coûts de licence souvent élevés.",
         "consequence": "Pour les entreprises, cette fonctionnalité pourrait simplifier le reporting financier, mais elle comporte un risque de biais si les estimations ne reflètent pas les gains de productivité réels. Les administrateurs et gestionnaires devront faire preuve de prudence en distinguant les gains théoriques calculés par l'outil des économies de coûts effectives, afin d'éviter une interprétation erronée de la performance réelle de l'IA.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7137088",
-      "title": "J'ai testé Ubuntu 27.04 avant sa sortie prévue en avril, et cette version va vous épater",
-      "description": "J'utilise Ubuntu 27.04 depuis quelque temps, et le gain de vitesse est perceptible. Voici les autres nouveautés à venir.",
-      "link": "https://www.zdnet.fr/actualites/jai-teste-ubuntu-27-04-avant-sa-sortie-prevue-en-avril-et-cette-version-va-vous-epater-508213.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-19T01:11:36+00:00",
-      "published_ts": 1795050696,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Ubuntu est une distribution Linux, un système d'exploitation open-source très utilisé dans le monde informatique pour sa stabilité et sa gratuité. La version 27.04 représente une future itération majeure de ce logiciel, conçue pour gérer les ressources matérielles d'un ordinateur et permettre l'exécution des applications.",
-        "quoi": "Un test en avant-première de la version 27.04 d'Ubuntu révèle des améliorations notables en termes de performances globales. L'utilisateur rapporte un gain de vitesse perceptible lors de l'utilisation quotidienne du système, suggérant des optimisations sous le capot avant la sortie officielle prévue en avril.",
-        "pourquoi": "Canonical, l'éditeur derrière Ubuntu, travaille continuellement sur le développement de son système pour rester compétitif face aux autres environnements informatiques. Cette démarche vise à améliorer l'expérience utilisateur et l'efficacité du système, répondant ainsi aux attentes de la communauté des développeurs et des utilisateurs finaux.",
-        "consequence": "Pour les utilisateurs finaux, cette mise à jour promet une interface plus réactive et une meilleure fluidité dans les tâches quotidiennes. Pour les administrateurs systèmes, ces optimisations pourraient se traduire par une gestion plus efficace des ressources matérielles sur les parcs informatiques utilisant cette distribution.",
         "generated_by": "gemini"
       }
     }
