@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:13:06.072892+00:00",
+  "updated_at": "2026-11-30T07:22:49.940294+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,77 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-8530654",
+      "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+      "description": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel.",
+      "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Supervision"
+      ],
+      "published_at": "2026-11-30T07:20:04+00:00",
+      "published_ts": 1796023204,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "L'actualité tourne autour de Cacti, une solution open source de supervision et de métrologie réseau. Pour bien comprendre, la supervision consiste à interroger des équipements comme des routeurs, switchs, pare-feu et serveurs via des protocoles comme SNMP pour collecter des mesures et les transformer en graphiques visuels.",
+        "quoi": "Une faille zero-day baptisée 4HTTP2SHELL a été découverte dans Cacti Core 1.2.31. Un exploit public permet à un utilisateur non authentifié d'exécuter des commandes sur le serveur à distance en exploitant le compte invité et un défaut de contrôle sur un paramètre de pagination.",
+        "pourquoi": "Un chercheur en sécurité a publié une preuve de concept sur GitHub le 26 novembre 2026 sans divulgation coordonnée préalable auprès de l'éditeur. Techniquement, l'absence de vérification sur la valeur de pagination entraîne une injection SQL stockée, exploitée ensuite par le poller qui récupère et exécute les commandes.",
+        "consequence": "En l'absence de correctif et d'identifiant CVE au moment de la découverte, les administrateurs systèmes font face à un risque critique d'exécution de code à distance. Des tentatives d'exploitation par des attaquants ont déjà été repérées, menaçant directement la sécurité des serveurs hébergeant l'outil de supervision.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6262512",
+      "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+      "description": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Vulnérabilité",
+        "Wordpress"
+      ],
+      "published_at": "2026-11-30T06:27:00+00:00",
+      "published_ts": 1796020020,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "L'actualité tourne autour de WP Rocket, une extension payante de mise en cache et d'optimisation des performances pour WordPress, éditée par la société lyonnaise WP Media et utilisée par plus de 5,6 millions de sites web. Le cache web consiste à stocker des versions statiques des pages pour accélérer le chargement d'un site et réduire la charge sur le serveur, un enjeu crucial pour le référencement et l'expérience utilisateur mesurée par les Core Web Vitals de Google.",
+        "quoi": "Une faille critique référencée CVE-2026-125812, dotée d'un score CVSS maximal de 9,8 sur 10, a été identifiée dans toutes les versions de WP Rocket antérieures à la 3.24.2. Cette vulnérabilité permet à un attaquant non authentifié, c'est-à-dire sans aucun compte ni privilège sur le site, de déposer puis d'exécuter du code PHP arbitraire directement sur le serveur web. Bien que des divergences existent entre experts sur les conditions exactes de configuration requises, le correctif est disponible depuis la version 3.24.2 et les premières attaques ont débuté le 25 novembre 2026.",
+        "pourquoi": "La vulnérabilité a été signalée le 4 novembre 2026 par le chercheur Vorelito via le programme de bug bounty de Patchstack, une plateforme de sécurité pour WordPress qui a publié un bulletin d'alerte le 23 novembre. L'éditeur WP Media a réagi en publiant un correctif dès le 19 novembre, mais la popularité massive de l'extension et l'utilisation fréquente des options d'optimisation par les administrateurs ont rapidement attiré des cybercriminels, entraînant des dizaines de milliers de tentatives de piratage bloquées par la télémétrie de Patchstack dès le lendemain des premières attaques.",
+        "consequence": "Les impacts potentiels sont majeurs pour les administrateurs systèmes et les entreprises, car l'exécution de code PHP non authentifié peut mener au compromis total du serveur web hébergeant le site WordPress. Les sites utilisant une version vulnérable de WP Rocket s'exposent à des infections massives et à des attaques automatisées activement menées depuis le 25 novembre 2026, ce qui oblige les équipes techniques à auditer d'urgence leurs parcs de sites web et à appliquer la mise à jour vers la version 3.24.2 ou supérieure.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-2758238",
+      "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+      "description": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel.",
+      "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Fuite de données",
+        "Gestionnaire de mots de passe"
+      ],
+      "published_at": "2026-11-30T06:02:58+00:00",
+      "published_ts": 1796018578,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Le gestionnaire de mots de passe pCloud Pass, développé par l'entreprise suisse pCloud initialement connue pour son stockage en ligne, a été visé par un incident de sécurité. Pour rappel, un gestionnaire de mots de passe est un outil informatique sécurisé qui centralise et chiffre l'ensemble des identifiants d'un utilisateur, tandis que la double authentification (2FA) est une mesure de sécurité exigeant deux preuves d'identité distinctes avant d'accéder à un compte.",
+        "quoi": "L'entreprise pCloud a confirmé sur Reddit qu'une cyberattaque ciblant pCloud Pass a eu lieu et a été rapidement contenue. L'attaque a permis aux individus malveillants d'obtenir un petit nombre d'adresses e-mail d'utilisateurs et de tenter des connexions, générant des notifications automatiques inhabituelles pointant vers un environnement de test et mentionnant un appareil suspect nommé 'pd' depuis le Luxembourg.",
+        "pourquoi": "Cette situation implique les équipes de pCloud ainsi que les utilisateurs du service de mots de passe, dont certains disposaient pourtant de la 2FA activée. L'incident interpelle la communauté et les experts en raison de zones d'ombre techniques troublantes, telles que des liens renvoyant vers un nom d'hôte de test interne et des notifications de connexions réussies émanant potentiellement de l'infrastructure même de l'éditeur.",
+        "consequence": "Pour les utilisateurs finaux, cet événement engendre de la confusion et de l'inquiétude face à des alertes contradictoires, des notifications reçues sans avoir ouvert le service et le contournement apparent de la double authentification. Du côté de l'entreprise et de ses administrateurs, cette fuite d'adresses e-mail et ces anomalies de sécurité exigent une investigation approfondie pour rétablir la confiance et sécuriser l'infrastructure de production face à de futures tentatives.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-8546978",
       "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
@@ -2677,72 +2748,6 @@
         "quoi": "Il s'agit d'une faille critique permettant l'exécution de code à distance (RCE). Ce type de vulnérabilité est particulièrement dangereux car il autorise un attaquant à prendre le contrôle d'un serveur en envoyant des commandes malveillantes à distance, sans avoir besoin d'un accès physique ou d'identifiants légitimes.",
         "pourquoi": "La découverte de cette faille impose une réaction immédiate des équipes de sécurité et des administrateurs systèmes pour protéger les infrastructures critiques. La vulnérabilité a été rendue publique pour alerter la communauté technique sur la nécessité de sécuriser les environnements Java contre des tentatives d'exploitation malveillantes.",
         "consequence": "Pour les administrateurs systèmes, l'impact immédiat est l'obligation de déployer des correctifs logiciels sur tous les serveurs utilisant OpenJDK pour colmater la brèche. Si ces mesures ne sont pas appliquées rapidement, les entreprises s'exposent à des risques majeurs de compromission de données, d'interruption de service ou d'intrusion profonde dans leurs systèmes d'information.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4911945",
-      "title": "Nouvelle vulnérabilité RCE sur PHP : les correctifs de sécurité attendus sur toutes les versions ce jour",
-      "description": "L'équipe de sécurité PHP déploie ce jeudi 19 novembre des correctifs pour l'ensemble des versions maintenues. Cette intervention traite une faille d'exécution de code à distance (RCE), accentuant la pression sur des directions informatiques encore aux prises avec les récentes attaques PHP2Shell.",
-      "link": "https://www.zdnet.fr/actualites/nouvelle-vulnerabilite-rce-sur-php-les-correctifs-de-securite-attendus-sur-toutes-les-versions-ce-jour-508230.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-11-19T04:11:16+00:00",
-      "published_ts": 1795061476,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Le langage PHP est un outil fondamental utilisé par une immense majorité de sites web pour générer du contenu dynamique. Une faille de type RCE (Remote Code Execution) est une vulnérabilité critique permettant à un attaquant de prendre le contrôle d'un serveur à distance en exécutant des commandes malveillantes, sans avoir besoin d'un accès physique ou d'identifiants légitimes.",
-        "quoi": "L'équipe de sécurité PHP a annoncé le déploiement de correctifs urgents ce jeudi 19 novembre pour toutes les versions du langage actuellement maintenues. Cette mise à jour vise spécifiquement à colmater une faille d'exécution de code à distance, une menace de haut niveau qui nécessite une intervention immédiate des administrateurs.",
-        "pourquoi": "Cette intervention est motivée par la nécessité de protéger l'écosystème web contre des menaces actives, alors que les équipes informatiques sont déjà sous tension suite aux récentes campagnes d'attaques nommées PHP2Shell. Les développeurs de PHP agissent ici de manière préventive pour éviter que cette nouvelle vulnérabilité ne soit exploitée massivement par des cybercriminels.",
-        "consequence": "Pour les administrateurs systèmes, cette situation impose une mise à jour immédiate de leurs infrastructures pour éviter toute compromission ou exécution de code arbitraire. Si ces correctifs ne sont pas appliqués rapidement, les entreprises s'exposent à des risques majeurs de vol de données, de détournement de serveurs ou d'interruption de service, aggravant ainsi la pression opérationnelle déjà forte liée aux menaces persistantes sur PHP.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-3538564",
-      "title": "Valorisé 3,5 milliards de dollars, Genesis AI déploie son robot industriel Eno",
-      "description": "La pépite franco-américaine annonce une série A de 500 millions de dollars. Cette opération propulse sa valorisation, et doit lui permettre d'accélérer la production d'Eno, un robot généraliste autonome, cible les lignes de production logistiques et manufacturières d'ici 2027.",
-      "link": "https://www.zdnet.fr/actualites/valorise-35-milliards-de-dollars-genesis-ai-deploie-son-robot-industriel-eno-508220.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-19T03:11:43+00:00",
-      "published_ts": 1795057903,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur de la robotique industrielle connaît une mutation majeure avec l'intégration de l'intelligence artificielle générative dans les machines autonomes. Genesis AI, une entreprise franco-américaine, se positionne sur ce marché en développant Eno, un robot généraliste capable d'effectuer des tâches variées sans programmation spécifique pour chaque mouvement, contrairement aux robots industriels traditionnels rigides.",
-        "quoi": "La société a officialisé une levée de fonds de série A atteignant 500 millions de dollars, portant sa valorisation globale à 3,5 milliards de dollars. Cet apport financier massif est destiné à industrialiser la production d'Eno, un robot autonome conçu pour optimiser les flux dans les secteurs de la logistique et de la manufacture d'ici 2027.",
-        "pourquoi": "Cette opération stratégique est portée par les investisseurs qui misent sur la convergence entre l'IA et la robotique physique pour pallier les besoins d'automatisation flexible. Genesis AI cherche ainsi à transformer les lignes de production en rendant ses robots capables de s'adapter dynamiquement aux changements de tâches, une nécessité économique pour accroître la productivité des entreprises face aux défis de la chaîne d'approvisionnement mondiale.",
-        "consequence": "Pour les entreprises du secteur manufacturier, cette avancée promet une réduction des coûts opérationnels et une plus grande agilité dans la gestion des stocks et de la production. À terme, l'arrivée d'Eno sur le marché pourrait redéfinir les standards de l'automatisation, obligeant les administrateurs systèmes et les responsables IT à intégrer des infrastructures capables de gérer une flotte de robots autonomes communiquant en temps réel au sein de leurs réseaux industriels.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-3014743",
-      "title": "Microsoft souhaite attribuer une valeur monétaire au travail de l'IA, mais peut-on se fier à ses calculs ?",
-      "description": "Avec Agent 365 Business Analytics, Microsoft pourrait redéfinir les dépenses des entreprises, mais il existe une différence fondamentale entre la valeur estimée et les économies réalisées.",
-      "link": "https://www.zdnet.fr/actualites/microsoft-souhaite-attribuer-une-valeur-monetaire-au-travail-de-lia-mais-peut-on-se-fier-a-ses-calculs-508146.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-19T02:11:26+00:00",
-      "published_ts": 1795054286,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Microsoft introduit Agent 365 Business Analytics, un outil conçu pour évaluer la valeur monétaire générée par l'intelligence artificielle au sein des entreprises. Dans ce contexte, l'IA désigne des systèmes capables d'automatiser des tâches complexes, tandis que l'analytique métier consiste à transformer des données brutes en indicateurs de performance pour aider à la prise de décision stratégique.",
-        "quoi": "L'outil propose d'attribuer une valeur financière directe au travail effectué par les agents IA intégrés dans l'écosystème Microsoft 365. L'annonce souligne toutefois une distinction cruciale entre la valeur théorique estimée par l'algorithme et les économies réelles constatées sur le budget opérationnel de l'entreprise.",
-        "pourquoi": "Microsoft cherche à légitimer l'investissement massif des entreprises dans ses solutions d'IA en rendant le retour sur investissement (ROI) plus tangible et mesurable. Cette démarche stratégique vise à rassurer les décideurs financiers sur la rentabilité des outils d'automatisation face à des coûts de licence souvent élevés.",
-        "consequence": "Pour les entreprises, cette fonctionnalité pourrait simplifier le reporting financier, mais elle comporte un risque de biais si les estimations ne reflètent pas les gains de productivité réels. Les administrateurs et gestionnaires devront faire preuve de prudence en distinguant les gains théoriques calculés par l'outil des économies de coûts effectives, afin d'éviter une interprétation erronée de la performance réelle de l'IA.",
         "generated_by": "gemini"
       }
     }
