@@ -2288,6 +2288,10 @@ article:hover { border-color: var(--color-border-strong); }
 }
 
 .download-button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
     text-align: center;
     margin-top: 22px;
 }
