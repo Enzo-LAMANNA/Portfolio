@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:50:01.955077+00:00",
+  "updated_at": "2026-12-03T06:45:43.930555+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,305 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-1452627",
+      "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
+      "description": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Malware",
+        "MFA"
+      ],
+      "published_at": "2026-12-03T05:32:00+00:00",
+      "published_ts": 1796275920,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne une campagne de cybercriminalité ayant sévi sur le Microsoft Store, la boutique officielle de téléchargement d'applications pour le système d'exploitation Windows. L'article mentionne plusieurs termes techniques qu'il est important de vulgariser : le 2FA (Double Facteur d'Authentification) et le TOTP sont des méthodes de sécurité qui génèrent des codes temporaires pour prouver son identité lors d'une connexion ; une porte dérobée (ou backdoor) est un accès secret laissé par un pirate pour s'immiscer incognito dans un ordinateur ; le SEO poisoning (empoisonnement du référencement) consiste à manipuler les moteurs de recherche pour faire apparaître des liens frauduleux en haut des résultats.",
+        "quoi": "Entre septembre et novembre 2026, quatre applications malveillantes et trojanisées ont été découvertes et retirées du Microsoft Store après y être restées plusieurs semaines. Trois d'entre elles prétendaient générer des codes 2FA en local (comme 2FA Code Engine, Velora Auth ou Vespera Auth) tandis que la quatrième proposait d'agrandir des images grâce à l'intelligence artificielle. Ces logiciels malveillants ont cumulé plusieurs centaines de téléchargements et utilisaient deux vagues distinctes de diffusion : la première via un installeur EXE classique téléchargeant un loader en Go, et la seconde via le format MSIX où les applications remplissaient réellement leur fonction légitime tout en cachant un comportement malveillant en arrière-plan.",
+        "pourquoi": "L'alerte a été déclenchée suite à un rapport publié sur GitHub par l'équipe Unit 42 de l'entreprise de cybersécurité Palo Alto Networks. Pour piéger leurs victimes, les attaquants ont exploité des techniques d'ingénierie sociale et de référencement, en achetant ou manipulant des publicités et des résultats de recherche pour que les internautes cherchant des outils légitimes atterrissent sur le Store officiel. Les pirates ont également su adapter leurs stratégies en changeant de format d'application (passant d'un EXE classique non re-signé par le Store à un format MSIX fonctionnel) pour contourner la vigilance et abuser de la confiance qu'accordent naturellement les utilisateurs à une plateforme officielle.",
+        "consequence": "Pour les utilisateurs finaux, cette faille de confiance s'est traduite par l'installation involontaire de portes dérobées sur leurs ordinateurs personnels ou professionnels, compromettant potentiellement leurs données et leurs comptes malgré l'apparence inoffensive des outils. Pour les administrateurs systèmes et réseaux, la présence de ces malwares sur un canal de confiance comme le Microsoft Store démontre que les environnements dits sécurisés ne suffisent plus à bloquer toutes les menaces et nécessite une vigilance accrue sur les postes clients. Enfin, pour l'éditeur Microsoft, ces incidents répétés (comme l'affaire Electron Bot en 2022) écornent l'image de sécurité de sa boutique d'applications et l'obligent à renforcer le filtrage et la validation des logiciels proposés.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-7177814",
+      "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+      "description": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait.",
+      "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cloud",
+        "Cyberattaque",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-02T20:27:58+00:00",
+      "published_ts": 1796243278,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Shadow est une entreprise française spécialisée dans la fourniture de PC dans le cloud, c'est-à-dire des ordinateurs hébergés à distance dans des centres de données et accessibles via Internet, souvent utilisés pour exécuter des jeux vidéo puissants sans posséder de matériel haut de gamme chez soi. L'entreprise propose également un service de stockage de fichiers nommé Shadow Drive, l'ensemble reposant sur une infrastructure mondiale répartie dans six centres de données situés en Europe et en Amérique du Nord.",
+        "quoi": "Depuis le dimanche 29 novembre 2026 au soir, l'ensemble des services de Shadow a été totalement coupé à la suite d'une cyberattaque majeure décrite par le CTO Yohann Prigent comme menée par des agents IA. Face à la vitesse et à l'ampleur inédites de cette offensive coordonnée, les équipes ont immédiatement placé toute l'infrastructure en état de confinement (lockdown) pour bloquer les assaillants, rendant impossible le démarrage des PC cloud et l'accès aux fichiers Shadow Drive pour les abonnés.",
+        "pourquoi": "Selon les déclarations de Yohann Prigent, les attaquants n'en voulaient pas aux données personnelles des utilisateurs mais cherchaient spécifiquement à exploiter et détourner la puissance de calcul des GPU (les processeurs graphiques) de l'infrastructure afin de miner de la cryptomonnaie. L'utilisation d'agents IA par les pirates s'explique par la nécessité de mener une attaque rapide, automatisée et d'une ampleur suffisante pour saturer ou contourner les défenses en place.",
+        "consequence": "Pour les utilisateurs finaux, cette coupure brutale s'est traduite par l'impossibilité d'utiliser leur PC cloud ou d'accéder à leurs fichiers depuis dimanche, bien qu'aucune donnée client n'ait été consultée, récupérée ou perdue selon l'entreprise. Pour les administrateurs et dirigeants de Shadow, cet incident a nécessité une mise en sécurité totale de l'infrastructure, entraînant une interruption prolongée du service afin de passer l'ensemble des serveurs au peigne fin et d'éviter tout risque de fuite de données.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-2711729",
+      "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+      "description": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée.",
+      "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "published_at": "2026-12-02T12:26:47+00:00",
+      "published_ts": 1796214407,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne une vulnérabilité critique de sécurité répertoriée sous l'identifiant CVE-2026-98232 et baptisée USB2Shell. Pour bien comprendre, le noyau Linux est le cœur du système d'exploitation, c'est-à-dire le programme principal qui gère le matériel et les logiciels, tandis que le compte root correspond au superutilisateur qui possède tous les droits de contrôle et de modification sur la machine.",
+        "quoi": "Il a été découvert qu'une simple clé USB piégée, exploitant une faille présente dans le noyau Linux à partir de la version 6.5, permet d'obtenir un accès root complet sur la machine cible. Cette compromission peut survenir même si l'ordinateur visé est préalablement verrouillé par son utilisateur.",
+        "pourquoi": "Cette faille met en lumière un risque majeur lié aux périphériques matériels non fiables connectés physiquement à une machine, affectant directement la communauté Linux, les administrateurs et les utilisateurs. La vulnérabilité exploite la manière dont le système gère certains équipements USB au niveau du noyau, transformant un simple accessoire en vecteur d'attaque redoutable.",
+        "consequence": "Pour les utilisateurs finaux et les entreprises, l'impact est critique puisque la sécurité physique de la machine est contournée, offrant un contrôle total à un attaquant en un temps minimal. Les administrateurs systèmes doivent redoubler de vigilance face aux risques d'insertion de clés USB non autorisées et appliquer rapidement les correctifs de sécurité fournis par la communauté Linux pour colmater cette brèche.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-4305589",
+      "title": "Capacités offensives de l’IA : une « augmentation significative » en cours, avertit l’homologue britannique de l’Anssi",
+      "description": "Le National Cyber Security Centre alerte sur un « changement majeur ». Pour les défenseurs, la réponse passe notamment par la chasse aux services exposés inutilement sur Internet.",
+      "link": "https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-02T12:12:35+00:00",
+      "published_ts": 1796213555,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Le National Cyber Security Centre (NCSC), qui est l'homologue britannique de l'Anssi (l'Agence nationale de la sécurité des systèmes d'information en France), joue un rôle essentiel de veille et de protection des infrastructures étatiques et privées. Dans le domaine de la cybersécurité, les capacités offensives désignent l'ensemble des techniques et outils informatiques utilisés pour mener des attaques, tandis que la surface d'attaque représente tous les points d'entrée potentiels par lesquels un pirate informatique peut tenter de s'introduire dans un réseau.",
+        "quoi": "Le National Cyber Security Centre alerte sur un changement majeur en cours, caractérisé par une augmentation significative des capacités offensives liées à l'intelligence artificielle. Face à cette évolution menaçante, l'organisme souligne que la réponse des défenseurs doit notamment s'articuler autour de la chasse aux services qui sont exposés inutilement sur Internet.",
+        "pourquoi": "Cette alerte est émise par les autorités régulatrices britanniques de la cybersécurité face à la démocratisation et à l'amélioration des outils d'intelligence artificielle, qui facilitent et renforcent les actions des attaquants. Les experts et les équipes de défense doivent réagir stratégiquement pour réduire la surface d'exposition numérique des organisations.",
+        "consequence": "Pour les administrateurs systèmes et réseaux ainsi que pour les entreprises, cette situation impose de durcir immédiatement la sécurité en traquant et en fermant tous les services superflus accessibles depuis Internet. En limitant ainsi les points d'entrée exploitables par des attaques désormais dopées à l'intelligence artificielle, les organisations réduisent drastiquement les risques de compromission pour l'ensemble de leurs infrastructures.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6454671",
+      "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+      "description": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait.",
+      "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Fuite de données"
+      ],
+      "published_at": "2026-12-02T08:54:00+00:00",
+      "published_ts": 1796201640,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne une fuite de données majeure touchant la chaîne franco-allemande ARTE, et plus particulièrement ses services annexes. Pour les lecteurs moins familiers avec le domaine, une fuite de données correspond à un incident de sécurité où des informations confidentielles sont dérobées et exposées au public, tandis que Have I Been Pwned est un outil de référence gratuit permettant de vérifier si son adresse e-mail a été compromise lors d'un piratage.",
+        "quoi": "Près de 577 000 adresses e-mail uniques ont été exposées à la suite d'une cyberattaque et ajoutées à la base de données de Have I Been Pwned le 2 décembre 2026. Parmi ces données, environ 20 % contiennent le nom de la personne rattachée, et la majorité provient de la plateforme Educ'ARTE comprenant des comptes d'enseignants et d'élèves, ainsi que des e-mails d'ARTE VOD et de la Médiathèque Numérique.",
+        "pourquoi": "L'affaire a débuté le 11 novembre 2026 lorsqu'un pirate a publié sur un forum cybercriminel un fichier revendiqué comme étant la base de données d'arte.tv, poussant ARTE à confirmer l'attaque après avoir été alerté le 12 novembre. Les attaquants ont ciblé ces services spécifiques car ils concentrent des données ciblées, même si ARTE a précisé qu'aucun mot de passe n'a été compromis et que la plateforme principale n'est pas touchée.",
+        "consequence": "Pour les utilisateurs finaux, dont les 18 000 comptes d'élèves concernés, la principale menace réside dans l'utilisation de ces informations pour des messages frauduleux hautement crédibles citant leur établissement ou leur classe. Pour les administrateurs et l'entreprise ARTE, cela se traduit par la nécessité d'informer les utilisateurs concernés par e-mail, de recommander la vérification sur Have I Been Pwned, et de faire face à un risque réputationnel malgré l'absence de fuite de mots de passe.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-3996743",
+      "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
+      "description": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel.",
+      "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Cloud",
+        "Open Source"
+      ],
+      "published_at": "2026-12-02T08:23:20+00:00",
+      "published_ts": 1796199800,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Cette actualité concerne Sync-in, un logiciel qui passe en version 2.7. Pour bien comprendre, un reverse proxy est un serveur intermédiaire qui sécurise et gère le trafic entrant vers un réseau, tandis que Cloudflare est un service web très populaire agissant notamment comme un tel bouclier protecteur et accélérateur de sites.",
+        "quoi": "L'éditeur a officiellement publié la version 2.7 de Sync-in, qui introduit un mécanisme d'envoi des gros fichiers par petits blocs successifs et apporte également la correction de trois failles de sécurité. Cette approche par découpage permet de contourner les restrictions de taille de fichiers imposées par les intermédiaires réseau.",
+        "pourquoi": "Cette mise à jour a été développée par l'équipe de Sync-in pour répondre à un problème technique majeur : les reverse proxies et Cloudflare bloquent généralement le transfert de fichiers trop volumineux d'un seul bloc en raison de limites de taille configurées. De plus, la correction des trois failles répond à un impératif de sécurité pour protéger l'outil contre d'éventuelles exploitations malveillantes.",
+        "consequence": "Pour les utilisateurs et les administrateurs systèmes, cette nouveauté évite les échecs de transferts frustrants lors de l'envoi de fichiers lourds à travers des architectures protégées par Cloudflare ou un reverse proxy. Pour l'éditeur, cela améliore la fiabilité globale du logiciel tout en renforçant la sécurité grâce aux correctifs de vulnérabilités.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-1678544",
+      "title": "Contrebande de puces IA : Jensen Huang avoue sous serment le détournement de GPU Nvidia vers la Chine",
+      "description": "Après onze heures d'audition à huis clos devant le Congrès américain, le PDG de Nvidia a reconnu que ses processeurs ont contourné l'embargo vers la Chine.",
+      "link": "https://www.zdnet.fr/actualites/contrebande-de-puces-ia-jensen-huang-avoue-sous-serment-le-detournement-de-gpu-nvidia-vers-la-chine-509148.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-02T08:12:49+00:00",
+      "published_ts": 1796199169,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le marché des technologies est actuellement soumis à des restrictions géopolitiques strictes, notamment un embargo américain visant à limiter l'accès de la Chine aux processeurs graphiques les plus avancés. Dans ce domaine, Nvidia est un acteur incontournable dont les puces spécialisées en intelligence artificielle, appelées GPU, sont devenues des composants stratégiques indispensables pour entraîner les modèles d'IA les plus puissants.",
+        "quoi": "Le PDG de Nvidia, Jensen Huang, a reconnu sous serment lors d'une longue audition à huis clos devant le Congrès américain que des processeurs de la marque ont réussi à contourner l'embargo pour aboutir en Chine. Cette révélation fait suite à onze heures d'interrogatoire serré mené par les régulateurs américains pour comprendre comment des flux de puces hautement stratégiques ont pu échapper aux interdictions commerciales.",
+        "pourquoi": "Cette situation implique principalement le fabricant Nvidia et les autorités réglementaires américaines du Congrès, soucieuses de protéger la suprématie technologique et sécuritaire des États-Unis face à la Chine. Les raisons de ce contournement sont avant tout économiques et stratégiques, la demande mondiale pour la puissance de calcul en intelligence artificielle étant si forte qu'elle favorise l'émergence de réseaux de contrebande complexes pour alimenter le marché chinois.",
+        "consequence": "Pour les entreprises et les régulateurs, cette aveu public risque d'entraîner un durcissement immédiat des contrôles à l'exportation et des sanctions administratives plus sévères pour Nvidia et ses intermédiaires. Les administrateurs systèmes et les professionnels de la chaîne d'approvisionnement technologique devront s'attendre à des vérifications de conformité beaucoup plus strictes, complexifiant l'acquisition et la gestion internationale du matériel informatique haute performance.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-9302924",
+      "title": "ZD Tech : Anthropic résout l'hypothèse de Riemann, ce que Claude prouve sur vos données",
+      "description": "Le mathématicien Levent Alpöge a percé le mystère vieux de 1859 grâce à l'IA Claude d'Anthropic et au logiciel Lean. Si ces 17 millions de lignes de code sécurisent la cryptographie bancaire, cette prouesse alarme déjà Alexandr Wang sur la perte de contrôle humain.",
+      "link": "https://www.zdnet.fr/actualites/zd-tech-anthropic-resout-lhypothese-de-riemann-ce-que-claude-prouve-sur-vos-donnees-508543.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-02T08:12:25+00:00",
+      "published_ts": 1796199145,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le mathématicien Levent Alpöge a résolu l'hypothèse de Riemann, un célèbre problème mathématique datant de 1859, en s'appuyant sur l'intelligence artificielle Claude développée par la société Anthropic et sur le logiciel de démonstration de théorèmes Lean. Pour les lecteurs moins techniques, Lean est un assistant de preuve formelle qui permet de vérifier mathématiquement la validité de lignes de code, tandis que la cryptographie bancaire désigne l'ensemble des techniques sécurisant les transactions financières en ligne.",
+        "quoi": "L'actualité réside dans la résolution effective d'une énigme mathématique historique grâce à l'utilisation combinée de l'IA Claude et de Lean, aboutissant à la production de 17 millions de lignes de code vérifiées. Cette prouesse technologique démontre la capacité des modèles de langage récents à résoudre des problèmes scientifiques d'une complexité extrême inaccessibles jusqu'alors par la seule force humaine à cette échelle.",
+        "pourquoi": "Cette percée implique des acteurs majeurs de la recherche mathématique et de l'intelligence artificielle, à l'instar d'Anthropic et du mathématicien Levent Alpöge, mais elle suscite également des réactions d'inquiétude de la part de figures du secteur comme Alexandr Wang. Les raisons de cette mise en avant sont à la fois stratégiques et sécuritaires, puisque la démonstration de telles théories touche directement aux fondements logiques qui sécurisent les protocoles de chiffrement modernes.",
+        "consequence": "Cette avancée majeure renforce considérablement la sécurité de la cryptographie bancaire en validant formellement des structures mathématiques complexes, ce qui rassure les administrateurs systèmes et les entreprises gérant des données sensibles. Toutefois, elle suscite une vive alarme quant à la perte de contrôle humain sur des systèmes d'IA de plus en plus autonomes, capables de dépasser les compétences cognitives humaines dans des domaines fondamentaux.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-5743022",
+      "title": "Google DeepMind dévoile CellGemma, une IA qui prédit la réaction des cellules aux médicaments",
+      "description": "Entraîné sur plus de 564 millions d’états cellulaires, le modèle ouvert de Google DeepMind simule l’effet d’un médicament ou d’une modification génétique sur les gènes d’une cellule. Il a repéré des molécules qui rendent des cellules de cancer de la thyroïde vulnérables aux CAR-T, en laboratoire.",
+      "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-cellgemma-une-ia-qui-predit-la-reaction-des-cellules-aux-medicaments-509089.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-02T08:12:16+00:00",
+      "published_ts": 1796199136,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Google DeepMind a dévoilé un nouveau modèle d'intelligence artificielle baptisé CellGemma, destiné à simuler les réactions cellulaires. Pour les lecteurs curieux, un état cellulaire correspond à l'image de l'activité biologique d'une cellule à un instant T, tandis que les thérapies CAR-T désignent une méthode d'immunothérapie avancée qui consiste à modifier génétiquement les propres cellules immunitaires du patient pour attaquer les cellules cancéreuses.",
+        "quoi": "Le modèle ouvert CellGemma a été entraîné sur plus de 564 millions d'états cellulaires pour simuler l'effet précis d'un médicament ou d'une modification génétique sur les gènes d'une cellule. En laboratoire, cet outil a déjà permis de repérer des molécules spécifiques capables de rendre des cellules de cancer de la thyroïde vulnérables aux traitements CAR-T.",
+        "pourquoi": "Cette initiative est portée par les chercheurs de Google DeepMind, qui cherchent à repousser les limites de l'intelligence artificielle appliquée aux sciences du vivant et à la santé. L'objectif stratégique est de s'appuyer sur la puissance de calcul et l'apprentissage automatique pour accélérer la découverte de traitements ciblés et comprendre plus rapidement les mécanismes biologiques complexes.",
+        "consequence": "Pour les chercheurs et les entreprises pharmaceutiques, cette avancée offre un nouvel outil puissant pour identifier plus rapidement des pistes thérapeutiques et tester virtuellement des hypothèses avant les essais cliniques. À terme, cela pourrait transformer la recherche médicale en réduisant les coûts et les délais de développement de médicaments, tout en ouvrant de nouvelles voies pour soigner des pathologies complexes comme certains cancers.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-7834489",
+      "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
+      "description": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés.",
+      "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Linux & Logiciels Libres",
+        "anssi",
+        "Deploiement",
+        "WAPT"
+      ],
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "published_ts": 1796198400,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Tranquil IT a publié une nouvelle version de sa solution, WAPT 2.7. Pour bien comprendre, WAPT est un outil de gestion et de déploiement de logiciels et de mises à jour sur les parcs informatiques, et cette mise à jour intègre des technologies comme le ProxyCache pour l'optimisation des flux, le RBAC pour la gestion des rôles et Entra ID pour l'authentification.",
+        "quoi": "Cette version 2.7 apporte plusieurs nouveautés majeures, à commencer par une console entièrement revue. Elle introduit également la prise en charge du contrôle d'accès basé sur les rôles, connu sous le sigle RBAC, une fonction de connexion avec Entra ID, ainsi qu'un système de ProxyCache.",
+        "pourquoi": "L'éditeur Tranquil IT fait évoluer sa solution pour répondre aux besoins croissants des administrateurs en matière de sécurité, de gestion des accès et d'optimisation de la bande passante sur les réseaux d'entreprise. L'intégration de technologies modernes comme Entra ID et le RBAC répond à des logiques stratégiques de sécurisation des environnements informatiques.",
+        "consequence": "Pour les administrateurs systèmes et réseaux, ces nouveautés facilitent la gestion des permissions et l'optimisation des déploiements grâce au ProxyCache, tout en modernisant l'authentification via Entra ID. Pour l'éditeur Tranquil IT, cela permet de renforcer la position de sa solution sur le marché des outils de gestion de parc face aux exigences de sécurité actuelles des entreprises.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-5869755",
+      "title": "L'offre gratuite « Pass Basic » de Proton répond à un besoin majeur des petites entreprises : le partage sécurisé des identifiants de connexion",
+      "description": "Cette nouvelle application est conçue pour les équipes de 30 personnes maximum et promet de rendre le partage sécurisé des mots de passe aussi simple que l'envoi d'un message sur Slack.",
+      "link": "https://www.zdnet.fr/actualites/loffre-gratuite-pass-basic-de-proton-repond-a-un-besoin-majeur-des-petites-entreprises-le-partage-securise-des-identifiants-de-connexion-509143.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-02T07:12:18+00:00",
+      "published_ts": 1796195538,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Le partage de mots de passe est une pratique courante mais risquée en entreprise, souvent réalisée via des canaux non sécurisés. Slack est un outil de messagerie instantanée professionnel très populaire utilisé pour la communication d'équipe.",
+        "quoi": "Proton lance une nouvelle offre gratuite baptisée Pass Basic, spécialement conçue pour les équipes allant jusqu'à 30 personnes. Cette application vise à simplifier le partage sécurisé des identifiants de connexion avec une ergonomie comparable à celle d'une messagerie.",
+        "pourquoi": "Cette initiative répond à un besoin majeur des petites entreprises qui manquent souvent d'outils adaptés et budgétés pour la gestion des accès. Proton cherche ainsi à positionner ses solutions de sécurité auprès des structures de taille modeste.",
+        "consequence": "Pour les petites entreprises et leurs équipes, cela permet de renforcer la sécurité des accès sans surcoût budgétaire ni complexité technique excessive. Les administrateurs disposent ainsi d'un moyen de centraliser et sécuriser les partages d'identifiants au sein de structures comptant jusqu'à 30 collaborateurs.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6020800",
+      "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+      "description": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "published_at": "2026-12-02T06:38:39+00:00",
+      "published_ts": 1796193519,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Une faille de sécurité critique baptisée NFS2ROOT et référencée CVE-2026-99362 a été découverte dans le noyau Linux. Pour bien comprendre, le noyau Linux est le cœur du système d'exploitation qui gère le matériel, tandis que le protocole NFS (Network File System) permet de partager des fichiers sur un réseau local ou distant de manière transparente, un peu comme un disque dur réseau. Les machines concernées exposent généralement ces partages sur le port réseau 2049, et la faille touche directement nfsd, le composant serveur intégré au noyau qui traite ces requêtes de fichiers.",
+        "quoi": "La vulnérabilité permet à un attaquant distant et non authentifié d'obtenir directement un accès root, c'est-à-dire les privilèges administrateurs complets sur la machine cible, simplement en parvenant à joindre le port 2049. Affectant les partages NFS en versions 4.1 et 4.2 qui sont souvent activés par défaut, elle est présente dans le code source depuis mars 2014 et la sortie de Linux 3.16. Le problème technique provient d'une mauvaise gestion du cache de réponses des sessions NFSv4.1, où un client malveillant peut manipuler la taille du cache pour corrompre le traitement des requêtes et tromper le serveur.",
+        "pourquoi": "Cette découverte est le fruit du travail de plusieurs acteurs : l'ANSSI via Jérémy Jean qui a proposé un correctif dès le mois d'août 2026, et la société OpenSec qui a identifié indépendamment le problème le 21 septembre à l'aide de son outil d'analyse automatisée Antara avant de rendre l'information publique. Techniquement, la faille existe depuis plus de douze ans parce que le mécanisme complexe de négociation de la taille du cache de réponses et le champ de tag libre n'avaient pas anticipé qu'un client puisse réduire cet espace au point de perturber l'encodage des données sans déclencher d'erreur.",
+        "consequence": "Les impacts de cette vulnérabilité au score CVSS maximal de 9,8 sur 10 sont colossaux pour les administrateurs systèmes et les entreprises qui utilisent des serveurs de fichiers, des NAS ou des nœuds de stockage Kubernetes sous Linux. N'importe quel attaquant sur le réseau peut potentiellement prendre le contrôle total des infrastructures exposées sans aucun mot de passe requis. Les équipes informatiques doivent donc auditer rapidement leurs configurations, restreindre l'accès au port NFS et appliquer les correctifs de sécurité fournis par les mainteneurs du noyau Linux pour contrer l'exploit.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-51666",
+      "title": "Quantique : Quandela passe le cap des 130 millions d'euros de levée de fonds",
+      "description": "La société Quandela annonce une levée de fonds de 130 millions d'euros, la troisième de la société. Cette annonce fait de Quandela la deuxième entreprise française d'informatique quantique à dépasser la barre des 100 millions d'investissement sur un seul tour de table, aux cotés de Pasqal.",
+      "link": "https://www.zdnet.fr/actualites/quantique-quandela-passe-le-cap-des-130-millions-deuros-de-levee-de-fonds-509123.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-02T04:12:44+00:00",
+      "published_ts": 1796184764,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Cette actualité concerne le domaine de l'informatique quantique, une technologie de rupture qui utilise les principes de la physique quantique pour traiter des données à des vitesses inaccessibles pour les ordinateurs classiques. L'entreprise française Quandela évolue dans ce secteur hautement stratégique aux côtés de concurrents comme Pasqal. Un tour de table désigne quant à lui une opération financière par laquelle une entreprise lève des fonds auprès d'investisseurs pour financer son développement.",
+        "quoi": "La société française Quandela a officialisé une levée de fonds majeure de 130 millions d'euros, ce qui constitue son troisième tour de table. Cette opération financière d'envergure permet à Quandela de devenir la deuxième entreprise en France spécialisée dans l'informatique quantique à franchir le cap symbolique des 100 millions d'euros d'investissement sur une seule et unique levée de fonds.",
+        "pourquoi": "Cette levée de fonds implique la société Quandela et ses investisseurs, motivés par les perspectives économiques et technologiques colossales qu'offre l'informatique quantique. Sur le plan stratégique et économique, il est vital pour les acteurs français et européens de sécuriser des financements massifs pour rivaliser avec les puissances mondiales et maintenir leur souveraineté technologique dans ce domaine d'avenir.",
+        "consequence": "Pour l'entreprise Quandela, ce capital de 130 millions d'euros offre les moyens financiers nécessaires pour accélérer sa R&D et industrialiser ses solutions quantiques. Pour l'écosystème tech français et les entreprises utilisatrices, cela confirme la maturité croissante de la filière nationale, plaçant la France aux côtés de Pasqal comme un acteur crédible et solidement financé sur la scène internationale de l'informatique quantique.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-9424582",
       "title": "Décès de Warren Buffett, d'Apple à Alphabet, l'empreinte tech d'un géant",
@@ -32,6 +331,28 @@
         "quoi": "L'article met en lumière l'empreinte technologique laissée par le milliardaire et transmet une méthode financière rigoureuse destinée aux dirigeants et aux décideurs IT. Cette approche consiste à cibler et à financer exclusivement des modèles économiques dont le fonctionnement est parfaitement lisible, à l'instar d'Apple ou des services cloud de Google.",
         "pourquoi": "Cette stratégie s'adresse directement aux décideurs informatiques et aux investisseurs pour contrer la complexité des marchés technologiques. Les acteurs impliqués, qu'il s'agisse des investisseurs ou des grandes entreprises du secteur, doivent s'appuyer sur cette vision économique pour sécuriser leurs choix stratégiques et évaluer la viabilité réelle des innovations numériques.",
         "consequence": "Pour les entreprises et les décideurs IT, l'application de cette méthode incite à privilégier la simplicité et la transparence des modèles d'affaires plutôt que de suivre des tendances technologiques opaques. Cela permet aux organisations d'optimiser leurs investissements informatiques et de consolider leurs choix stratégiques à long terme face aux géants du secteur.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-9990617",
+      "title": "Pourquoi j'ai abandonné mon gestionnaire de mots de passe dans le cloud au profit d'une application locale",
+      "description": "Pendant des années, j'ai utilisé des gestionnaires de mots de passe basés sur le cloud, comme Bitwarden, 1Password et LastPass. Grâce à ma nouvelle solution sur réseau local, je me sens plus en sécurité et j'ai davantage le contrôle.",
+      "link": "https://www.zdnet.fr/pratique/pourquoi-jai-abandonne-mon-gestionnaire-de-mots-de-passe-dans-le-cloud-au-profit-dune-application-locale-509074.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Informatique",
+        "Pratique"
+      ],
+      "published_at": "2026-12-02T01:12:06+00:00",
+      "published_ts": 1796173926,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le domaine de la gestion des accès et des mots de passe est au cœur de la sécurité informatique, car il centralise l'ensemble des clés d'accès numériques des utilisateurs. Un gestionnaire de mots de passe est un outil ou un logiciel qui stocke de manière chiffrée tous les sésames d'un utilisateur, tandis que le mode cloud désigne des solutions hébergées sur des serveurs distants gérés par des tiers, comme Bitwarden, 1Password ou LastPass.",
+        "quoi": "Un utilisateur de longue date de solutions cloud (Bitwarden, 1Password, LastPass) a décidé d'abandonner ces gestionnaires de mots de passe distants pour migrer vers une application fonctionnant exclusivement en local sur son propre réseau. Ce changement radical de méthode de stockage vise à reprendre le contrôle total de ses données d'authentification sensibles hors des infrastructures tierces.",
+        "pourquoi": "Cette décision illustre une tendance observée chez certains utilisateurs et techniciens soucieux de leur vie privée, qui préfèrent s'affranchir de la dépendance envers les éditeurs tiers gérant le cloud. Les motivations reposent sur la recherche d'un niveau de sécurité perçu comme supérieur et sur le désir de conserver une souveraineté absolue sur ses propres informations sans passer par des serveurs extérieurs.",
+        "consequence": "Pour l'utilisateur final, ce choix apporte un sentiment accru de contrôle et de sécurité personnelle, mais il transfère l'entière responsabilité des sauvegardes et de la maintenance sur ses propres épaules, sans l'assistance automatique d'un éditeur cloud. Pour les entreprises et les administrateurs systèmes, le stockage local pose la question de l'accessibilité multiplateforme et de la gestion centralisée des accès, qui restent souvent plus complexes à mettre en œuvre que les solutions cloud proposées par des acteurs spécialisés.",
         "generated_by": "gemini"
       }
     },
@@ -2435,322 +2756,6 @@
         "quoi": "Le projet Leonida tente de recompiler et de faire tourner sous Windows la version Xbox du jeu GTA 6 qui avait préalablement fuité et été diffusée par le groupe Cyberleek. À l'heure actuelle, malgré ces efforts de recompilation par la communauté, le jeu ne parvient toujours pas à démarrer.",
         "pourquoi": "Cette initiative est menée par la communauté des développeurs open source et des passionnés gravitant autour de la scène underground du jeu vidéo. La motivation principale technique et stratégique est de réussir l'exploit de faire fonctionner une version console sur PC en contournant les verrous matériels et logiciels habituels, profitant ainsi de la fuite initiale des données par Cyberleek.",
         "consequence": "Pour les éditeurs de jeux, ces fuites et tentatives de rétro-ingénierie représentent un risque majeur pour la propriété intellectuelle et le contrôle de la distribution. Pour les utilisateurs et la communauté, cela illustre l'ingéniosité mais aussi les limites techniques actuelles, le jeu ne démarrant pas, tout en rappelant les fragilités en matière de sécurité et de fuite de données en amont d'une sortie officielle.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8169913",
-      "title": "Black Friday Week : Mac mini M6, AirPods Pro 3, Alienware 15… le top des offres sur Amazon",
-      "description": "Black Friday Week sur Amazon : Mac mini M6 à 889 €, Alienware 15 à 969 €, AirPods Pro 3 à 188 €... Voici les bons plans du lundi 23 novembre 2026.",
-      "link": "https://www.it-connect.fr/bon-plan-black-friday-week-amazon-2026/",
-      "source": "IT-Connect",
-      "category": "Matériel",
-      "tags": [
-        "Bons Plans",
-        "Black Friday",
-        "Bon plan",
-        "Hardware"
-      ],
-      "published_at": "2026-11-23T09:17:30+00:00",
-      "published_ts": 1795425450,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "La période du Black Friday, un événement commercial mondial d'origine américaine, marque le lancement des promotions de fin d'année. Dans le secteur technologique, cela concerne le matériel informatique comme les ordinateurs (Mac mini, Alienware) et les périphériques audio (AirPods), qui sont des équipements essentiels pour le travail quotidien ou le divertissement numérique.",
-        "quoi": "L'article recense les offres promotionnelles disponibles sur la plateforme Amazon pour la journée du 23 novembre 2026. Les produits mis en avant incluent le Mac mini équipé de la puce M6 à 889 €, le PC portable Alienware 15 à 969 € et les écouteurs AirPods Pro 3 proposés au tarif de 188 €.",
-        "pourquoi": "Amazon orchestre cette opération commerciale pour stimuler les ventes et vider les stocks avant la fin de l'année fiscale. Les constructeurs comme Apple et Dell (via sa marque Alienware) profitent de cette dynamique pour accroître leur part de marché et rendre leurs dernières générations de matériel plus accessibles au grand public.",
-        "consequence": "Pour les utilisateurs finaux, cette période représente une opportunité économique pour acquérir du matériel performant à un coût réduit. Pour les entreprises et les techniciens IT, ces promotions permettent de renouveler le parc informatique ou les équipements de bureau avec des machines plus récentes et potentiellement plus économes en énergie, tout en optimisant les budgets d'investissement technologique.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6808333",
-      "title": "TikTok renforce la protection des adolescents et la transparence sur les contenus IA",
-      "description": "TikTok a repensé le tableau de bord Family Pairing et introduit un détecteur de contenus créés avec son IA.",
-      "link": "https://www.zdnet.fr/actualites/tiktok-renforce-la-protection-des-adolescents-et-la-transparence-sur-les-contenus-ia-508399.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-23T09:11:56+00:00",
-      "published_ts": 1795425116,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "TikTok, la plateforme de partage de vidéos courtes, fait évoluer ses outils de contrôle parental et de gestion des contenus. Le 'Family Pairing' est une fonctionnalité permettant aux parents de lier leur compte à celui de leur enfant pour superviser les paramètres de sécurité, tandis que l'IA désigne ici les outils d'intelligence artificielle générative capables de créer des images ou des vidéos réalistes mais artificielles.",
-        "quoi": "La plateforme a procédé à une refonte de son tableau de bord Family Pairing pour améliorer l'expérience utilisateur et la gestion des restrictions. Parallèlement, TikTok a intégré un nouveau système de détection automatique pour identifier et étiqueter les contenus générés par ses propres outils d'intelligence artificielle.",
-        "pourquoi": "Cette initiative répond à une pression croissante des régulateurs et de la société civile concernant la protection des mineurs en ligne et la prolifération des contenus trompeurs. TikTok cherche ainsi à renforcer sa transparence opérationnelle et à offrir aux parents des outils plus intuitifs pour encadrer l'activité numérique des adolescents face aux risques liés aux contenus synthétiques.",
-        "consequence": "Pour les utilisateurs, cela se traduit par une meilleure visibilité sur la nature des vidéos visionnées et un contrôle parental plus efficace. Pour l'éditeur, cette mise à jour permet de se conformer aux exigences de sécurité numérique tout en limitant les risques de désinformation liés aux contenus générés par IA, renforçant ainsi la confiance globale envers la plateforme.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6131802",
-      "title": "J’ai testé ARTEX, ce framework offensif IA redouté par le FBI",
-      "description": "ARTEX, framework de pentest autonome dopé à l'IA, fait l'objet d'une alerte du FBI. Fonctionnement, chronologie, test en lab et mesures de protection.",
-      "link": "https://www.it-connect.fr/artex-framework-offensif-ia-cest-quoi/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Red Team",
-        "Cybersécurité",
-        "IA"
-      ],
-      "published_at": "2026-11-23T08:24:44+00:00",
-      "published_ts": 1795422284,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Le site IT-Connect a publié un article concernant ARTEX, un framework de pentest autonome dopé à l'intelligence artificielle. Le pentest, ou test d'intrusion, consiste à simuler des cyberattaques de manière éthique pour évaluer la sécurité d'un système informatique, tandis qu'un framework est un ensemble d'outils et de structures logistiques permettant de mener à bien ces missions.",
-        "quoi": "L'actualité tourne autour d'une alerte émise par le FBI concernant ce framework ARTEX. L'article détaille son fonctionnement, sa chronologie, les résultats d'un test réalisé en laboratoire ainsi que des mesures de protection adaptées pour faire face à cet outil.",
-        "pourquoi": "Cet engouement et cette mise en garde s'expliquent par l'implication d'autorités de régulation comme le FBI, qui s'inquiètent de l'automatisation et de l'accessibilité croissantes des techniques offensives permises par l'intelligence artificielle. Les acteurs de la sécurité suivent de près ces innovations car elles modifient la balance des risques en cybercriminalité.",
-        "consequence": "Pour les administrateurs systèmes, réseaux et les entreprises, cette menace impose de revoir la posture de défense face à des attaques potentiellement automatisées et plus rapides, rendant indispensables les tests en lab mentionnés. Les équipes doivent ainsi intégrer ces nouvelles dimensions dans leurs stratégies de protection pour anticiper le comportement de ces intelligences artificielles offensives.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1914413",
-      "title": "ZD Tech : L'IA du fisc scrute vos comptes Vinted et LinkedIn",
-      "description": "L'administration fiscale croise désormais vos données avec celles des banques et des plateformes comme LinkedIn. Si l'intelligence artificielle cible 60% des contrôles, les inspecteurs humains restent indispensables pour débusquer la grande fraude.",
-      "link": "https://www.zdnet.fr/actualites/zd-tech-lia-du-fisc-scrute-vos-comptes-vinted-et-linkedin-507405.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-23T08:11:23+00:00",
-      "published_ts": 1795421483,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "L'administration fiscale française modernise ses méthodes de contrôle en intégrant des technologies avancées. Pour comprendre, l'intelligence artificielle (IA) désigne ici des programmes informatiques capables d'analyser automatiquement de massifs volumes de données pour y détecter des anomalies, tandis que le croisement de données consiste à assembler des informations provenant de sources différentes, comme les banques ou les réseaux sociaux, pour obtenir un profil complet.",
-        "quoi": "L'administration fiscale utilise désormais des outils d'intelligence artificielle pour croiser les données financières des citoyens avec celles issues de plateformes en ligne, telles que les comptes Vinted ou le réseau professionnel LinkedIn. Concrètement, cette technologie est aujourd'hui mobilisée pour cibler pas moins de 60% des contrôles fiscaux, même si l'analyse finale et la détection de la grande fraude reposent toujours sur l'expertise d'inspecteurs humains.",
-        "pourquoi": "Cette démarche est impulsée par l'administration fiscale elle-même, qui cherche à s'adapter à la digitalisation des échanges économiques et à l'essor du commerce en ligne entre particuliers. L'objectif stratégique et économique est d'optimiser l'efficacité des vérifications en automatisant le tri des dossiers grâce à l'IA, tout en s'appuyant sur les compétences d'enquêteurs humains pour identifier les cas de fraude les plus complexes.",
-        "consequence": "Pour les utilisateurs finaux et les vendeurs en ligne, cette surveillance accrue implique une traçabilité totale de leurs activités et revenus sur des plateformes comme Vinted ou LinkedIn, réduisant considérablement la marge de manœuvre en cas de non-déclaration. Pour l'administration fiscale et ses agents, cela représente un changement méthodologique majeur, l'IA servant de filtre d'orientation tandis que l'humain garde la responsabilité décisionnelle face à des stratagèmes frauduleux de plus en plus sophistiqués.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9871039",
-      "title": "Amazon négocierait l’acquisition de Decart, spécialiste de l’efficacité des modèles d’IA",
-      "description": "Amazon est en négociations avancées pour racheter cette start-up d’IA fondée en 2023, sur la base d’environ 7,5 milliards de dollars. Ses logiciels aident les modèles à mieux exploiter les puces, ce qui servirait AWS face à Nvidia.",
-      "link": "https://www.zdnet.fr/actualites/amazon-negocierait-lacquisition-de-decart-specialiste-de-lefficacite-des-modeles-dia-508396.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-23T08:11:12+00:00",
-      "published_ts": 1795421472,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur de l'intelligence artificielle (IA) est en pleine effervescence, poussé par le besoin croissant de puissance de calcul. AWS, la branche cloud d'Amazon, fournit les serveurs et l'infrastructure nécessaires pour faire tourner ces modèles complexes, tandis que Nvidia domine actuellement le marché des puces spécialisées (GPU) indispensables à l'entraînement et à l'exécution de ces systèmes.",
-        "quoi": "Amazon est entré en négociations avancées pour acquérir la start-up Decart, fondée en 2023, pour un montant estimé à 7,5 milliards de dollars. La technologie de Decart se concentre sur l'optimisation logicielle, permettant aux modèles d'IA d'exploiter plus efficacement les capacités matérielles des puces de calcul.",
-        "pourquoi": "Cette acquisition stratégique vise à renforcer la position d'AWS face à la domination de Nvidia sur le marché du matériel pour l'IA. En intégrant les logiciels de Decart, Amazon cherche à améliorer la performance et l'efficacité énergétique de ses infrastructures cloud, réduisant ainsi sa dépendance technologique et offrant une alternative plus compétitive à ses clients.",
-        "consequence": "Pour les entreprises utilisant AWS, cette intégration pourrait se traduire par une meilleure performance des modèles d'IA et une optimisation des coûts d'exploitation liés aux ressources de calcul. À plus long terme, cela pourrait rééquilibrer le rapport de force dans l'industrie de l'IA en favorisant des solutions logicielles capables de maximiser le rendement du matériel existant.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2702594",
-      "title": "Specops lance une API pour vérifier l’identité des utilisateurs dans vos outils : chatbots IA, ITSM, etc.",
-      "description": "Specops lance l'API Specops Authentication : vérifiez l'identité d'un utilisateur depuis un chatbot IA ou ServiceNow avant toute action sensible.",
-      "link": "https://www.it-connect.fr/api-specops-authentication/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "IA"
-      ],
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "published_ts": 1795420800,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Dans un environnement professionnel où les outils d'automatisation comme les chatbots IA et les plateformes ITSM (IT Service Management, comme ServiceNow) sont omniprésents, la vérification de l'identité est cruciale. Ces outils permettent de gérer des demandes informatiques ou d'exécuter des tâches automatisées, mais ils deviennent des vecteurs d'attaque si l'identité de l'utilisateur n'est pas rigoureusement confirmée avant une action sensible.",
-        "quoi": "L'éditeur Specops a lancé une nouvelle API nommée Specops Authentication. Cette interface de programmation permet d'intégrer des mécanismes de vérification d'identité robustes directement au sein d'applications tierces, telles que des chatbots basés sur l'intelligence artificielle ou des outils de gestion de services informatiques.",
-        "pourquoi": "Specops répond à un besoin croissant de sécurité dans les flux de travail automatisés où l'usurpation d'identité peut entraîner des conséquences graves. En fournissant cette API, l'éditeur permet aux entreprises de s'assurer que l'utilisateur qui interagit avec un système automatisé est bien celui qu'il prétend être, renforçant ainsi la confiance dans les processus d'automatisation.",
-        "consequence": "Pour les administrateurs systèmes, cela signifie une meilleure sécurisation des processus automatisés sans complexifier l'expérience utilisateur. Pour les entreprises, cela réduit les risques de compromission liés à des actions non autorisées effectuées via des outils de support ou d'IA, tout en garantissant une conformité accrue lors de la réalisation d'opérations sensibles.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-3687777",
-      "title": "GL.iNet : des pirates ont exploité le cloud GoodCloud pour infecter des routeurs et des KVM",
-      "description": "GL.iNet confirme qu'une faille de son cloud GoodCloud a servi à installer un malware sur des routeurs et des KVM. Voici ce qu'il faut savoir.",
-      "link": "https://www.it-connect.fr/gl-inet-goodcloud-routeurs-kvm-malware/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cloud",
-        "Cybersécurité",
-        "Malware"
-      ],
-      "published_at": "2026-11-23T07:49:13+00:00",
-      "published_ts": 1795420153,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "L'entreprise GL.iNet, spécialisée dans le matériel réseau, propose un service de gestion à distance nommé GoodCloud. Un routeur est un équipement qui dirige le trafic sur un réseau informatique, tandis qu'un KVM est un dispositif permettant de contrôler plusieurs machines avec un seul écran, un clavier et une souris.",
-        "quoi": "GL.iNet a officiellement confirmé qu'une faille de sécurité présente au sein de sa plateforme cloud GoodCloud a été activement exploitée par des pirates informatiques. Cette vulnérabilité a permis aux attaquants d'installer un programme malvelant, appelé malware, directement sur des routeurs et des KVM connectés.",
-        "pourquoi": "Les attaquants ont profité d'une faille dans l'infrastructure cloud de l'éditeur GL.iNet pour compromettre les équipements de ses clients. Ce type de cyberattaque cible souvent les services centralisés pour atteindre un grand nombre d'appareils connectés en exploitant les faiblesses techniques des systèmes.",
-        "consequence": "Pour les utilisateurs finaux et les administrateurs réseaux, cette compromission représente un risque critique puisque les routeurs et les KVM sont des points d'accès névralgiques pour la sécurité des infrastructures. L'éditeur GL.iNet doit faire face à un impact sur sa réputation et à l'urgence de corriger cette faille pour sécuriser à nouveau son écosystème cloud.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8050159",
-      "title": "Le CHU de la Guadeloupe visé par une attaque par rançongiciel",
-      "description": "L’établissement de santé a activé son « Plan blanc » pour faire face à ce piratage informatique.",
-      "link": "https://www.zdnet.fr/actualites/le-chu-de-la-guadeloupe-vise-par-une-attaque-par-rancongiciel-508447.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-11-23T07:11:26+00:00",
-      "published_ts": 1795417886,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Le secteur de la santé fait face à une recrudescence d'incidents informatiques majeurs touchant les infrastructures critiques. Un rançongiciel, ou ransomware en anglais, est un logiciel malveillant qui chiffre les données d'un système informatique et exige une rançon en échange de la clé de déchiffrement.",
-        "quoi": "Le CHU de la Guadeloupe a été la cible d'une cyberattaque par rançongiciel. Suite à cette intrusion et pour faire face à la situation d'urgence, l'établissement de santé a immédiatement activé son « Plan blanc », un dispositif d'organisation de crise permettant de mobiliser les soignants et de réorganiser les activités médicales.",
-        "pourquoi": "Les établissements de santé sont des cibles privilégiées pour les cybercriminels en raison de la criticité des données médicales qu'ils hébergent et de la nécessité absolue d'assurer la continuité des soins, ce qui pousse parfois les organisations à céder aux demandes des attaquants pour retrouver un accès rapide à leurs systèmes.",
-        "consequence": "Cette attaque perturbe l'organisation interne de l'hôpital et la prise en charge des patients, obligeant les administrateurs systèmes et réseaux à isoler les machines compromises pour contenir la propagation. Pour les équipes médicales, cela se traduit par un retour temporaire à des procédures manuelles ou dégradées en attendant la sécurisation complète du réseau.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8916765",
-      "title": "L'IA peut-elle aider à planifier des attentats terroristes ? Les États-Unis ont testé ChatGPT, Claude, Gemini et Grok pour le savoir",
-      "description": "Les chercheurs ont tenté de contourner les mécanismes de protection de l'IA pour générer des plans d'attaque terroriste. Les résultats mettent en évidence des failles de sécurité préoccupantes et soulèvent des questions quant à la prévention des utilisations abusives.",
-      "link": "https://www.zdnet.fr/actualites/lia-peut-elle-aider-a-planifier-des-attentats-terroristes-les-etats-unis-ont-teste-chatgpt-claude-gemini-et-grok-pour-le-savoir-508439.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-23T07:11:13+00:00",
-      "published_ts": 1795417873,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Cette actualité s'inscrit dans le domaine de l'intelligence artificielle générative et de la sécurité des grands modèles de langage, communément appelés LLM. Les LLM sont des intelligences artificielles entraînées sur de vastes volumes de texte pour comprendre et générer un langage naturel semblable à celui d'un humain, à l'instar des assistants ChatGPT, Claude, Gemini et Grok mentionnés ici.",
-        "quoi": "Des chercheurs ont mené des tests en tentant délibérément de contourner les mécanismes de protection et de sécurité intégrés dans les modèles ChatGPT, Claude, Gemini et Grok. L'objectif de cette expérimentation était de pousser ces intelligences artificielles à générer des plans d'attaque terroriste, mettant ainsi en lumière des failles de sécurité préoccupantes.",
-        "pourquoi": "Cette démarche a été initiée par des chercheurs afin d'évaluer la robustesse des barrières de sécurité mises en place par les éditeurs de ces technologies. Ces tests étaient stratégiquement nécessaires pour identifier les vulnérabilités permettant de détourner les IA de leur usage prévu et de soulever des questions cruciales quant à la prévention des utilisations abusives à des fins malveillantes.",
-        "consequence": "Ces découvertes révèlent des failles de sécurité préoccupantes qui interpellent directement les éditeurs de ces solutions quant à l'efficacité de leurs mécanismes de protection. Pour les administrateurs, les régulateurs et les concepteurs de systèmes, cela souligne l'urgence absolue de renforcer les garde-fous pour empêcher que des outils technologiques ne soient exploités pour planifier des actes terroristes.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8835667",
-      "title": "4 Etats rejoignent le centre français pour l’IA de défense",
-      "description": "Allemagne, Italie, Pologne et Suède s’alignent sur la France et son projet de création d’un centre international pour l’IA de défense, l’ICAID. Installé à Rennes. Le centre doit en principe entrer en service à l’été 2027.",
-      "link": "https://www.zdnet.fr/actualites/4-etats-rejoignent-le-centre-francais-pour-lia-de-defense-508427.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-23T04:11:55+00:00",
-      "published_ts": 1795407115,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Cette actualité aborde le domaine de la géopolitique de la défense et des technologies de pointe, en s'intéressant à l'intelligence artificielle (IA), qui désigne l'ensemble des technologies permettant à des machines de simuler l'intelligence humaine pour accomplir des tâches complexes. Le projet s'articule autour de l'ICAID, acronyme désignant un centre international pour l'IA de défense, dont l'objectif est de regrouper les efforts technologiques et militaires de plusieurs nations européennes.",
-        "quoi": "Quatre pays européens, à savoir l'Allemagne, l'Italie, la Pologne et la Suède, ont officiellement décidé de se joindre à la France pour participer à la création de l'ICAID. Ce nouveau centre international dédié à l'intelligence artificielle appliquée à la défense sera implanté à Rennes. Selon le calendrier prévisionnel, cette structure collaborative doit entrer en service à l'horizon de l'été 2027.",
-        "pourquoi": "Cette initiative rassemble la France et quatre nations partenaires qui choisissent d'unir leurs forces pour des raisons stratégiques et technologiques majeures. Face aux défis sécuritaires contemporains et à la nécessité de souveraineté numérique, ce regroupement permet de mutualiser les expertises en matière d'intelligence artificielle militaire et de renforcer la coopération technologique au sein de l'Europe.",
-        "consequence": "À terme, l'entrée en service de ce centre à l'été 2027 aura un impact direct sur les acteurs de la défense, les entreprises technologiques et les chercheurs impliqués dans ces programmes conjoints. Pour les gouvernements et les institutions de ces cinq pays, l'ICAID facilitera le développement d'outils de défense innovants et favorisera l'harmonisation des standards technologiques entre les nations participantes.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2830504",
-      "title": "Nvidia réintègre Jensen Huang, l'action bondit de plus de 30 %",
-      "description": "Le conseil d'administration de Nvidia a voté à l'unanimité le retour de Jensen Huang au poste de CEO. Ce retour aux manettes est validé par les autorités américaines, propulse le titre en bourse.",
-      "link": "https://www.zdnet.fr/actualites/nvidia-reintegre-jensen-huang-laction-bondit-de-27-508435.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-23T04:11:29+00:00",
-      "published_ts": 1795407089,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Cette actualité concerne Nvidia, une entreprise technologique majeure mondialement reconnue pour ses cartes graphiques et ses processeurs dédiés à l'intelligence artificielle. Un CEO, ou directeur général en français, est le dirigeant principal d'une entreprise qui définit la stratégie globale et prend les décisions clés.",
-        "quoi": "Le conseil d'administration de Nvidia a voté à l'unanimité pour réintégrer Jensen Huang au poste de CEO. Ce retour aux commandes a également été officiellement validé par les autorités américaines.",
-        "pourquoi": "Le conseil d'administration et les régulateurs américains ont soutenu ce choix stratégique pour assurer la continuité et la stabilité du leadership de l'entreprise. Jensen Huang incarne la vision et la direction historique qui ont fait de Nvidia un géant technologique incontournable.",
-        "consequence": "Cette décision a immédiatement propulsé le titre de l'entreprise en bourse avec un bond de plus de 30 %. Pour les investisseurs et les marchés financiers, ce retour est perçu comme un signal fort de confiance et de pérennité pour l'avenir stratégique de Nvidia.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1272765",
-      "title": "Cybersécurité et IA : après sa traversée du désert, la nouvelle vie de Mark Karpelès",
-      "description": "Autrefois à la tête de Mt.Gox, le célèbre geek français qui vit au Japon a refait récemment parler de lui en disséquant des implants suspects dans des matériels Ledger.",
-      "link": "https://www.zdnet.fr/actualites/cybersecurite-et-ia-apres-sa-traversee-du-desert-la-nouvelle-vie-de-mark-karpeles-507622.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-11-23T04:11:22+00:00",
-      "published_ts": 1795407082,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Mark Karpelès, figure historique de l'écosystème crypto ayant dirigé la plateforme Mt.Gox, est revenu sur le devant de la scène technologique. Il s'est penché sur la sécurité des portefeuilles matériels (hardware wallets) de la marque Ledger, qui sont des dispositifs physiques conçus pour stocker les clés privées des cryptomonnaies hors ligne afin de les protéger contre les piratages informatiques.",
-        "quoi": "L'expert a procédé à une analyse technique approfondie de matériels Ledger, mettant en lumière la présence d'implants suspects au sein de ces composants. Cette dissection matérielle vise à identifier des vulnérabilités physiques ou des modifications non autorisées qui pourraient compromettre l'intégrité du dispositif de stockage sécurisé.",
-        "pourquoi": "Cette démarche est motivée par une volonté de transparence et de vérification de la chaîne d'approvisionnement des outils de sécurité. En tant qu'acteur influent, Karpelès cherche à tester la robustesse réelle des solutions de Ledger face à des attaques sophistiquées, poussant ainsi l'éditeur à justifier la fiabilité de ses processus de fabrication et de protection contre les intrusions physiques.",
-        "consequence": "Pour les utilisateurs finaux, cette découverte souligne l'importance de la vigilance quant à la provenance de leur matériel de stockage. Pour Ledger, cela impose une nécessité de communication accrue sur la sécurité de ses composants, tandis que pour les administrateurs et experts en cybersécurité, cela rappelle que la sécurité matérielle reste un vecteur d'attaque critique nécessitant des audits rigoureux et constants.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6711672",
-      "title": "Votre PC est-il capable de faire tourner GTA VI ? Voici la configuration minimale requise en termes de mémoire vive, de carte graphique et de processeur",
-      "description": "La date de sortie de GTA VI sur PC n'a pas encore été confirmée, mais selon certaines informations, elle serait prévue pour début 2027. Voici la configuration minimale estimée pour vous aider à vous préparer",
-      "link": "https://www.zdnet.fr/actualites/votre-pc-est-il-capable-de-faire-tourner-gta-vi-voici-la-configuration-minimale-requise-en-termes-de-memoire-vive-de-carte-graphique-et-de-processeur-508426.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-11-23T03:11:14+00:00",
-      "published_ts": 1795403474,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur du jeu vidéo et de la haute technologie s'intéresse de près aux performances matérielles nécessaires pour faire tourner les futurs blockbusters. La mémoire vive ou RAM correspond à la mémoire à court terme que le processeur utilise pour stocker les données des applications en cours d'exécution, tandis que la carte graphique gère l'affichage des images et que le processeur sert de cerveau central de l'ordinateur.",
-        "quoi": "Bien que la date de sortie officielle de GTA VI sur PC n'ait pas encore été confirmée, des informations estiment une possible sortie pour début 2027. Ces rumeurs s'accompagnent de estimations concernant la configuration minimale requise pour préparer les joueurs à faire tourner le titre.",
-        "pourquoi": "Ces anticipations et estimations proviennent des observateurs et de la communauté face à l'attente monumentale générée par l'éditeur du jeu. Les raisons techniques reposent sur l'évolution constante des exigences graphiques et de traitement de données des jeux modernes, qui poussent les constructeurs et les joueurs à anticiper les capacités matérielles nécessaires.",
-        "consequence": "Pour les utilisateurs finaux et les passionnés d'informatique, ces estimations permettent d'anticiper de potentiels investissements financiers dans du nouveau matériel, comme l'achat d'une carte graphique ou l'augmentation de la mémoire vive. Pour les éditeurs et l'industrie, cela alimente l'écosystème médiatique et prépare le marché du hardware à l'arrivée d'un titre très exigeant.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6714171",
-      "title": "Sysinternals : Autoruns arrive sur Linux et Process Explorer sur macOS",
-      "description": "Vous utilisez Autoruns sous Windows ? L'outil Sysinternals a désormais une version Linux, et Process Explorer débarque sur macOS. Voici ce qu'il faut retenir.",
-      "link": "https://www.it-connect.fr/sysinternals-autoruns-linux-process-explorer-macos/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Linux",
-        "macOS",
-        "Microsoft"
-      ],
-      "published_at": "2026-11-21T12:00:00+00:00",
-      "published_ts": 1795262400,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "La suite Sysinternals est un ensemble d'outils de diagnostic et de dépannage système très populaires sous Windows, développés par Microsoft. Ces utilitaires permettent aux administrateurs de visualiser en temps réel les processus en cours, les fichiers ouverts ou les programmes qui se lancent automatiquement au démarrage de la machine.",
-        "quoi": "Microsoft a officiellement étendu la disponibilité de deux outils emblématiques de la suite Sysinternals vers d'autres systèmes d'exploitation. Autoruns, qui permet de lister et gérer les programmes s'exécutant automatiquement, est désormais disponible pour Linux, tandis que Process Explorer, l'outil avancé de gestion des processus, est maintenant porté sur macOS.",
-        "pourquoi": "Cette initiative de Microsoft s'inscrit dans une stratégie d'ouverture visant à offrir aux administrateurs système des outils familiers et puissants, quel que soit l'environnement de travail. En proposant ces utilitaires sur Linux et macOS, l'éditeur répond à une demande croissante de la communauté technique pour une gestion unifiée et efficace des parcs informatiques hétérogènes.",
-        "consequence": "Pour les administrateurs système et les experts en cybersécurité, cela signifie une meilleure capacité d'investigation et de maintenance sur des systèmes non-Windows avec des outils éprouvés. Les utilisateurs finaux et les entreprises bénéficient ainsi d'une standardisation des méthodes de diagnostic, facilitant la détection d'anomalies ou de logiciels malveillants sur l'ensemble de leur infrastructure.",
         "generated_by": "gemini"
       }
     }
