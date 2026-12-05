@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:57:56.606866+00:00",
+  "updated_at": "2026-12-05T20:09:49.298555+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,29 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-6687051",
+      "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+      "description": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir.",
+      "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "published_ts": 1796454000,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Cette actualité concerne le système d'exploitation Windows 11 de Microsoft, et plus particulièrement son Explorateur de fichiers, l'outil central qui permet aux utilisateurs de naviguer dans leurs dossiers et documents. Pour vulgariser, l'Explorateur de fichiers fait office de gestionnaire visuel pour tout ce qui est stocké sur l'ordinateur ou dans les espaces connectés en ligne.",
+        "quoi": "Microsoft a communiqué officiellement sur les raisons pour lesquelles l'Explorateur de fichiers de Windows 11 se fige ou souffre de lenteurs. L'éditeur de logiciels annonce avoir d'ores et déjà éliminé environ 80 % des causes identifiées à l'origine de ces blocages agaçants pour les utilisateurs.",
+        "pourquoi": "L'entreprise Microsoft est directement impliquée en tant que concepteur et éditeur du système d'exploitation Windows 11. Sur le plan technique, ces ralentissements et gels de l'interface sont principalement attribués à des vérifications réseau en arrière-plan ainsi qu'à des interactions avec le service de stockage en ligne OneDrive, ce qui surcharge l'Explorateur lors de son utilisation.",
+        "consequence": "Pour les utilisateurs finaux, cette communication et les correctifs sous-entendent une nette amélioration du confort de navigation et une diminution significative des gels intempestifs de l'interface. Du côté des administrateurs systèmes et des entreprises, cela réduit les sollicitations de support technique liées aux performances de Windows 11, permettant ainsi à Microsoft de stabiliser son écosystème logiciel face aux critiques sur la réactivité de son OS.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-4356392",
       "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
@@ -2726,30 +2749,6 @@
         "quoi": "Arm a officialisé la prolongation du contrat de son directeur général, Rene Haas, jusqu'en 2033. Cette annonce s'accompagne de sa nomination au poste de vice-président de SoftBank Group, alors qu'il était également cité parmi les successeurs potentiels de Jensen Huang à la tête de Nvidia.",
         "pourquoi": "Cette décision stratégique est portée par SoftBank Group, l'actionnaire majoritaire d'Arm, qui souhaite visiblement sécuriser la vision et le leadership de Rene Haas à la tête de l'entreprise sur le long terme. Elle permet également de fixer sa position au sein de l'écosystème dirigeant alors que son profil attire l'attention de grands acteurs du marché comme Nvidia.",
         "consequence": "Pour les entreprises et les marchés financiers, cette stabilité managériale à long terme garantit la continuité de la feuille de route technologique d'Arm dans le secteur des architectures processeurs. Pour les administrateurs systèmes et les utilisateurs finaux, cela assure une vision pérenne dans le développement des puces, renforçant la position d'Arm face à ses concurrents et consolidant ses liens étroits avec SoftBank.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7940210",
-      "title": "Black Friday 2026 chez UGREEN : notre sélection de chargeurs, batteries et NAS en promotion",
-      "description": "Black Friday UGREEN : chargeurs Nexode, batterie externe, traceurs, webcam et NAS en promotion. Notre sélection des meilleures offres jusqu'au 30 novembre.",
-      "link": "https://www.it-connect.fr/black-friday-2026-chez-ugreen-notre-selection-de-chargeurs-batteries-et-nas-en-promotion/",
-      "source": "IT-Connect",
-      "category": "Matériel",
-      "tags": [
-        "Bons Plans",
-        "Black Friday",
-        "Bon plan",
-        "Hardware"
-      ],
-      "published_at": "2026-11-24T08:55:00+00:00",
-      "published_ts": 1795510500,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Dans le cadre de l'événement commercial du Black Friday 2026 qui se déroule jusqu'au 30 novembre, la marque UGREEN propose une série de promotions sur son matériel informatique et nomade. Pour bien comprendre cette actualité, il faut intégrer plusieurs termes techniques : les chargeurs GaN utilisent le nitrure de gallium pour offrir plus de puissance dans un format plus compact que le silicium traditionnel ; les protocoles PD 3.0, PPS et QC désignent des normes de charge rapide pour alimenter efficacement smartphones et ordinateurs ; enfin, un NAS est un serveur de stockage réseau permettant de centraliser ses données sans passer par un abonnement cloud payant, tout en pouvant héberger des machines virtuelles et des conteneurs Docker pour virtualiser des applications.",
-        "quoi": "L'article d'IT-Connect présente une sélection détaillée des meilleures offres de matériel UGREEN en promotion incluant des chargeurs Nexode de différentes puissances, une batterie externe de voyage de 505 g, des traceurs compatibles avec les réseaux de géolocalisation Find My et Find Hub, une webcam Plug-and-Play ainsi que des boîtiers NAS pour la sauvegarde et le multimédia. Les caractéristiques de ces équipements sont mises en avant, comme la capacité du chargeur à alimenter rapidement un MacBook ou la puissance des NAS adaptée aux conteneurs Docker et au transcodage.",
-        "pourquoi": "Cette initiative commerciale est lancée par le fabricant UGREEN pour dynamiser ses ventes à l'occasion du Black Friday, une période stratégique où les consommateurs et les professionnels recherchent des équipements technologiques à prix réduits. Le site spécialisé IT-Connect relaie ces bons plans pour guider sa communauté d'étudiants, de techniciens et de lecteurs curieux vers du matériel testé et validé, facilitant ainsi leur choix d'achat en toute transparence grâce à des repères précis sur les prix pratiqués au cours des trente derniers jours.",
-        "consequence": "Pour les utilisateurs finaux et les passionnés d'informatique, ces promotions constituent une opportunité économique d'acquérir du matériel performant pour le télétravail, les voyages ou la gestion de données personnelles à la maison. Pour les administrateurs et techniciens IT, ce type de matériel compact et polyvalent, comme les NAS capables de faire tourner des conteneurs Docker, représente des solutions d'appoint ou de laboratoire intéressantes. Toutefois, il convient pour les acheteurs de rester vigilants face aux variations de prix et de durée des offres constatées sur les plateformes marchandes comme Amazon.",
         "generated_by": "gemini"
       }
     }
