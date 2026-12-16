@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:57:25.668946+00:00",
+  "updated_at": "2026-12-16T23:53:51.320865+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,53 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-2206188",
+      "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+      "description": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF.",
+      "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Développeur",
+        "Open Source"
+      ],
+      "published_at": "2026-12-16T17:49:00+00:00",
+      "published_ts": 1797443340,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le format Markdown est un langage de balisage léger très utilisé en informatique pour rédiger du texte brut facilement lisible, tandis que le format PDF, créé par Adobe, est la référence incontournable pour figer la mise en page d'un document quel que soit l'appareil. L'actualité concerne l'émergence d'un nouveau format open source, c'est-à-dire dont le code source est accessible à tous et modifiable par la communauté.",
+        "quoi": "L'annonce porte sur le lancement de Portable Markdown (PMD), un nouveau format open source qui fusionne les caractéristiques du texte éditable et celles d'une mise en page fixe similaire à un fichier PDF. Ce format intègre également ses propres polices de caractères pour garantir un affichage totalement identique, peu importe l'environnement de lecture.",
+        "pourquoi": "Cette initiative est portée par la communauté open source et les partisans des formats ouverts qui cherchent à s'affranchir des contraintes des standards propriétaires et fermés. Les créateurs de ce format répondent au besoin d'allier la flexibilité de modification du texte brut à la rigueur visuelle d'un document prêt à être imprimé ou partagé officiellement.",
+        "consequence": "Pour les utilisateurs finaux et les entreprises, ce format offre une alternative intéressante pour collaborer sur des documents texte tout en conservant une mise en page stricte. Les administrateurs systèmes et les développeurs devront surveiller l'adoption potentielle de ce nouveau standard open source dans les flux de travail documentaires et les outils bureautiques.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8541081",
+      "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+      "description": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait.",
+      "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Linux",
+        "Open Source",
+        "Virtualbox"
+      ],
+      "published_at": "2026-12-16T16:57:00+00:00",
+      "published_ts": 1797440220,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "VirtualBox est un hyperviseur, c'est-à-dire un logiciel de virtualisation très populaire développé par Oracle, qui permet d'exécuter plusieurs systèmes d'exploitation virtuels (des machines virtuelles) sur une même machine physique. Cet outil est largement utilisé par les étudiants, les techniciens IT et les administrateurs systèmes pour tester des configurations ou des environnements de test en toute sécurité.",
+        "quoi": "L'article met en lumière un ralentissement drastique du développement du logiciel. Depuis octobre 2026, un seul développeur intègre encore du code dans VirtualBox et deux membres historiques de l'équipe auraient quitté l'entreprise Oracle.",
+        "pourquoi": "L'éditeur Oracle semble réduire ses efforts sur ce projet, ce qui interroge la communauté quant à l'avenir et à la pérennité de l'hyperviseur face à la concurrence d'autres solutions de virtualisation sur le marché.",
+        "consequence": "Pour les utilisateurs finaux et les entreprises, cette situation fait planer le doute sur la maintenance future, les correctifs de sécurité et l'ajout de compatibilités avec les futurs systèmes d'exploitation, obligeant peut-être les administrateurs à envisager des alternatives.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-3763593",
       "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
@@ -170,6 +217,28 @@
         "quoi": "Lyria 4 permet aux utilisateurs de transformer une simple mélodie fredonnée en un morceau de musique complet d'une durée de cinq minutes. Contrairement aux outils classiques qui génèrent un résultat final figé, cette technologie est conçue pour offrir une base de travail flexible que l'utilisateur peut retravailler et modifier à sa guise.",
         "pourquoi": "Google cherche à positionner ses outils d'IA non plus comme des générateurs automatiques de contenu fini, mais comme des assistants créatifs pour les musiciens. Cette approche stratégique vise à intégrer l'IA dans le processus de production artistique, en transformant le résultat généré en un matériau brut modulable plutôt qu'en un produit prêt à l'emploi.",
         "consequence": "Pour les créateurs et les utilisateurs, cette évolution offre une nouvelle manière d'aborder la composition musicale en abaissant les barrières techniques à la création. Pour l'industrie musicale et les éditeurs, cela soulève des questions sur l'usage des outils d'IA dans les flux de travail professionnels et sur la manière dont ces technologies redéfinissent la collaboration entre l'humain et la machine.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-4322809",
+      "title": "Framework exploit_agent : l'autopsie de Stormshield démystifie l'attaque IA 100 % autonome",
+      "description": "L'équipe Cyber Threat Intelligence de Stormshield a analysé 2 Go de données brutes issues d'un serveur d'attaque piloté par IA. Si près de 60 % des 67 000 sessions ciblaient des domaines français, l'agent n'a généré que dix failles exploitables sans intervention humaine.",
+      "link": "https://www.zdnet.fr/actualites/framework-exploit_agent-lautopsie-de-stormshield-demystifie-lattaque-ia-100-autonome-510363.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-16T07:12:58+00:00",
+      "published_ts": 1797405178,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "L'actualité tourne autour de l'analyse par l'équipe Cyber Threat Intelligence de l'entreprise Stormshield de données issues d'un serveur d'attaque piloté par une intelligence artificielle. Pour les lecteurs curieux, le terme Cyber Threat Intelligence désigne l'activité qui consiste à collecter, analyser et diffuser des informations sur les menaces informatiques pour mieux s'en protéger, tandis qu'un serveur d'attaque piloté par IA est un système automatisé utilisant des algorithmes intelligents pour lancer des cyberattaques sans intervention humaine constante.",
+        "quoi": "L'analyse de 2 Go de données brutes provenant de ce serveur d'attaque a permis de décortiquer le fonctionnement d'un framework nommé exploit_agent. Les résultats montrent que sur un total de 67 000 sessions enregistrées, près de 60 % ciblaient spécifiquement des domaines français, mettant en lumière une orientation géographique marquée de la menace. Cependant, malgré ce volume massif de tentatives, l'agent intelligent n'est parvenu à générer que dix failles véritablement exploitables de manière totalement autonome.",
+        "pourquoi": "Cette démarche d'investigation a été menée par les experts en renseignement sur les menaces de l'éditeur de sécurité Stormshield afin de démystifier la réalité des attaques menées par l'intelligence artificielle. Les chercheurs ont voulu comprendre le niveau réel de dangerosité et l'autonomie opérationnelle de ces nouveaux outils d'attaque afin d'aider la communauté de la cybersécurité à dépasser le simple effet de mode ou la peur irrationnelle de l'IA.",
+        "consequence": "Sur le plan concret, ces découvertes rassurent en partie les administrateurs systèmes et les entreprises en démontrant que l'autonomie des IA d'attaque reste encore limitée, avec un rendement final faible de dix failles exploitables sur des dizaines de milliers de tentatives. Néanmoins, pour les éditeurs de solutions de sécurité et les équipes informatiques, cela confirme que les attaques automatisées à grande échelle existent et ciblent massivement les infrastructures françaises, imposant de maintenir une vigilance accrue et des défenses robustes.",
         "generated_by": "gemini"
       }
     },
@@ -2668,77 +2737,6 @@
         "quoi": "Les négociations visant à rapprocher les sociétés Tesla et SpaceX ont été officiellement rompues, faisant s'effondrer le projet d'intégration d'Elon Musk. Ce rapprochement stratégique abandonné aurait dû donner naissance à un géant industriel et technologique d'une valeur estimée à environ 3 500 milliards de dollars. Les discussions ont achoppé sur la définition des conditions de l'accord, et plus particulièrement sur la valeur attribuée à chacune des entités.",
         "pourquoi": "L'échec de ce projet s'explique par l'incapacité d'Elon Musk et des instances dirigeantes des deux entreprises à s'entendre sur les modalités financières de l'opération. L'évaluation économique respective de Tesla et de SpaceX est restée le principal point de blocage stratégique entre les parties prenantes. Face à cette absence de consensus sur les termes de la transaction, Tesla a pris la décision de dissoudre le comité spécial qui avait été mis en place spécifiquement pour piloter ces négociations.",
         "consequence": "Sur le plan financier, la conséquence immédiate pour Tesla a été la chute de son cours en Bourse à la suite de l'annonce de l'échec des discussions. Pour les investisseurs et le marché, cette rupture met un terme définitif à la création d'un groupe unifié pesant 3 500 milliards de dollars. Pour les équipes et la gouvernance des deux entreprises, l'abandon du projet et la dissolution du comité spécial impliquent que Tesla et SpaceX poursuivront leurs activités de manière totalement indépendante.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1809328",
-      "title": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
-      "description": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source.",
-      "link": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Self-Hosting & Open Source",
-        "Nextcloud",
-        "Open Source"
-      ],
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "published_ts": 1796716800,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Les services de stockage grand public comme Google Drive, Dropbox ou OneDrive sont très répandus, mais ils posent des problèmes de souveraineté des données et de respect du RGPD face à des réglementations comme le Cloud Act américain. Pour y remédier, ce guide présente l'auto-hébergement de Nextcloud, une solution collaborative open source créée en 2016 issue d'un fork d'ownCloud. L'installation s'appuie sur Docker et Docker Compose, des outils de conteneurisation qui permettent d'empaqueter et d'exécuter des applications isolées (avec leur base de données ou leur cache) facilement sur un serveur ou une machine virtuelle.",
-        "quoi": "Il s'agit d'un tutoriel pas à pas publié par Mickael Dorigny le 8 décembre 2026, expliquant comment déployer manuellement une stack Nextcloud avec Docker. Au lieu d'utiliser l'image officielle All-in-One (AIO) recommandée par l'éditeur Nextcloud GmbH pour aller vite, le guide enseigne l'utilisation du fichier docker-compose.yml et de l'image communautaire. Cela permet de comprendre le démarrage des conteneurs, le lien avec la base de données, la configuration initiale via l'interface web (compte administrateur, tâches planifiées), ainsi que la gestion des mises à jour et sauvegardes. L'article mentionne aussi la version stable du moment (Hub 35.0.3) et l'alternative française Sync-in.",
-        "pourquoi": "Ce tutoriel répond au besoin d'indépendance technologique et de confidentialité des données face aux géants du Cloud sous législation étrangère. La communauté d'utilisateurs et les administrateurs recherchent un moyen d'héberger eux-mêmes leurs documents, calendriers, contacts, visioconférences (Nextcloud Talk) ou outils bureautiques. Le choix de construire la stack Docker à la main plutôt que d'utiliser l'image clé en main AIO répond à une volonté pédagogique et technique : maîtriser chaque composant applicatif, comprendre l'infrastructure sous-jacente et pouvoir personnaliser le système selon ses besoins.",
-        "consequence": "Pour les administrateurs systèmes et techniciens IT, cette méthode offre une meilleure compréhension des briques logicielles et une flexibilité totale lors du déploiement sur une VM ou un serveur dédié. Pour les entreprises et les utilisateurs finaux soucieux de leur vie privée, cela permet de s'affranchir des services Cloud américains et de garantir la conformité RGPD en conservant la maîtrise complète de leurs données. Enfin, la gestion directe de la stack exige des administrateurs une vigilance continue pour appliquer les tâches planifiées, gérer les sauvegardes et maintenir la plateforme à jour parmi les versions majeures supportées.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4525439",
-      "title": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
-      "description": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender.",
-      "link": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Entreprise",
-        "IA",
-        "intune",
-        "Microsoft"
-      ],
-      "published_at": "2026-12-08T06:00:00+00:00",
-      "published_ts": 1796709600,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Lors de sa conférence annuelle Microsoft Ignite 2026 organisée à San Francisco, l'éditeur a dévoilé sa stratégie pour encadrer les agents d'intelligence artificielle (IA) qui s'exécutent directement sur les postes de travail Windows. Dans le monde informatique, un agent IA local (comme Claude Code ou GitHub Copilot CLI) est un programme capable d'exécuter des tâches de manière autonome sur un ordinateur, telles que la manipulation de fichiers ou l'accès au réseau. Pour répondre à cet enjeu, Microsoft s'appuie sur plusieurs outils majeurs de son écosystème : Intune (sa plateforme de gestion centralisée des équipements), Defender (sa solution de sécurité et d'antivirus) ainsi que de nouvelles briques dédiées comme Agent 365, Entra Agent ID et les Microsoft Execution Containers (MXC).",
-        "quoi": "Microsoft a présenté un cadre complet articulé autour de l'identification, de l'isolation et de la surveillance des agents IA sur Windows. Sur le plan des fonctionnalités, Copilot va pouvoir interagir en langage naturel avec l'environnement local des Copilot+ PC pour rechercher, déplacer, copier ou renommer des fichiers. De plus, Copilot pourra analyser en lecture seule les données de diagnostic de Windows afin de proposer des solutions face à des lenteurs ou des erreurs, tout en prenant en compte le contexte d'utilisation (applications ouvertes, état de l'appareil) avec l'accord de l'utilisateur. En matière de sécurité, certaines briques comme l'isolation via les Microsoft Execution Containers sont déjà disponibles, tandis qu'une grande partie du reste des fonctionnalités d'encadrement reste pour l'instant en préversion.",
-        "pourquoi": "L'émergence rapide et l'arrivée massive des agents IA locaux modifient profondément la gestion des parcs informatiques par les équipes IT. Les éditeurs comme Microsoft réagissent au fait qu'un agent autonome peut agir directement au nom de l'utilisateur, appeler des outils tiers, naviguer sur le réseau et consulter des documents confidentiels. Pour les responsables de la sécurité et les administrateurs, il était devenu crucial de lever l'incertitude sur la présence de ces agents et de pouvoir contrôler strictement leurs périmètres d'action avant de généraliser leur déploiement en entreprise.",
-        "consequence": "Pour les administrateurs systèmes et réseaux, ces annonces apportent des outils de gouvernance indispensables pour identifier les agents actifs sur le parc et Restreindre ce qu'ils ont le droit d'atteindre grâce à la conteneurisation MXC et aux politiques Intune/Defender. Pour les utilisateurs finaux, notamment sur Copilot+ PC, cela se traduit par un gain de productivité avec des assistants capables de résoudre des pannes ou de gérer des fichiers complexes à leur place, tout en garantissant un cadre sécurisé où l'IA agit sous autorisation. Enfin, pour les entreprises, cette stratégie permet d'adopter sereinement les innovations d'acteurs comme Microsoft ou Anthropic (Claude Code) sans compromettre l'intégrité de leur système d'information.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6245213",
-      "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
-      "description": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg.",
-      "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Telegram",
-        "Vulnérabilité"
-      ],
-      "published_at": "2026-12-08T05:20:00+00:00",
-      "published_ts": 1796707200,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Cette actualité concerne Telegram, l'une des applications de messagerie instantanée les plus utilisées au monde pour échanger des textes et des fichiers multimédias. L'affaire met en lumière une vulnérabilité liée à FFmpeg, une suite logicielle libre et très populaire utilisée par de nombreux programmes informatique pour lire, encoder et traiter divers formats audio et vidéo. Dans le domaine de la cybersécurité, une telle faille rappelle que les applications reposent souvent sur des briques techniques tiers pour manipuler des données complexes comme les messages vocaux.",
-        "quoi": "Il a été découvert qu'un simple message vocal piégé envoyé sur Telegram pouvait permettre à un attaquant d'exécuter du code malveillant à distance sur l'appareil de la victime. La vulnérabilité résidait précisément dans la manière dont le composant FFmpeg gérait la lecture du fichier audio lors de son écoute. Pavel Durov, le fondateur de l'application, a pris la parole pour apporter des précisions sur le mécanisme de cette faille et confirmer qu'elle avait été corrigée.",
-        "pourquoi": "Cette situation découle directement d'une faille de sécurité présente au sein de la bibliothèque logicielle externe FFmpeg, abondamment intégrée par les développeurs de Telegram. Les attaquants exploitent fréquemment ce type de composant multimédia car la manipulation de fichiers complexes est une source classique d'erreurs de mémoire et de failles d'exécution de code. Face au risque pesant sur des millions d'utilisateurs, l'éditeur de Telegram a dû s'appuyer sur le correctif (patch) publié pour FFmpeg afin d'assainir le traitement de ses messages vocaux.",
-        "consequence": "Pour les utilisateurs finaux, le risque était particulièrement critique car la simple écoute d'un message vocal reçu pouvait compromettre l'appareil sans autre action requise. Du côté de l'éditeur Telegram, cet événement a nécessité la diffusion en urgence d'une mise à jour corrective afin d'intégrer la version patchée de FFmpeg et de sécuriser la plateforme. Enfin, pour les administrateurs et spécialistes IT, cela illustre l'impact majeur qu'une vulnérabilité dans une dépendance logicielle tierce peut avoir sur la sécurité globale d'une application grand public.",
         "generated_by": "gemini"
       }
     }
