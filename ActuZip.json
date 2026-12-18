@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:19:59.552822+00:00",
+  "updated_at": "2026-12-18T21:45:09.221952+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -124,6 +124,50 @@
       }
     },
     {
+      "id": "art-2591875",
+      "title": "Excel vous permet désormais d'annuler les modifications apportées individuellement par Copilot, mais avec des limites",
+      "description": "Une nouvelle option « Vérifier les modifications » permet d'annuler plus facilement les actions de Copilot dans Excel. Attention toutefois : toutes les modifications ne sont pas réversibles et l'option d'annulation disparaît après de nouvelles actions.",
+      "link": "https://www.zdnet.fr/actualites/excel-vous-permet-desormais-dannuler-les-modifications-apportees-individuellement-par-copilot-mais-avec-des-limites-510558.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T05:12:29+00:00",
+      "published_ts": 1797570749,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Dans le cadre de l'évolution des outils de bureautique moderne, Microsoft intègre de plus en plus son assistant intelligent nommé Copilot au sein de sa suite logicielle, notamment dans le tableur Excel. Pour rappel, un assistant IA ou intelligence artificielle est un outil logiciel conçu pour automatiser des tâches, analyser des données ou générer du contenu textuel et chiffré à partir de simples instructions en langage naturel formulées par l'utilisateur.",
+        "quoi": "Microsoft a introduit une nouvelle option intitulée Vérifier les modifications dans Excel, permettant aux utilisateurs d'annuler plus facilement et individuellement les actions réalisées par l'assistant Copilot. Cependant, cette fonctionnalité comporte des limitations techniques importantes puisque toutes les modifications effectuées par l'IA ne sont pas réversibles, et l'option d'annulation disparaît définitivement dès que de nouvelles actions sont entreprises dans le document.",
+        "pourquoi": "L'éditeur Microsoft déploie cette fonctionnalité pour répondre aux besoins de contrôle et de transparence exprimés par les utilisateurs face aux modifications automatisées de leurs feuilles de calcul. Les raisons techniques et ergonomiques résident dans la complexité de la gestion des états de modifications par une IA générative au sein d'un tableur, obligeant l'éditeur à poser des garde-fous pour éviter la corruption de données tout en concédant un droit de retour en arrière partiel.",
+        "consequence": "Pour les utilisateurs finaux et les entreprises, cette nouveauté offre un filet de sécurité bienvenu pour corriger rapidement une erreur de l'assistant, mais elle exige une grande vigilance lors de son utilisation en raison de la disparition rapide de l'option d'annulation et du caractère irréversible de certaines actions. Les administrateurs et les professionnels doivent donc sensibiliser leurs équipes à ne pas déléguer aveuglément la gestion des données sensibles à Copilot et à vérifier systématiquement les modifications apportées avant de continuer à travailler sur le fichier.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-3296476",
+      "title": "Faille critique dans Wallix Bastion : Synacktiv publie un exploit développé avec l'IA",
+      "description": "Synacktiv publie l'analyse technique et une preuve de concept, conçue avec l'aide de l'IA, d'une vulnérabilité critique permettant de prendre le contrôle total (root) de la solution de cybersécurité Wallix Bastion sans authentification. Les correctifs (12.0.27 et 12.5.0) sont disponibles depuis le 26 octobre 2026.",
+      "link": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-18T03:12:12+00:00",
+      "published_ts": 1797563532,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Le secteur de la cybersécurité fait face à une nouvelle vulnérabilité critique touchant une solution logicielle essentielle. Pour bien comprendre, Wallix Bastion est un outil de sécurité informatique spécialisé dans le contrôle des accès privilégiés, agissant comme un gardien strict pour protéger les serveurs et les données sensibles d'une entreprise.",
+        "quoi": "L'entreprise Synacktiv a rendu publique une analyse technique détaillée ainsi qu'une preuve de concept d'exploitation, développée avec l'aide de l'intelligence artificielle. Cette faille critique permet à un tiers d'obtenir un contrôle total avec les privilèges les plus élevés, dits root, sur le système Wallix Bastion et ce, sans nécessiter la moindre authentification préalable. Des correctifs portant les numéros 12.0.27 et 12.5.0 ont été mis à disposition dès le 26 octobre 2026.",
+        "pourquoi": "Cette démarche implique des chercheurs en sécurité de l'entreprise Synacktiv qui mettent en lumière les risques pesant sur la solution éditée par Wallix, tout en illustrant l'utilisation croissante de l'intelligence artificielle dans la création rapide d'outils d'attaque. La publication de cette faille et de son code d'exploitation vise à pousser les organisations à réagir face aux faiblesses techniques découvertes avant qu'elles ne soient exploitées par des cybercriminels.",
+        "consequence": "Pour les entreprises et les administrateurs systèmes utilisant Wallix Bastion, l'impact potentiel est maximal puisque la sécurité de leur infrastructure entière pouvait être compromise sans authentification. Les équipes informatiques doivent donc impérativement appliquer en urgence les versions correctives 12.0.27 et 12.5.0 pour neutraliser cette menace et restaurer l'intégrité de leur passerelle de sécurité.",
+        "generated_by": "gemini"
+      }
+    },
+    {
       "id": "art-6590532",
       "title": "Oura : voici l'activité physique qui a dominé l'année 2026",
       "description": "Selon le bilan annuel 2026 d'Oura, la musculation s'est imposée comme l'activité numéro un, tandis que les utilisateurs danois et suédois dominent les indicateurs de santé cardiovasculaire.",
@@ -142,6 +186,28 @@
         "quoi": "Le bilan annuel 2026 publié par Oura révèle que la musculation est devenue l'activité physique la plus pratiquée par ses utilisateurs. Parallèlement, l'analyse des données de santé montre que les populations danoises et suédoises affichent les meilleurs indicateurs de santé cardiovasculaire au sein de la communauté Oura.",
         "pourquoi": "Cette analyse est réalisée par Oura pour mieux comprendre les habitudes de vie et les tendances de santé de sa base d'utilisateurs mondiale. En exploitant les données collectées par ses bagues, l'entreprise cherche à identifier des corrélations entre les types d'exercices physiques et les marqueurs de santé cardiovasculaire à travers différentes régions géographiques.",
         "consequence": "Pour les utilisateurs, ces données offrent une perspective comparative sur leurs propres habitudes de santé par rapport aux tendances mondiales. Pour Oura, cette visibilité permet d'affiner ses algorithmes de suivi sportif et de renforcer sa position sur le marché des technologies de santé en mettant en avant des insights basés sur des données réelles et massives.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6801511",
+      "title": "Votre Meta Quest accueille HBO Max, Paramount+, Crunchyroll et Letterboxd",
+      "description": "Cette mise à jour ouvre la voie au lancement des lunettes de réalité virtuelle de Meta au printemps prochain.",
+      "link": "https://www.zdnet.fr/actualites/votre-meta-quest-accueille-hbo-max-paramount-crunchyroll-et-letterboxd-510539.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T01:12:51+00:00",
+      "published_ts": 1797556371,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Le Meta Quest est un casque de réalité virtuelle développé par Meta, permettant à ses utilisateurs de s'immerger dans des environnements virtuels en 3D. Un casque de réalité virtuelle est un appareil que l'on place devant les yeux pour afficher des contenus numériques interactifs ou cinématographiques de manière immersive.",
+        "quoi": "Une récente mise à jour logicielle a été déployée pour intégrer de nouvelles applications de streaming et de services sur le Meta Quest. Cette mise à jour accueille notamment les plateformes HBO Max, Paramount+, Crunchyroll ainsi que le service Letterboxd.",
+        "pourquoi": "Cette initiative est menée par Meta pour enrichir l'écosystème de divertissement de ses appareils. Sur un plan stratégique et économique, ces ajouts visent à préparer et à ouvrir la voie au lancement commercial des nouvelles lunettes de réalité virtuelle de l'entreprise prévu pour le printemps prochain.",
+        "consequence": "Pour les utilisateurs finaux, cette évolution offre un accès direct à un plus large catalogue de contenus vidéo et sociaux directement depuis leur appareil immersif. Pour Meta et les éditeurs de services, cela permet de renforcer l'attractivité de la plateforme à l'approche de la commercialisation de leur prochain matériel.",
         "generated_by": "gemini"
       }
     },
@@ -2662,73 +2728,6 @@
         "quoi": "Anthropic a officiellement mis à jour sa politique d'utilisation pour interdire formellement l'usage de ses modèles d'IA dans le but de casser des systèmes de cryptographie répandus. Cette restriction s'applique de manière stricte à tous les utilisateurs, y compris aux chercheurs en cybersécurité dûment vérifiés qui auraient pu utiliser l'outil pour tester la robustesse des protocoles de sécurité.",
         "pourquoi": "Cette décision fait suite à des craintes croissantes au sein de la communauté technologique concernant l'impact de l'IA sur la sécurité des actifs numériques, notamment le Bitcoin. Anthropic cherche ici à prévenir tout usage malveillant de sa technologie qui pourrait fragiliser les fondements de la confiance numérique, en adoptant une posture de prudence éthique face aux risques de détournement de ses capacités de calcul.",
         "consequence": "Pour les chercheurs en sécurité, cette mesure limite les outils d'assistance automatisés disponibles pour leurs audits de vulnérabilités, les obligeant à se reposer sur des méthodes traditionnelles. Pour les entreprises et les utilisateurs finaux, cette décision renforce la protection théorique des systèmes chiffrés contre des attaques assistées par IA, tout en illustrant la volonté des éditeurs d'IA de réguler proactivement les usages sensibles de leurs modèles.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7762188",
-      "title": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
-      "description": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG.",
-      "link": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
-      "source": "IT-Connect",
-      "category": "Web",
-      "tags": [
-        "Web",
-        "Google",
-        "IA"
-      ],
-      "published_at": "2026-12-09T08:28:38+00:00",
-      "published_ts": 1796804918,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Google a intégré Nano Banana 3 au sein de Gemini, son intelligence artificielle générative capable de comprendre et de créer du contenu. Dans ce contexte, un modèle d'image est un algorithme entraîné pour générer des visuels à partir de descriptions textuelles, tandis que le format SVG est un standard vectoriel permettant de redimensionner des images sans perte de qualité, contrairement aux formats classiques comme le JPEG.",
-        "quoi": "Cette mise à jour introduit des capacités avancées d'édition d'images directement dans l'interface de Gemini. Les utilisateurs peuvent désormais isoler et retoucher un objet spécifique au sein d'une composition, décomposer une image en plusieurs calques pour un travail plus précis, et exporter leurs créations au format vectoriel SVG.",
-        "pourquoi": "Google cherche à renforcer la compétitivité de son écosystème Gemini face à une concurrence accrue dans le domaine de l'IA générative. En ajoutant des outils de retouche granulaire, l'entreprise répond à un besoin croissant des créateurs de contenu qui souhaitent passer d'une simple génération automatique à une édition professionnelle et personnalisable sans quitter l'outil.",
-        "consequence": "Pour les utilisateurs finaux, cette évolution simplifie considérablement le flux de travail créatif en intégrant des fonctions autrefois réservées aux logiciels de retouche complexes. Pour les entreprises, cela représente un gain de productivité notable, permettant de générer et d'adapter rapidement des ressources graphiques vectorielles prêtes pour le web ou l'impression, tout en consolidant la position de Google comme acteur incontournable de l'IA générative.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7311862",
-      "title": "ZD Tech : Immobilier : comment les visuels modifiés par les IA piègent vos recherches",
-      "description": "Selon une étude de Coraly, 6 % des annonces immobilières en France utilisent l'IA pour retoucher leurs photos, sans mention dans 90 % des cas. Entre home staging virtuel et défauts effacés, Leboncoin, SeLoger et Logic-Immo doivent vite réagir.",
-      "link": "https://www.zdnet.fr/actualites/zd-tech-immobilier-comment-les-visuels-modifies-par-les-ia-piegent-vos-recherches-509262.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T08:12:30+00:00",
-      "published_ts": 1796803950,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur de l'immobilier numérique fait face à une transformation majeure avec l'intégration de l'intelligence artificielle générative. Cette technologie, qui permet de créer ou modifier des images de manière automatisée, est désormais utilisée pour le 'home staging' virtuel, une technique consistant à aménager numériquement des espaces vides pour faciliter la projection des acheteurs potentiels.",
-        "quoi": "Une étude de la société Coraly révèle que 6 % des annonces immobilières en France utilisent des visuels retouchés par IA, sans mentionner cette pratique dans 90 % des cas. Si la moitié de ces modifications visent à meubler des pièces, une partie non négligeable sert à masquer des défauts structurels comme des fissures, des traces d'humidité ou des vis-à-vis gênants.",
-        "pourquoi": "La démocratisation des outils d'IA générative, accessibles pour un coût dérisoire par rapport aux anciennes méthodes de modélisation 3D, a poussé les professionnels vers cette pratique appelée 'housefishing'. Cette stratégie commerciale vise à enjoliver artificiellement les biens pour maximiser le nombre d'appels, bien que cette course à l'image parfaite échappe actuellement à tout contrôle réglementaire sur des plateformes comme Leboncoin, SeLoger ou Logic-Immo.",
-        "consequence": "Cette pratique génère un effet boomerang : les acheteurs, méfiants face à des intérieurs trop lisses et interchangeables, développent une crise de confiance envers les annonces. Pour les entreprises, la solution préconisée est la transparence totale, incluant l'obligation de signaler l'usage de l'IA et de présenter systématiquement la photographie originale du bien aux côtés du rendu virtuel pour préserver la crédibilité commerciale.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7671007",
-      "title": "Publicité vidéo : Meta, TikTok et YouTube capteront 72 % du marché en 2031",
-      "description": "Selon Omdia, près de trois dollars sur quatre dépensés dans la publicité vidéo iront en 2031 à Meta, TikTok et YouTube.",
-      "link": "https://www.zdnet.fr/actualites/publicite-video-meta-tiktok-et-youtube-capteront-72-du-marche-en-2031-509539.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T08:12:22+00:00",
-      "published_ts": 1796803942,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le marché de la publicité vidéo en ligne désigne l'ensemble des investissements financiers réalisés par les entreprises pour diffuser des messages promotionnels sous forme de vidéos sur les plateformes numériques. Ce secteur est devenu le moteur principal de la monétisation des réseaux sociaux, où les algorithmes ciblent les utilisateurs en fonction de leurs centres d'intérêt pour maximiser l'impact des publicités.",
-        "quoi": "Selon les prévisions du cabinet d'études Omdia, le marché publicitaire vidéo sera dominé par un trio de géants technologiques d'ici 2031. Meta, TikTok et YouTube capteront à eux seuls 72 % des dépenses mondiales, soit près de trois dollars sur quatre investis dans ce segment publicitaire.",
-        "pourquoi": "Cette concentration s'explique par la puissance technologique de ces plateformes, qui possèdent des outils de ciblage comportemental extrêmement sophistiqués et des bases d'utilisateurs massives. Ces entreprises investissent massivement dans l'intelligence artificielle pour optimiser la rétention des spectateurs, rendant leurs espaces publicitaires indispensables pour les annonceurs cherchant une portée mondiale et une précision chirurgicale.",
-        "consequence": "Pour les entreprises, cette tendance signifie une dépendance accrue envers ces trois écosystèmes pour leur visibilité, ce qui pourrait limiter les alternatives publicitaires et augmenter les coûts d'acquisition. Pour les utilisateurs, cela se traduit par une omniprésence de contenus sponsorisés de plus en plus personnalisés, tandis que les régulateurs pourraient surveiller de plus près cette concentration de pouvoir économique au sein de l'économie numérique.",
         "generated_by": "gemini"
       }
     }
