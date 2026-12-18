@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:45:38.210991+00:00",
+  "updated_at": "2026-12-18T12:19:59.552822+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,160 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-8848444",
+      "title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
+      "description": "Au moins quatre équipes de campagne ont été visées par un faux questionnaire usurpant l'identité de journalistes de Libération. Un mode opératoire qui rappelle les MacronLeaks de 2017, alors que l'Anssi ne mobilise que 400 jours-agent — l'équivalent de deux temps plein — pour sensibiliser les équipes.",
+      "link": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-18T11:12:31+00:00",
+      "published_ts": 1797592351,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Dans la perspective de l'élection présidentielle de 2027, la cybersécurité des personnalités politiques devient un enjeu national critique. Pour les lecteurs novices, le phishing ou hameçonage désigne une technique de manipulation psychologique par laquelle des attaquants se font passer pour des tiers de confiance afin de piéger leurs victimes et de leur voler des informations sensibles.",
+        "quoi": "Au moins quatre équipes de campagne politique ont été la cible d'une campagne de phishing sophistiquée. Les attaquants ont utilisé un faux questionnaire en usurpant l'identité de journalistes du journal Libération, un mode opératoire qui rappelle fortement l'affaire des MacronLeaks survenue lors de la présidentielle de 2017.",
+        "pourquoi": "Cette menace est orchestrée par des attaquants cherchant à compromettre des données stratégiques ou à déstabiliser le processus démocratique. Face à ce risque, l'Anssi (Agence nationale de la sécurité des systèmes d'information) intervient pour sensibiliser les équipes, bien qu'elle ne mobilise que 400 jours-agent, ce qui représente l'équivalent de seulement deux temps pleins pour couvrir l'ensemble des besoins.",
+        "consequence": "Pour les administrateurs systèmes et les équipes de campagne, cet incident met en lumière la vulnérabilité des organisations politiques face au facteur humain. Les impacts potentiels incluent la fuite de documents confidentiels et une perte majeure de crédibilité pour les candidats visés, soulignant la nécessité d'un renforcement drastique des mesures de sécurité et de formation.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8318782",
+      "title": "Micron a déjà vendu toute sa mémoire HBM de 2027 et prévient que les prix vont grimper",
+      "description": "Lors de ses résultats trimestriels, Micron prévoit deux années supplémentaires de pénurie sur la DRAM et la mémoire flash NAND. Entièrement accaparée par l'intelligence artificielle via la HBM, la production est déjà vendue pour 2027, annonçant de nouvelles hausses tarifaires sur les PC et les serveurs.",
+      "link": "https://www.zdnet.fr/actualites/la-penurie-de-memoire-vive-et-de-ssd-pourrait-durer-jusquen-2028-previent-micron-510490.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T10:12:34+00:00",
+      "published_ts": 1797588754,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Lors de la publication de ses résultats trimestriels, le fabricant Micron a dressé un panorama marquant du marché des semi-conducteurs. Pour les lecteurs non initiés, la DRAM désigne la mémoire vive volatile rapide utilisée dans nos ordinateurs, la mémoire flash NAND sert au stockage persistant des données (comme dans les SSD), et la HBM (High Bandwidth Memory) est une architecture de mémoire à très haute bande passante indispensable aux charges de travail lourdes.",
+        "quoi": "L'entreprise Micron a annoncé que toute sa production de mémoire HBM est d'ores et déjà vendue pour l'année 2027. De plus, le fabricant prévoit deux années supplémentaires de pénurie concernant à la fois la DRAM et la mémoire flash NAND, tout en prévenant d'une hausse inévitable des prix sur le marché.",
+        "pourquoi": "Cette situation est directement causée par l'explosion de l'intelligence artificielle, qui accapare massivement les capacités de production pour répondre à ses besoins en HBM. Micron et les autres acteurs du secteur subissent ainsi une forte pression stratégique et économique, la demande mondiale surpassant largement l'offre disponible.",
+        "consequence": "Ces tensions sur la chaîne d'approvisionnement vont se traduire par de nouvelles hausses tarifaires concrètes sur les PC et les serveurs. Pour les entreprises comme pour les administrateurs systèmes et les utilisateurs finaux, cela signifie des coûts d'acquisition matériel en augmentation et des difficultés potentielles d'approvisionnement pour renouveler les infrastructures informatiques.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-434336",
+      "title": "ZDNET Morning 18/12/2026 : Déploiement RRF, Pénurie de mémoire et de SSD jusqu'en 2028, Anthropic enrichit ses applications avec la dictée contextuelle,...",
+      "description": "Le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+      "link": "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T10:12:17+00:00",
+      "published_ts": 1797588737,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le secteur technologique fait face à des évolutions majeures touchant à la fois les infrastructures de communication, la chaîne d'approvisionnement matérielle et l'intelligence artificielle. Le RRF désigne le Réseau Radio du Futur, un système de communication critique pour les services de secours, tandis que les SSD et mémoires sont les composants de stockage et de travail essentiels à tout ordinateur ou serveur.",
+        "quoi": "L'actualité met en lumière trois axes : le déploiement opérationnel du RRF, une prévision de pénurie persistante sur les composants de mémoire et SSD jusqu'en 2028, et l'intégration par Anthropic de la dictée contextuelle dans ses outils d'IA. Ces annonces couvrent des enjeux de souveraineté numérique, de logistique industrielle et d'amélioration des interfaces homme-machine.",
+        "pourquoi": "Ces dynamiques sont portées par des acteurs variés : les autorités publiques pour le RRF, les fabricants de semi-conducteurs confrontés à des tensions de production mondiales, et Anthropic qui cherche à renforcer l'utilisabilité de ses modèles d'IA. La persistance de la pénurie matérielle s'explique par des déséquilibres structurels entre l'offre et la demande technologique mondiale.",
+        "consequence": "Pour les entreprises et administrateurs, la pénurie impose une planification rigoureuse des investissements matériels sur le long terme. Parallèlement, l'adoption du RRF promet une meilleure résilience des communications critiques, tandis que les nouvelles fonctionnalités d'IA d'Anthropic offrent aux utilisateurs finaux des outils de productivité plus fluides et adaptés aux contextes vocaux.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-3214282",
+      "title": "Jeux vidéo, l'Union européenne simplifie les subventions dès le 1er janvier 2027",
+      "description": "Dès le 1er janvier 2027, la Commission européenne permettra aux États membres de subventionner des jeux vidéo sans approbation préalable grâce au nouveau RGEC. Si l'EGDF salue cette avancée, elle regrette un plafond annuel de 22 millions d'euros, loin des 82,5 millions accordés au cinéma.",
+      "link": "https://www.zdnet.fr/actualites/lue-simplifie-les-aides-publiques-aux-jeux-video-plus-daccord-prealable-de-bruxelles-des-janvier-510488.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T08:12:43+00:00",
+      "published_ts": 1797581563,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le RGEC, ou Règlement général d'exemption par catégorie, est un cadre juridique européen qui autorise les États membres à accorder des aides d'État sans devoir obtenir l'aval préalable de la Commission européenne. Ce mécanisme vise à simplifier le financement public de certains secteurs économiques tout en garantissant une concurrence loyale au sein du marché unique.",
+        "quoi": "À compter du 1er janvier 2027, le secteur du jeu vidéo bénéficiera d'une simplification administrative majeure permettant aux pays de l'UE de subventionner directement leurs studios nationaux. Toutefois, cette mesure impose un plafond annuel de 22 millions d'euros par projet, un montant jugé insuffisant par l'EGDF (European Games Developer Federation) lorsqu'on le compare aux 82,5 millions d'euros alloués au secteur cinématographique.",
+        "pourquoi": "La Commission européenne cherche à harmoniser et dynamiser le soutien public à l'industrie vidéoludique, un secteur stratégique pour l'innovation numérique. L'EGDF, qui représente les intérêts des développeurs européens, a accueilli favorablement cette simplification administrative, tout en soulignant un déséquilibre persistant dans le traitement financier entre le jeu vidéo et le cinéma.",
+        "consequence": "Pour les studios de développement, cette évolution facilite l'accès aux financements publics en réduisant les délais bureaucratiques, ce qui pourrait stimuler la production de titres européens. Néanmoins, la limitation du plafond financier pourrait freiner la compétitivité des projets de grande envergure face aux productions internationales, incitant les acteurs du secteur à poursuivre leurs discussions avec les régulateurs pour obtenir une parité avec les autres industries culturelles.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8458191",
+      "title": "ZD Tech : Chez Burger King, il parle comme un robot pour survivre à l'IA",
+      "description": "Déployé dans 500 restaurants Burger King aux États-Unis, l'assistant vocal Patty notait en temps réel la gentillesse des équipiers au drive. Un salarié a trouvé la parade.",
+      "link": "https://www.zdnet.fr/actualites/zd-tech-chez-burger-king-il-parle-comme-un-robot-pour-survivre-a-lia-509919.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T08:12:14+00:00",
+      "published_ts": 1797581534,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Burger King a déployé aux États-Unis un assistant vocal nommé Patty dans 500 de ses restaurants. Ce système utilise l'intelligence artificielle pour analyser les interactions au drive, en se concentrant spécifiquement sur la mesure de la gentillesse des employés lors de la prise de commande.",
+        "quoi": "Un employé a découvert une méthode pour contourner l'évaluation de l'IA en adoptant une élocution robotique lors de ses échanges avec les clients. Cette technique permet de neutraliser l'analyse comportementale de l'outil, qui semble incapable de traiter ou de noter correctement ce type de langage artificiel.",
+        "pourquoi": "L'entreprise cherche à automatiser le contrôle qualité et la gestion de la relation client pour standardiser l'expérience utilisateur à grande échelle. Cependant, cette initiative crée une tension entre la direction, qui souhaite surveiller la performance via l'IA, et les salariés, qui cherchent à échapper à une évaluation automatisée jugée contraignante.",
+        "consequence": "Pour l'entreprise, cet incident souligne les limites de la surveillance automatisée et la capacité des utilisateurs à détourner des systèmes d'IA par des comportements imprévus. Pour les techniciens, cela illustre la nécessité de concevoir des algorithmes plus robustes, capables de distinguer les interactions humaines authentiques des tentatives de contournement volontaires.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6590532",
+      "title": "Oura : voici l'activité physique qui a dominé l'année 2026",
+      "description": "Selon le bilan annuel 2026 d'Oura, la musculation s'est imposée comme l'activité numéro un, tandis que les utilisateurs danois et suédois dominent les indicateurs de santé cardiovasculaire.",
+      "link": "https://www.zdnet.fr/actualites/oura-voici-lactivite-physique-qui-a-domine-lannee-2026-510529.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T01:12:51+00:00",
+      "published_ts": 1797556371,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Oura est une entreprise spécialisée dans les objets connectés, notamment des bagues intelligentes capables de suivre les données physiologiques des utilisateurs. Ces dispositifs utilisent des capteurs biométriques pour analyser le sommeil, l'activité physique et la santé cardiovasculaire, transformant ces mesures en indicateurs de bien-être accessibles via une application mobile.",
+        "quoi": "Le bilan annuel 2026 publié par Oura révèle que la musculation est devenue l'activité physique la plus pratiquée par ses utilisateurs. Parallèlement, l'analyse des données de santé montre que les populations danoises et suédoises affichent les meilleurs indicateurs de santé cardiovasculaire au sein de la communauté Oura.",
+        "pourquoi": "Cette analyse est réalisée par Oura pour mieux comprendre les habitudes de vie et les tendances de santé de sa base d'utilisateurs mondiale. En exploitant les données collectées par ses bagues, l'entreprise cherche à identifier des corrélations entre les types d'exercices physiques et les marqueurs de santé cardiovasculaire à travers différentes régions géographiques.",
+        "consequence": "Pour les utilisateurs, ces données offrent une perspective comparative sur leurs propres habitudes de santé par rapport aux tendances mondiales. Pour Oura, cette visibilité permet d'affiner ses algorithmes de suivi sportif et de renforcer sa position sur le marché des technologies de santé en mettant en avant des insights basés sur des données réelles et massives.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-9458242",
+      "title": "IA dans l'espace : pourquoi le vrai défi n'est pas le calcul, mais le transfert de données",
+      "description": "Liaisons laser, réseaux photoniques et IA en périphérie : face à l'explosion du trafic satellitaire (230 pétaoctets par jour d'ici 2033), les acteurs de la tech et du spatial cherchent à dépasser les limites des liaisons radio. Mais les data centers orbitaux sont encore loin d'être une réalité commerciale.",
+      "link": "https://www.zdnet.fr/actualites/ia-dans-lespace-pourquoi-le-vrai-defi-nest-pas-le-calcul-mais-le-transfert-de-donnees-510524.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-18T01:12:10+00:00",
+      "published_ts": 1797556330,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le secteur spatial fait face à une croissance exponentielle du trafic de données généré par les satellites, qui devrait atteindre 230 pétaoctets par jour d'ici 2033. Pour gérer ce flux, les experts explorent des technologies de pointe comme les liaisons laser, qui utilisent la lumière pour transmettre des informations, et les réseaux photoniques, qui manipulent des photons au lieu d'électrons pour augmenter la vitesse de transfert, dépassant ainsi les capacités limitées des ondes radio traditionnelles.",
+        "quoi": "L'industrie spatiale et technologique cherche activement à surmonter les goulots d'étranglement liés au transfert de données depuis l'espace. Bien que l'idée d'intégrer l'intelligence artificielle en périphérie (Edge AI) soit envisagée pour traiter les données directement en orbite, l'article souligne que le déploiement de véritables centres de données orbitaux reste encore un objectif lointain et non une réalité commerciale immédiate.",
+        "pourquoi": "Les acteurs du spatial et de la tech sont poussés par l'explosion du volume de données satellitaires, rendant les infrastructures radio actuelles obsolètes. La nécessité de traiter ces informations plus efficacement pousse les chercheurs à innover dans les méthodes de communication optique, car le transfert massif de données vers la Terre devient un défi logistique et technique majeur pour les entreprises du secteur.",
+        "consequence": "Pour les administrateurs réseaux et les entreprises du spatial, cette évolution impose une transition technologique vers des systèmes de communication plus rapides et robustes. Si les data centers orbitaux ne sont pas encore opérationnels, la recherche actuelle prépare le terrain pour une gestion décentralisée des données, ce qui pourrait à terme réduire la latence pour les utilisateurs finaux et optimiser l'exploitation des services basés sur l'imagerie ou la connectivité satellitaire.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-4911965",
       "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
@@ -2575,167 +2729,6 @@
         "quoi": "Selon les prévisions du cabinet d'études Omdia, le marché publicitaire vidéo sera dominé par un trio de géants technologiques d'ici 2031. Meta, TikTok et YouTube capteront à eux seuls 72 % des dépenses mondiales, soit près de trois dollars sur quatre investis dans ce segment publicitaire.",
         "pourquoi": "Cette concentration s'explique par la puissance technologique de ces plateformes, qui possèdent des outils de ciblage comportemental extrêmement sophistiqués et des bases d'utilisateurs massives. Ces entreprises investissent massivement dans l'intelligence artificielle pour optimiser la rétention des spectateurs, rendant leurs espaces publicitaires indispensables pour les annonceurs cherchant une portée mondiale et une précision chirurgicale.",
         "consequence": "Pour les entreprises, cette tendance signifie une dépendance accrue envers ces trois écosystèmes pour leur visibilité, ce qui pourrait limiter les alternatives publicitaires et augmenter les coûts d'acquisition. Pour les utilisateurs, cela se traduit par une omniprésence de contenus sponsorisés de plus en plus personnalisés, tandis que les régulateurs pourraient surveiller de plus près cette concentration de pouvoir économique au sein de l'économie numérique.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9948522",
-      "title": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
-      "description": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir.",
-      "link": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Exchange",
-        "Microsoft 365",
-        "Thunderbird"
-      ],
-      "published_at": "2026-12-09T08:07:35+00:00",
-      "published_ts": 1796803655,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Thunderbird est un client de messagerie open source largement utilisé pour gérer ses e-mails. Cette mise à jour concerne l'intégration avec Microsoft 365, la suite bureautique et collaborative dans le cloud de Microsoft, qui utilise des protocoles comme EWS (Exchange Web Services) ou Microsoft Graph pour permettre aux logiciels tiers de communiquer avec les serveurs de messagerie Exchange.",
-        "quoi": "La version 162 de Thunderbird introduit officiellement la prise en charge des boîtes aux lettres partagées via l'API Microsoft Graph, permettant aux utilisateurs d'accéder aux comptes délégués. Parallèlement, cette mise à jour intègre la correction de 121 failles de sécurité et permet désormais la mise à jour indépendante des extensions système.",
-        "pourquoi": "Cette évolution est stratégique car Microsoft a entamé le retrait progressif du protocole EWS sur Exchange Online au profit de Microsoft Graph, avec un arrêt définitif programmé pour avril 2027. Mozilla doit donc adapter Thunderbird pour garantir la continuité de service des comptes Microsoft 365, car les anciennes configurations EWS cesseront de fonctionner prochainement.",
-        "consequence": "Les administrateurs système doivent planifier la migration des comptes existants, car aucune conversion automatique n'est prévue : il est nécessaire de supprimer et de recréer les comptes en choisissant Microsoft Graph. Les utilisateurs finaux doivent noter que cette fonctionnalité est limitée aux e-mails (sans calendrier) et n'est disponible que sur la version Release de Thunderbird, imposant une mise à jour pour les postes utilisant actuellement la version ESR 153.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1890797",
-      "title": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
-      "description": "Protégez Nextcloud avec le WAF open source BunkerWeb : template dédié, mode detect, faux positifs, mode block et bannissement automatique des IP suspectes.",
-      "link": "https://www.it-connect.fr/bunkerweb-proteger-serveur-nextcloud-waf-open-source/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Blue Team",
-        "Cybersécurité",
-        "Serveur Web",
-        "Nextcloud"
-      ],
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "published_ts": 1796803200,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Nextcloud est une plateforme populaire permettant de stocker et partager des fichiers en ligne de manière autonome. Pour sécuriser de tels services exposés sur Internet, on utilise un WAF (Web Application Firewall), un pare-feu applicatif qui filtre le trafic Web pour bloquer les requêtes malveillantes avant qu'elles n'atteignent le serveur.",
-        "quoi": "L'article présente l'utilisation de BunkerWeb, un WAF open source, pour protéger spécifiquement une instance Nextcloud. La solution propose un template dédié, un mode de détection pour identifier les menaces sans bloquer le trafic, la gestion des faux positifs, ainsi qu'un mode de blocage actif incluant le bannissement automatique des adresses IP suspectes.",
-        "pourquoi": "La communauté open source et les administrateurs systèmes cherchent des solutions robustes pour renforcer la sécurité des applications auto-hébergées face à la recrudescence des attaques automatisées. L'objectif est de simplifier la mise en place d'une défense multicouche capable de s'adapter aux spécificités techniques de Nextcloud sans nécessiter une expertise complexe en cybersécurité.",
-        "consequence": "Pour les administrateurs, cette approche permet de réduire la surface d'exposition de leur serveur tout en automatisant la réponse aux incidents grâce au bannissement des IP malveillantes. Les utilisateurs finaux bénéficient d'un service plus stable et sécurisé, tandis que l'entreprise ou le particulier gagne en sérénité face aux tentatives d'intrusion visant les vulnérabilités applicatives.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4084340",
-      "title": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
-      "description": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026.",
-      "link": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Mise à jour",
-        "Windows 10"
-      ],
-      "published_at": "2026-12-09T06:13:08+00:00",
-      "published_ts": 1796796788,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Microsoft a publié la mise à jour KB5134642 destinée aux systèmes Windows 10. Cette mise à jour s'inscrit dans le cadre du programme ESU (Extended Security Updates), un service payant permettant aux entreprises de continuer à recevoir des correctifs de sécurité critiques pour des versions de Windows dont le support standard est arrivé à échéance.",
-        "quoi": "Cette mise à jour apporte des correctifs de sécurité ciblés sur deux composants critiques : le Secure Boot, qui garantit le démarrage sécurisé de l'ordinateur en vérifiant l'intégrité du logiciel, et le système d'impression. Par ailleurs, elle renforce la sécurité de PowerShell, l'outil d'automatisation et de gestion système de Microsoft, en durcissant les sessions JEA (Just Enough Administration), une fonctionnalité qui limite les droits des utilisateurs aux seules actions nécessaires à leurs tâches.",
-        "pourquoi": "L'éditeur Microsoft déploie ces correctifs pour répondre aux vulnérabilités identifiées dans ses systèmes d'exploitation vieillissants. L'objectif est de maintenir un niveau de protection adéquat pour les organisations qui n'ont pas encore migré vers des versions plus récentes de Windows, en limitant les vecteurs d'attaque potentiels liés au démarrage du système, à la gestion des périphériques d'impression et à l'exécution de scripts administratifs.",
-        "consequence": "Pour les administrateurs systèmes, l'application de cette mise à jour est indispensable pour maintenir la conformité et la sécurité du parc informatique sous Windows 10. Les entreprises bénéficiant du programme ESU doivent planifier ce déploiement pour éviter l'exploitation de failles connues, tandis que les utilisateurs finaux profitent d'un environnement plus stable et protégé contre les menaces visant les privilèges administratifs ou l'intégrité du démarrage.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2043951",
-      "title": "Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026",
-      "description": "KB5135566 : nouvelle recherche, PowerShell durci pour JEA, builds à cinq chiffres... Voici l'essentiel de la mise à jour Windows 11 de décembre 2026.",
-      "link": "https://www.it-connect.fr/windows-11-kb5135566-kb5135564-nouveautes-correctifs/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Mise à jour",
-        "Windows 11"
-      ],
-      "published_at": "2026-12-09T05:58:10+00:00",
-      "published_ts": 1796795890,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Microsoft a publié la mise à jour cumulative KB5135566 pour Windows 11 en décembre 2026, marquant la dernière itération de l'année. Ces mises à jour, appelées Patch Tuesday, sont des correctifs mensuels obligatoires visant à maintenir la sécurité et la stabilité des systèmes d'exploitation en corrigeant des vulnérabilités et en améliorant les fonctionnalités existantes.",
-        "quoi": "Cette mise à jour introduit une nouvelle recherche capable d'exécuter des actions système directement, comme le réglage de la luminosité ou du son, bien que limitée à l'anglais pour l'instant. Elle améliore également la connexion web sur les appareils en jonction hybride (Active Directory et Entra ID) et renforce la sécurité de PowerShell Remoting, notamment pour les configurations restreintes comme JEA (Just Enough Administration).",
-        "pourquoi": "Microsoft déploie ces correctifs pour répondre à plus de 750 vulnérabilités identifiées dans Windows 11, bien qu'aucune faille ne soit activement exploitée ce mois-ci. Le durcissement de PowerShell vise à limiter les risques d'exécution de code non autorisé dans des environnements restreints, renforçant ainsi la stratégie de sécurité 'Zero Trust' de l'éditeur.",
-        "consequence": "Les utilisateurs finaux bénéficient d'une interface de recherche plus interactive, tandis que les administrateurs systèmes voient leurs capacités de gestion hybride étendues. Toutefois, le durcissement de PowerShell pourrait entraîner des incompatibilités avec certains scripts existants, nécessitant une phase de test rigoureuse avant un déploiement généralisé en entreprise.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6245173",
-      "title": "Employés de terrain : quelle application intranet mobile choisir ?",
-      "description": "Techniciens, agents de maintenance, personnels soignants, équipes de chantier : la transformation numérique a souvent oublié ceux qui n'ont pas de bureau. Voici comment choisir un outil que ces équipes utiliseront vraiment.",
-      "link": "https://www.zdnet.fr/informatique/employes-de-terrain-quelle-application-intranet-mobile-choisir-509897.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T03:12:50+00:00",
-      "published_ts": 1796785970,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "La transformation numérique a principalement profité aux employés travaillant dans des bureaux, oubliant souvent les équipes de terrain comme les techniciens, soignants ou personnels de chantier. Ces travailleurs dits « sans bureau » doivent communiquer dans des conditions difficiles (debout, avec du réseau instable ou des gants). L'article évoque notamment la suite Microsoft 365, un ensemble d'outils informatiques et de services de gestion d'entreprise, pour souligner l'intérêt de déployer une application d'intranet mobile adaptée à ces profils.",
-        "quoi": "ZDNet France propose un guide de sélection d'une application intranet mobile véritablement adoptée par les équipes nomades, citant en exemple des solutions comme Powell. L'approche privilégie l'observation du quotidien des agents de terrain et l'analyse de leurs besoins réels plutôt qu'un cahier des charges rigide. Le guide fixe des critères clés : un contrôle strict des données (interdiction des exports non maîtrisés, suppression à distance des accès en cas de perte du téléphone) et une connexion simplifiée appuyée sur les identifiants existants sans nouveau mot de passe.",
-        "pourquoi": "Actuellement, le manque d'outils dédiés pousse les agents à utiliser des SMS personnels ou des messageries informelles, ce qui entraîne des pertes de temps, des failles de communication et des risques pour la sécurité des données. Les entreprises et les responsables stratégiques cherchent donc à intégrer ces personnels à la transformation numérique tout en maintenant un contrôle strict des informations. Du côté de la sécurité informatique, s'appuyer sur l'environnement déjà attribué (comme Microsoft 365) permet d'appliquer immédiatement les règles de protection et de politique d'accès existantes sans ajouter de complexité.",
-        "consequence": "Pour les utilisateurs finaux sur le terrain, cette démarche supprime les freins d'adoption en évitant la gestion d'un mot de passe supplémentaire et en fournissant un accès rapide à l'information pertinente. Pour les administrateurs systèmes et réseaux, l'intégration aux environnements d'entreprise existants garantit que les flux de données restent sous contrôle direct, autorisant l'effacement distant en cas de perte d'un mobile. Enfin, pour les entreprises et éditeurs, l'adoption d'un intranet mobile adapté renforce la confiance, améliore l'efficacité opérationnelle et sécurise le patrimoine informationnel global.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-5392162",
-      "title": "Contrebande de puces Nvidia vers la Chine : un intermédiaire de Megaspeed inculpé aux États-Unis",
-      "description": "La justice américaine inculpe l'entrepreneur chinois Shuwei Shao pour avoir détourné des serveurs équipés de GPU Nvidia vers la Chine pour le compte de Megaspeed. Cette mise en accusation fragilise la ligne de défense de Jensen Huang.",
-      "link": "https://www.zdnet.fr/actualites/contrebande-de-puces-nvidia-vers-la-chine-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-509731.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T03:12:14+00:00",
-      "published_ts": 1796785934,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le contexte repose sur les restrictions d'exportation imposées par les États-Unis vers la Chine concernant les technologies de pointe. Les GPU Nvidia, ou unités de traitement graphique, sont des composants essentiels pour l'entraînement des modèles d'intelligence artificielle, faisant d'eux des ressources stratégiques hautement surveillées par les autorités américaines.",
-        "quoi": "L'entrepreneur chinois Shuwei Shao a été inculpé par la justice américaine pour avoir orchestré le détournement de serveurs équipés de GPU Nvidia vers la Chine. Ces serveurs, destinés à l'entreprise Megaspeed, ont été acheminés en contournant les régulations strictes en vigueur sur le commerce international de matériel informatique sensible.",
-        "pourquoi": "Cette affaire implique des régulateurs américains cherchant à freiner les capacités technologiques chinoises et des acteurs privés cherchant à contourner ces embargos. La situation met sous pression Nvidia et son dirigeant, Jensen Huang, dont la stratégie de conformité aux règles d'exportation est remise en question par ces activités de contrebande.",
-        "consequence": "Pour les entreprises technologiques, cette inculpation renforce la surveillance des chaînes d'approvisionnement et durcit les contrôles de conformité pour éviter des sanctions judiciaires. Elle fragilise également la position de Nvidia face aux autorités, obligeant potentiellement le fabricant à renforcer drastiquement ses protocoles de vente pour garantir que ses puces ne finissent pas entre les mains d'entités sous embargo.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7463645",
-      "title": "Microsoft corrige 1 329 failles de Windows, dont 2 font actuellement l'objet d'attaques",
-      "description": "Le « Patch Tuesday » de décembre de Microsoft apporte plusieurs nouvelles fonctionnalités pour Windows 11, telles qu'une fonction de recherche améliorée, ainsi que des correctifs de sécurité.",
-      "link": "https://www.zdnet.fr/actualites/microsoft-corrige-1-329-failles-de-windows-dont-2-font-actuellement-lobjet-dattaques-509595.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T02:12:47+00:00",
-      "published_ts": 1796782367,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Le Patch Tuesday est le rendez-vous mensuel habituel de Microsoft, durant lequel l'éditeur publie des correctifs pour ses systèmes d'exploitation et logiciels. Ces mises à jour sont cruciales pour maintenir la sécurité informatique, car elles colmatent des failles de sécurité, c'est-à-dire des vulnérabilités logicielles exploitables par des attaquants pour prendre le contrôle d'une machine.",
-        "quoi": "Microsoft a déployé une mise à jour massive corrigeant 1 329 vulnérabilités au sein de son écosystème Windows. Parmi ces correctifs, deux failles critiques ont été identifiées comme étant déjà activement exploitées par des cyberattaquants, nécessitant une attention immédiate. Parallèlement, cette mise à jour introduit des améliorations fonctionnelles pour Windows 11, notamment une recherche système optimisée.",
-        "pourquoi": "Cette intervention est motivée par la nécessité de protéger les utilisateurs contre des menaces réelles, les deux failles exploitées activement représentant un risque immédiat pour la confidentialité et l'intégrité des données. Microsoft agit ici en tant qu'éditeur responsable pour limiter la surface d'attaque, tandis que les chercheurs en sécurité jouent un rôle clé en identifiant ces brèches avant qu'elles ne causent des dommages plus étendus.",
-        "consequence": "Pour les utilisateurs finaux, cela signifie une meilleure expérience avec Windows 11, mais surtout une protection renforcée contre des attaques en cours. Pour les administrateurs systèmes et les entreprises, cette mise à jour impose une procédure de déploiement rapide et prioritaire pour éviter toute compromission de leur parc informatique, soulignant l'importance critique de la gestion rigoureuse des correctifs dans toute stratégie de cybersécurité.",
         "generated_by": "gemini"
       }
     }
