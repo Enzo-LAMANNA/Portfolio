@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:02:36.758936+00:00",
+  "updated_at": "2026-12-20T04:26:32.208501+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,28 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-7475340",
+      "title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
+      "description": "Neuf personnes ont été mises en examen après la cyberattaque visant le Crédit mutuel Arkéa. L'enquête judiciaire révèle un préjudice de 220 millions d'euros blanchis vers la crypto Monero, plus du double de la première estimation, et une faille exploitée pendant cinq mois avant le signalement de ZachXBT.",
+      "link": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-19T11:12:50+00:00",
+      "published_ts": 1797678770,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne une grave cyberattaque subie par le Crédit mutuel Arkéa, un groupe bancaire et financier majeur. L'attaque a impliqué l'utilisation de Monero, qui est une cryptomonnaie axée sur la confidentialité et l'anonymat, rendant les transactions particulièrement difficiles à tracer par les autorités.",
+        "quoi": "L'enquête judiciaire a révélé un vol massif de 220 millions d'euros, ce qui représente plus du double de la première estimation. Les investigations ont également mis en lumière qu'une faille de sécurité a été exploitée en continu pendant une période de cinq mois avant que le problème ne soit finalement signalé par l'expert en blockchain ZachXBT.",
+        "pourquoi": "L'affaire implique neuf personnes qui ont été mises en examen par la justice suite aux investigations menées sur cette cyberattaque d'envergure. Les attaquants ont choisi de blanchir les fonds dérobés en les convertissant vers la crypto Monero afin de masquer l'origine et la destination de l'argent volé, profitant ainsi des faiblesses initiales de surveillance et du délai de cinq mois avant le signalement externe.",
+        "consequence": "Pour l'entreprise et la banque, le préjudice financier direct s'élève à 220 millions d'euros, nécessitant une révision urgente des protocoles de détection pour les administrateurs systèmes et réseaux. Les utilisateurs finaux et clients subissent une perte de confiance dans la sécurité des infrastructures bancaires, tandis que l'implication de la justice et les mises en examen montrent la volonté de traquer les flux financiers blanchis via les cryptomonnaies.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-8848444",
       "title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
@@ -2706,28 +2728,6 @@
         "quoi": "NextCloud a officiellement entamé l'intégration technique des outils Tchap et Visio au sein de sa suite logicielle NextCloud Hub. Cette mise à jour permet désormais aux utilisateurs de ces solutions gouvernementales de bénéficier d'une interopérabilité directe au sein de leur environnement de travail collaboratif habituel.",
         "pourquoi": "Cette initiative est portée par une volonté stratégique de NextCloud de renforcer sa position au sein du secteur public français en répondant aux exigences de souveraineté numérique. En intégrant des outils validés par l'administration, l'éditeur cherche à faciliter l'adoption de ses solutions par les institutions étatiques qui privilégient des outils sécurisés et contrôlés localement.",
         "consequence": "Pour les agents de l'administration, cette intégration simplifie le flux de travail en centralisant les outils de communication et de collaboration dans une interface unique. Les administrateurs systèmes bénéficient quant à eux d'une gestion plus cohérente des outils numériques, tandis que l'éditeur NextCloud consolide son écosystème face à la concurrence internationale en devenant un pilier central de la transformation numérique de l'État.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-3808638",
-      "title": "L'IA et le Bitcoin : Anthropic interdit l'usage de Claude pour casser la cryptographie",
-      "description": "Après les craintes autour de l’IA et du chiffrement, qui ont pesé sur le bitcoin, Anthropic interdit d'utiliser ses modèles pour casser la cryptographie répandue, y compris aux chercheurs en sécurité vérifiés.",
-      "link": "https://www.zdnet.fr/actualites/lia-et-le-bitcoin-anthropic-interdit-lusage-de-claude-pour-casser-la-cryptographie-509545.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T09:12:00+00:00",
-      "published_ts": 1796807520,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le chiffrement est le procédé mathématique qui protège la confidentialité de nos données numériques, comme les transactions Bitcoin ou les communications privées. L'intelligence artificielle générative, comme le modèle Claude d'Anthropic, est capable d'analyser et de générer du code informatique complexe, ce qui soulève des inquiétudes quant à sa capacité potentielle à briser ces protections cryptographiques.",
-        "quoi": "Anthropic a officiellement mis à jour sa politique d'utilisation pour interdire formellement l'usage de ses modèles d'IA dans le but de casser des systèmes de cryptographie répandus. Cette restriction s'applique de manière stricte à tous les utilisateurs, y compris aux chercheurs en cybersécurité dûment vérifiés qui auraient pu utiliser l'outil pour tester la robustesse des protocoles de sécurité.",
-        "pourquoi": "Cette décision fait suite à des craintes croissantes au sein de la communauté technologique concernant l'impact de l'IA sur la sécurité des actifs numériques, notamment le Bitcoin. Anthropic cherche ici à prévenir tout usage malveillant de sa technologie qui pourrait fragiliser les fondements de la confiance numérique, en adoptant une posture de prudence éthique face aux risques de détournement de ses capacités de calcul.",
-        "consequence": "Pour les chercheurs en sécurité, cette mesure limite les outils d'assistance automatisés disponibles pour leurs audits de vulnérabilités, les obligeant à se reposer sur des méthodes traditionnelles. Pour les entreprises et les utilisateurs finaux, cette décision renforce la protection théorique des systèmes chiffrés contre des attaques assistées par IA, tout en illustrant la volonté des éditeurs d'IA de réguler proactivement les usages sensibles de leurs modèles.",
         "generated_by": "gemini"
       }
     }
