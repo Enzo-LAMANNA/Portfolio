@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:52:26.701802+00:00",
+  "updated_at": "2026-12-21T14:42:29.275565+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,132 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-4999301",
+      "title": "Fêtes 2026 : le « DSI de la famille » a enfin son kit de survie ultime sur ZDNET",
+      "description": "Entre la dinde et les cadeaux, vous n'échapperez probablement pas aux demandes de dépannage informatique de vos proches. Pour vous éviter d'y passer vos vacances, ZDNET lance l'édition 2026 de son dossier spécial fêtes, enrichi de deux nouveaux guides pratiques par jour jusqu'à la rentrée de janvier.",
+      "link": "https://www.zdnet.fr/actualites/fetes-2026-le-dsi-de-la-famille-a-enfin-son-kit-de-survie-ultime-sur-zdnet-510623.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T12:12:08+00:00",
+      "published_ts": 1797855128
+    },
+    {
+      "id": "art-418816",
+      "title": "Quand l’IA fait travailler d’autres IA… La guerre des agents est déclarée entre Google, OpenAI et Anthropic",
+      "description": "Les agents IA gagnent en autonomie, au point de déléguer une partie de leur travail à leurs semblables. En 2027, la bataille devrait redoubler d’intensité entre Google, OpenAI et Anthropic, chacun espérant imposer son assistant dans notre quotidien.",
+      "link": "https://www.zdnet.fr/actualites/quand-lia-fait-travailler-dautres-ia-la-guerre-des-agents-est-declaree-entre-google-openai-et-anthropic-510628.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T10:12:21+00:00",
+      "published_ts": 1797847941
+    },
+    {
+      "id": "art-4273139",
+      "title": "ZDNET Morning 18/12/2026 : Agents IA : Google, OpenAI et Anthropic en concurrence frontale, Vol Crédit mutuel Arkéa, Harmattan AI investit au Maroc,...",
+      "description": "Le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+      "link": "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-agents-ia-google-openai-et-anthropic-en-concurrence-frontale-vol-credit-mutuel-arkea-harmattan-ai-investit-au-maroc-510639.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T10:12:18+00:00",
+      "published_ts": 1797847938
+    },
+    {
+      "id": "art-3505983",
+      "title": "Cyberattaque au Crédit mutuel Arkéa : pourquoi le parquet de Paris rétropédale sur les 220 millions d'euros volés",
+      "description": "Le parquet de Paris fait marche arrière et juge ce montant incertain. Ce rétropédalage ne remet pas en cause la durée critique de la compromission.",
+      "link": "https://www.zdnet.fr/actualites/cyberattaque-au-credit-mutuel-arkea-pourquoi-le-parquet-de-paris-retropedale-sur-les-220-millions-deuros-voles-510632.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-21T09:12:40+00:00",
+      "published_ts": 1797844360
+    },
+    {
+      "id": "art-4114594",
+      "title": "OpenAI face au mur de la dette : pourquoi les banques freinent le financement de ses infrastructures IA",
+      "description": "Face à une consommation de trésorerie estimée à 45 milliards de dollars cette année, OpenAI se heurte à la prudence croissante des banques et des investisseurs. Alors qu'Anthropic vient de réussir une entrée en Bourse historique, ce resserrement du crédit fait peser de nouvelles incertitudes sur la feuille de route d'infrastructure et les tarifs d'OpenAI.",
+      "link": "https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T09:12:40+00:00",
+      "published_ts": 1797844360
+    },
+    {
+      "id": "art-97492",
+      "title": "Satya Nadella (Microsoft) : l'IA brise l'équilibre de la cybersécurité, la défense doit être repensée",
+      "description": "Pour le patron de Microsoft, l'IA fait basculer la cybersécurité en faveur des attaquants. Il réclame un accès prioritaire des défenseurs aux modèles les plus puissants, une défense facturée au coût du calcul et des infrastructures repensées.",
+      "link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T08:12:54+00:00",
+      "published_ts": 1797840774
+    },
+    {
+      "id": "art-4172044",
+      "title": "ZD Tech : Drones autonomes, la licorne française Harmattan AI délocalise au Maroc",
+      "description": "Soutenu par Dassault Aviation, la première licorne française de la défense tech investit 100 millions d'euros près de Casablanca. L'usine produira jusqu'à 55 000 drones autonomes par an.",
+      "link": "https://www.zdnet.fr/actualites/zd-tech-drones-autonomes-la-licorne-francaise-harmattan-ai-delocalise-au-maroc-509920.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T08:12:02+00:00",
+      "published_ts": 1797840722
+    },
+    {
+      "id": "art-8545837",
+      "title": "Un datacenter près de chez vous ? La règle des 500 MW",
+      "description": "Face à la fronde, Bernard Fontana maintient la stratégie d’EDF : reconvertir six sites industriels de moins de 500 MW, à l’image du site de Bouchain. Mais entre sobriété hydrique (WUE proche de 0) et récupération de chaleur via Dalkia, l’énergéticien doit encore convaincre.",
+      "link": "https://www.zdnet.fr/actualites/un-datacenter-pres-de-chez-vous-la-regle-des-500-mw-510656.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T03:12:57+00:00",
+      "published_ts": 1797822777
+    },
+    {
+      "id": "art-474642",
+      "title": "La sortie de l’enceinte « donut » de ChatGPT reportée… une nouvelle fois",
+      "description": "Désormais prévu pour le printemps 2027, l’appareil sans écran devrait embarquer au moins une application professionnelle.",
+      "link": "https://www.zdnet.fr/actualites/la-sortie-de-lenceinte-donut-de-chatgpt-reportee-une-nouvelle-fois-510658.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-21T03:12:43+00:00",
+      "published_ts": 1797822763
+    },
     {
       "id": "art-7475340",
       "title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
@@ -2525,209 +2651,6 @@
         "quoi": "La CNIL a officiellement mis en demeure le ministère de l'Action et des Comptes publics. Cette décision fait suite à deux cyberattaques majeures et retentissantes qui ont frappé les systèmes du fisc au cours de la période estivale. L'autorité de contrôle reproche ainsi publiquement à l'administration fiscale ses manquements en matière de sécurité des données.",
         "pourquoi": "Cette démarche coercitive a été initiée par le régulateur (la CNIL) en réponse aux vulnérabilités exploitées par des attaquants lors des incidents de l'été. Sur le plan sécuritaire et stratégique, il est inacceptable qu'une institution étatique manipulant des informations sensibles ne garantisse pas un niveau de protection optimal. La CNIL exige ainsi des mesures correctives immédiates pour pallier ces faiblesses techniques.",
         "consequence": "Pour l'administration et ses équipes informatiques, cette mise en demeure impose une révision urgente de la sécurité de leurs infrastructures pour se conformer aux exigences de la CNIL sous peine de sanctions. Pour les utilisateurs finaux et les contribuables, cet événement soulève de vives inquiétudes quant à la confidentialité de leurs données fiscales déjà exposées lors des piratages. Il contraint l'État à renforcer la confiance numérique en sécurisant durablement ses services en ligne.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2069631",
-      "title": "Explorateur de Windows : 3 alternatives open source à découvrir",
-      "description": "Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse.",
-      "link": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Astuces & logiciels",
-        "Open Source",
-        "Windows"
-      ],
-      "published_at": "2026-12-09T17:05:35+00:00",
-      "published_ts": 1796835935,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "L'Explorateur de Windows est l'outil natif intégré au système d'exploitation de Microsoft qui permet de naviguer dans les dossiers et les fichiers. Face aux limites de cet outil officiel, qui peut ralentir lors de la manipulation de grands volumes de données, la communauté open source propose des logiciels libres dont le code source est accessible et modifiable par tous.",
-        "quoi": "Trois alternatives open source à l'Explorateur Windows sont présentées : Files, qui s'impose comme la référence, ainsi que deux nouveaux logiciels développés en Rust nommés Arke et rustyfiles. Ces trois solutions partagent des fonctionnalités communes telles que la navigation par onglets, l'affichage côte à côte, la personnalisation des thèmes et la possibilité de remplacer l'explorateur par défaut.",
-        "pourquoi": "Ces alternatives émergent en raison des performances parfois insuffisantes de l'explorateur natif, notamment en cas de copies massives ou de dossiers d'une grande densité de données. Le choix du langage Rust pour Arke et rustyfiles répond quant à lui à des exigences modernes de performance, de fiabilité et de sécurité mémoire pour les développeurs.",
-        "consequence": "Pour les utilisateurs finaux et les administrateurs systèmes, ces alternatives offrent l'opportunité de gagner en efficacité au quotidien grâce à des interfaces plus modernes et des fonctionnalités avancées. L'adoption de ces outils open source permet ainsi de s'affranchir des lenteurs historiques de l'outil Microsoft tout en profitant d'une flexibilité accrue.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8200658",
-      "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-      "description": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs.",
-      "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "IIS",
-        "Microsoft"
-      ],
-      "published_at": "2026-12-09T16:00:00+00:00",
-      "published_ts": 1796832000,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Le 8 décembre 2026, lors du Patch Tuesday, Microsoft a publié des correctifs pour deux vulnérabilités critiques affectant IIS (Internet Information Services), le serveur Web natif des systèmes Windows. Un serveur Web est un logiciel qui héberge des sites et répond aux requêtes des navigateurs, tandis qu'ASP.NET est un framework de développement permettant de créer des applications Web dynamiques sur ces serveurs.",
-        "quoi": "Deux failles majeures, nommées NemesIIS (CVE-2026-142748) et iis2bleed (CVE-2026-145705), ont été identifiées, permettant une exécution de code à distance sans authentification. NemesIIS, notée 9,8/10 sur l'échelle de criticité CVSS, affecte le mécanisme de compilation à la volée du .NET Framework, rendant vulnérables les serveurs Windows Server 2012 à 2025 utilisant ASP.NET par défaut.",
-        "pourquoi": "Ces découvertes sont le fruit du travail de chercheurs en sécurité, notamment Adam Kues (Searchlight Cyber) et Pietro Foroni (HWG Sababa), qui ont collaboré avec Microsoft pour corriger ces failles. La découverte de NemesIIS a été facilitée par l'utilisation de modèles d'intelligence artificielle (Daybreak d'OpenAI), soulignant l'évolution des méthodes de recherche en cybersécurité pour identifier des vecteurs d'attaque complexes avant qu'ils ne soient exploités.",
-        "consequence": "Pour les administrateurs systèmes, l'urgence est d'appliquer les mises à jour de sécurité de Microsoft pour neutraliser ces menaces, car une exploitation réussie permettrait à un attaquant de prendre le contrôle total du serveur sans aucun accès préalable. Les entreprises doivent auditer leurs serveurs IIS, particulièrement ceux utilisant ASP.NET, et envisager des mesures de protection complémentaires comme des règles WAF (Web Application Firewall) pour filtrer les requêtes malveillantes.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-873942",
-      "title": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
-      "description": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main.",
-      "link": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Entreprise",
-        "Claude",
-        "IA",
-        "Microsoft 365"
-      ],
-      "published_at": "2026-12-09T15:29:00+00:00",
-      "published_ts": 1796830140,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Le connecteur Microsoft 365 pour Claude permet à l'intelligence artificielle d'Anthropic d'interagir directement avec les outils de productivité d'une entreprise, tels qu'Outlook, Teams, OneDrive et SharePoint. Microsoft Graph est l'interface de programmation (API) qui sert de passerelle sécurisée pour que des applications tierces puissent lire ou modifier des données au sein de l'écosystème Microsoft 365, sous réserve d'autorisations spécifiques dans Entra ID, le service de gestion des identités et des accès de Microsoft.",
-        "quoi": "À compter du 9 décembre 2026, Anthropic assouplit la gestion des outils d'écriture pour les organisations utilisant Claude Team et Enterprise. Cette mise à jour modifie les restrictions par défaut appliquées aux organisations ayant déployé le connecteur avant le 9 novembre 2026, en harmonisant les règles de contrôle pour les actions d'écriture, de modification et de suppression de données au sein des services Microsoft.",
-        "pourquoi": "Anthropic cherche à fluidifier l'usage de ses outils d'IA en simplifiant la configuration des permissions pour les administrateurs, tout en alignant les anciennes installations sur les standards plus permissifs appliqués aux nouveaux clients depuis novembre 2026. Cette évolution stratégique vise à faciliter l'automatisation des tâches, comme l'envoi d'e-mails ou la gestion de calendrier, en réduisant la friction liée aux confirmations manuelles répétitives pour les outils jugés sensibles.",
-        "consequence": "Les administrateurs systèmes doivent impérativement revoir les configurations de leur connecteur pour s'assurer que les niveaux d'autorisation (Toujours autoriser, Toujours demander ou Bloqué) correspondent à leur politique de sécurité interne. Pour les entreprises, cela signifie une automatisation accrue des flux de travail, mais impose une vigilance renforcée, car l'autorisation d'écriture inclut désormais la possibilité de supprimer des fichiers critiques sur OneDrive et SharePoint sans confirmation systématique.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9811818",
-      "title": "Le nouveau Nano Banana 3 de Google pourrait bien détrôner Photoshop",
-      "description": "Nano Banana 3 est un outil de conception professionnel complet qui permet désormais de décomposer une image afin que vous puissiez la modifier partie par partie.",
-      "link": "https://www.zdnet.fr/actualites/le-nouveau-nano-banana-3-de-google-pourrait-bien-detroner-photoshop-509570.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T12:12:58+00:00",
-      "published_ts": 1796818378,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le domaine de la conception graphique numérique évolue rapidement avec l'émergence d'outils basés sur l'intelligence artificielle et le traitement d'image avancé. Nano Banana 3 est un logiciel professionnel conçu pour la manipulation visuelle, se positionnant comme un concurrent direct des solutions leaders du marché comme Adobe Photoshop, qui est la référence historique pour l'édition et la retouche de photos.",
-        "quoi": "La nouvelle version de Nano Banana 3 introduit une fonctionnalité majeure permettant la décomposition intelligente d'une image. Cette technologie offre aux utilisateurs la possibilité d'isoler et de modifier chaque élément constitutif d'un visuel de manière indépendante, offrant une précision chirurgicale dans le processus de création.",
-        "pourquoi": "Google cherche à renforcer sa présence sur le segment des outils de création graphique en proposant des fonctionnalités innovantes qui simplifient les flux de travail complexes. Cette stratégie vise à attirer les professionnels de l'image en leur offrant une alternative plus flexible et intuitive face aux logiciels traditionnels, dont la courbe d'apprentissage est souvent jugée abrupte.",
-        "consequence": "Pour les utilisateurs finaux, cette mise à jour signifie un gain de temps considérable et une plus grande liberté créative dans leurs projets de design. Pour les entreprises et les éditeurs concurrents, cela représente une pression accrue sur le marché, les obligeant à accélérer leurs propres cycles d'innovation pour maintenir leur part de marché face à cette nouvelle approche de l'édition d'image.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9404227",
-      "title": "Meta Muse débarque sur CarPlay",
-      "description": "Meta Muse rejoint les géants de l'IA tels que ChatGPT, Claude et Gemini grâce à cette nouvelle intégration.",
-      "link": "https://www.zdnet.fr/actualites/meta-muse-debarque-sur-carplay-509577.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T12:12:18+00:00",
-      "published_ts": 1796818338,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le paysage de l'intelligence artificielle générative évolue rapidement avec l'intégration de modèles conversationnels dans nos environnements quotidiens. CarPlay est une interface développée par Apple qui permet de projeter les fonctionnalités d'un smartphone sur l'écran du tableau de bord d'un véhicule, facilitant ainsi l'usage d'applications mobiles en conduisant.",
-        "quoi": "L'application Meta Muse fait son entrée officielle sur la plateforme CarPlay. Cette intégration permet désormais aux utilisateurs d'interagir avec cette intelligence artificielle directement depuis l'interface de leur véhicule, rejoignant ainsi d'autres outils populaires comme ChatGPT, Claude ou Gemini.",
-        "pourquoi": "Cette décision stratégique de Meta s'inscrit dans une course à l'omniprésence des assistants IA sur tous les supports numériques. En se positionnant sur CarPlay, Meta cherche à rendre son outil plus accessible et compétitif face aux géants du secteur qui ont déjà adopté cette stratégie de déploiement multi-plateformes.",
-        "consequence": "Pour les utilisateurs finaux, cela signifie une interaction plus fluide et mains libres avec l'IA lors de leurs déplacements, renforçant l'utilité de l'assistant au quotidien. Pour Meta, cette intégration permet d'étendre sa base d'utilisateurs et de consolider sa place sur le marché très disputé des interfaces embarquées.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2050632",
-      "title": "Votre Fitbit Edge vient de bénéficier de 4 nouvelles fonctionnalités, comment télécharger la mise à jour",
-      "description": "La première mise à jour majeure de ce bracelet connecté apporte des commandes d'entraînement optimisées, une détection automatique du sommeil, et des notifications.",
-      "link": "https://www.zdnet.fr/actualites/votre-fitbit-edge-vient-de-beneficier-de-4-nouvelles-fonctionnalites-comment-telecharger-la-mise-a-jour-509568.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T12:12:12+00:00",
-      "published_ts": 1796818332,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Le Fitbit Edge est un bracelet connecté, un appareil électronique portable porté au poignet qui collecte des données biométriques et d'activité physique. Ces dispositifs utilisent des capteurs et des logiciels embarqués pour suivre la santé de l'utilisateur, nécessitant régulièrement des mises à jour logicielles pour améliorer leurs performances ou ajouter des capacités.",
-        "quoi": "Le constructeur déploie la première mise à jour majeure pour le Fitbit Edge. Cette version logicielle introduit quatre nouvelles fonctionnalités, incluant des commandes d'entraînement optimisées pour le sport, un système de détection automatique du sommeil et une gestion améliorée des notifications.",
-        "pourquoi": "L'éditeur cherche à prolonger la durée de vie et l'attractivité de son matériel en enrichissant l'expérience utilisateur après l'achat. Cette stratégie permet de répondre aux attentes des clients en matière de suivi de santé tout en maintenant la compétitivité du produit face aux autres bracelets connectés du marché.",
-        "consequence": "Pour les utilisateurs finaux, cette mise à jour offre un meilleur suivi de leur activité physique et une gestion plus fluide des alertes quotidiennes sans avoir à changer d'équipement. Pour l'éditeur, cette démarche renforce la fidélisation des clients et démontre un suivi logiciel actif, ce qui valorise la marque sur le long terme.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6274308",
-      "title": "« 10% du budget informatique à la cyber » : cet objectif que les pouvoirs publics peinent à concrétiser",
-      "description": "Après Sébastien Lecornu, qui en a fait un objectif budgétaire à atteindre, le forum Incyber et l’association Hexatrust poussent également à une hausse des budgets.",
-      "link": "https://www.zdnet.fr/actualites/10-du-budget-informatique-a-la-cyber-cet-objectif-que-les-pouvoirs-publics-peinent-a-concretiser-509531.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-09T11:12:10+00:00",
-      "published_ts": 1796814730,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur de la cybersécurité désigne l'ensemble des technologies et pratiques visant à protéger les systèmes informatiques, les réseaux et les données contre les cyberattaques. Dans un contexte de menaces numériques croissantes, les pouvoirs publics et les organisations professionnelles cherchent à définir des standards de financement pour garantir la résilience des infrastructures critiques.",
-        "quoi": "Un objectif budgétaire ambitieux a été fixé, visant à consacrer 10 % du budget informatique total à la cybersécurité. Cette cible, portée initialement par le ministre des Armées Sébastien Lecornu, est désormais activement soutenue par des acteurs influents du secteur comme le forum Incyber et l'association Hexatrust.",
-        "pourquoi": "Cette initiative est motivée par la nécessité stratégique de renforcer la souveraineté numérique et la protection des données face à une recrudescence des cybermenaces. Les décideurs politiques et les représentants de la filière cyber estiment que les investissements actuels sont insuffisants pour contrer efficacement les risques modernes et protéger les actifs numériques essentiels.",
-        "consequence": "Pour les entreprises et les administrations, cet objectif implique une révision majeure des priorités financières et une augmentation significative des ressources allouées aux outils de défense et à la formation. Si cette hausse est concrétisée, elle permettra aux administrateurs systèmes de déployer des solutions de sécurité plus robustes, tout en imposant aux organisations une gestion plus rigoureuse de leur posture de sécurité globale.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1159220",
-      "title": "ZDNET Morning 09/12/2026 : Anthropic proscrit l'usage de Claude contre le chiffrement, IA et immobilier : le grand malaise, Chiffres marché publicitaire vidéo,...",
-      "description": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-      "link": "https://www.zdnet.fr/actualites/zdnet-morning-09-12-2026-anthropic-proscrit-lusage-de-claude-contre-le-chiffrement-ia-et-immobilier-le-grand-malaise-chiffres-marche-publicitaire-video-509560.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T10:12:40+00:00",
-      "published_ts": 1796811160,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Anthropic est une entreprise spécialisée dans le développement d'intelligences artificielles génératives, dont le produit phare est Claude, un modèle de langage capable de traiter et de générer du texte. Le chiffrement, quant à lui, est un procédé cryptographique essentiel qui transforme des données lisibles en un code indéchiffrable pour protéger la confidentialité des informations contre tout accès non autorisé.",
-        "quoi": "Anthropic a officiellement mis à jour ses conditions d'utilisation pour interdire explicitement l'usage de son IA Claude dans le cadre d'activités visant à contourner ou à casser des mécanismes de chiffrement. Cette restriction s'inscrit dans une volonté de l'éditeur de limiter les usages détournés de ses outils technologiques à des fins potentiellement malveillantes.",
-        "pourquoi": "Cette décision stratégique est motivée par une volonté de responsabilité éthique et de conformité réglementaire de la part d'Anthropic. En empêchant l'utilisation de ses modèles pour des tâches de cryptanalyse, l'entreprise cherche à éviter que ses outils ne deviennent des vecteurs facilitant des cyberattaques ou des violations de la vie privée, tout en se protégeant contre d'éventuelles poursuites liées à une utilisation abusive de sa technologie.",
-        "consequence": "Pour les utilisateurs et les entreprises, cette mesure impose une limite claire sur les cas d'usage autorisés, obligeant les développeurs à s'assurer que leurs projets respectent ces nouvelles règles d'utilisation. Pour les administrateurs systèmes et les experts en cybersécurité, cela confirme la tendance des éditeurs d'IA à renforcer le contrôle sur leurs modèles pour prévenir les risques sécuritaires, tout en soulignant que l'IA ne doit pas être considérée comme un outil de contournement des standards de sécurité établis.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4306017",
-      "title": "NextCloud fait une place pour Tchap et Visio",
-      "description": "NextCloud commence l'intégration des solutions Tchap et Visio au sein de son offre NextCloud Hub. Le support de ces solutions proposées par le gouvernement aux administrations vise à poursuivre les efforts de NextCloud pour s'imposer auprès de l'administration française.",
-      "link": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-09T10:12:31+00:00",
-      "published_ts": 1796811151,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "NextCloud est une plateforme de collaboration open source permettant de stocker, partager et éditer des documents en ligne, agissant comme une alternative souveraine aux géants du cloud comme Google ou Microsoft. Tchap est la messagerie instantanée sécurisée développée par l'État français pour les agents publics, tandis que Visio désigne les solutions de visioconférence également promues par le gouvernement pour garantir la confidentialité des échanges administratifs.",
-        "quoi": "NextCloud a officiellement entamé l'intégration technique des outils Tchap et Visio au sein de sa suite logicielle NextCloud Hub. Cette mise à jour permet désormais aux utilisateurs de ces solutions gouvernementales de bénéficier d'une interopérabilité directe au sein de leur environnement de travail collaboratif habituel.",
-        "pourquoi": "Cette initiative est portée par une volonté stratégique de NextCloud de renforcer sa position au sein du secteur public français en répondant aux exigences de souveraineté numérique. En intégrant des outils validés par l'administration, l'éditeur cherche à faciliter l'adoption de ses solutions par les institutions étatiques qui privilégient des outils sécurisés et contrôlés localement.",
-        "consequence": "Pour les agents de l'administration, cette intégration simplifie le flux de travail en centralisant les outils de communication et de collaboration dans une interface unique. Les administrateurs systèmes bénéficient quant à eux d'une gestion plus cohérente des outils numériques, tandis que l'éditeur NextCloud consolide son écosystème face à la concurrence internationale en devenant un pilier central de la transformation numérique de l'État.",
         "generated_by": "gemini"
       }
     }
