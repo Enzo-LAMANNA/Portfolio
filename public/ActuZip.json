@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:30:22.125251+00:00",
+  "updated_at": "2026-12-23T13:27:44.260694+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,212 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-3109741",
+      "title": "Faute de SecNumCloud, AWS contourne le verrou français avec Outscale",
+      "description": "Deux semaines après des déclarations actant un dialogue « limité » avec les régulateurs français, AWS s’allie à la filiale de Dassault Systèmes Outscale pour distribuer ses offres qualifiées SecNumCloud sur sa marketplace. Une parade pragmatique qui permet à l’hyperscaler américain de garder la main sur la facturation et la relation client.",
+      "link": "https://www.zdnet.fr/actualites/faute-de-secnumcloud-aws-contourne-le-verrou-francais-avec-outscale-510833.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-23T12:12:52+00:00",
+      "published_ts": 1798027972,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le SecNumCloud est une qualification délivrée par l'ANSSI, l'agence française de cybersécurité, qui garantit un haut niveau de protection des données et une immunité face aux lois extraterritoriales étrangères. AWS, géant américain du cloud, cherche à répondre aux exigences de souveraineté numérique françaises, un enjeu majeur pour les entreprises traitant des données sensibles.",
+        "quoi": "AWS a conclu un partenariat stratégique avec Outscale, une filiale de Dassault Systèmes déjà certifiée SecNumCloud. Grâce à cet accord, AWS pourra distribuer ses services via la marketplace d'Outscale, permettant ainsi aux clients français d'accéder à des offres qualifiées tout en conservant le modèle commercial d'AWS.",
+        "pourquoi": "Cette alliance est une réponse pragmatique aux difficultés d'AWS à obtenir directement la certification SecNumCloud pour ses propres infrastructures. En s'appuyant sur l'infrastructure souveraine d'Outscale, AWS contourne les obstacles réglementaires tout en préservant sa relation directe avec ses clients et la gestion de la facturation.",
+        "consequence": "Pour les entreprises françaises, cela offre un accès simplifié à des services cloud performants tout en respectant les normes de sécurité nationales. Pour les administrateurs, cette solution hybride permet de concilier les outils technologiques d'AWS avec les exigences de conformité imposées par les régulateurs, facilitant ainsi la migration vers le cloud des données critiques.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-5057502",
+      "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
+      "description": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés.",
+      "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Microsoft",
+        "PowerToys",
+        "Windows"
+      ],
+      "published_at": "2026-12-23T10:25:00+00:00",
+      "published_ts": 1798021500,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Microsoft a publié la version 0.103 de PowerToys, une suite logicielle open source regroupant plus de 30 utilitaires destinés à améliorer la productivité sous Windows. Ces outils permettent de personnaliser l'interface et d'automatiser des tâches complexes, comme la gestion de fenêtres ou le contrôle multi-PC, pour les utilisateurs avancés et les administrateurs système.",
+        "quoi": "Cette mise à jour se concentre sur la stabilité avec la correction de plus de 24 bugs, dont un problème de gel lors de la fermeture. La Palette de commandes intègre désormais un menu personnalisable accessible via la zone de notification, tandis que l'outil Advanced Paste supporte désormais le format JPG pour le collage d'images. Enfin, les utilitaires désactivés ne sont plus chargés au démarrage, et le moniteur de performances a été entièrement refondu avec des cartes dédiées pour chaque ressource matérielle.",
+        "pourquoi": "Microsoft cherche à optimiser l'expérience utilisateur en réduisant l'empreinte mémoire de la suite et en améliorant la réactivité de l'Explorateur de fichiers. Cette démarche stratégique vise à rendre PowerToys plus fluide et moins intrusif pour le système d'exploitation. Par ailleurs, le changement dans le chiffrement des connexions de l'outil Mouse Without Borders souligne une volonté de renforcer la sécurité des échanges entre les machines contrôlées.",
+        "consequence": "Les utilisateurs finaux bénéficieront d'une suite plus légère et plus stable, avec des outils de recherche et de monitoring plus performants. Toutefois, les administrateurs doivent noter une incompatibilité de communication pour l'outil Mouse Without Borders : les machines utilisant la version 0.103 ne pourront plus interagir avec celles équipées d'anciennes versions, imposant une mise à jour globale du parc pour maintenir la fonctionnalité de contrôle multi-PC.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6848014",
+      "title": "ZDNET Morning 23/12/2026 : SAP prêt à racheter la licorne française Pigment, ElevenLabs s'attaque au marché des assistants vocaux, Véhicules électriques : BYD et Tesla mettent la pression,...",
+      "description": "Le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+      "link": "https://www.zdnet.fr/actualites/zdnet-morning-23-12-2026-sap-pret-racheter-la-licorne-francaise-pigment-elevenlabs-sattaque-au-marche-des-assistants-vocaux-vehicules-electriques-byd-et-tesla-mettent-la-pression-510832.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-23T10:12:41+00:00",
+      "published_ts": 1798020761,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le secteur technologique est en pleine effervescence avec des mouvements stratégiques majeurs touchant le logiciel d'entreprise, l'intelligence artificielle et l'industrie automobile. Ces domaines, qui structurent notre quotidien numérique, voient des acteurs historiques et des licornes (startups valorisées à plus d'un milliard d'euros) redéfinir leurs positions sur le marché mondial.",
+        "quoi": "L'actualité met en lumière trois faits marquants : l'intérêt de l'éditeur SAP pour le rachat de la licorne française Pigment, l'expansion d'ElevenLabs vers le marché des assistants vocaux basés sur l'IA, et la concurrence accrue entre BYD et Tesla dans le secteur des véhicules électriques.",
+        "pourquoi": "Ces manœuvres répondent à des impératifs de croissance et de domination technologique. SAP cherche à renforcer son portefeuille logiciel, ElevenLabs capitalise sur son expertise en synthèse vocale pour diversifier ses usages, tandis que les constructeurs automobiles comme BYD et Tesla intensifient leur rivalité pour capter des parts de marché mondiales via l'innovation et la pression sur les prix.",
+        "consequence": "Pour les entreprises, ces mouvements signifient une évolution potentielle des outils de gestion et des solutions d'IA disponibles. Les administrateurs et décideurs IT devront surveiller l'intégration de ces nouvelles technologies dans leurs écosystèmes, tandis que les consommateurs finaux peuvent s'attendre à une offre plus riche en assistants vocaux et à une accélération de la transition vers les véhicules électriques.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-4219920",
+      "title": "ElevenLabs lance ElevenAI : un nouvel assistant vocal pour les réunions face à Teams, Meet et Zoom",
+      "description": "Dictée universelle sans hésitations, comptes rendus automatiques et suivi des tâches à la voix : ElevenLabs étend son terrain de jeu au quotidien de bureau. L'application sera facturée 11 dollars HT par utilisateur et par mois après trois mois d'essai gratuit.",
+      "link": "https://www.zdnet.fr/actualites/elevenlabs-lance-elevenai-une-application-qui-transforme-vos-reunions-en-documents-et-vos-paroles-en-e-mails-510816.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-23T10:12:21+00:00",
+      "published_ts": 1798020741,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "ElevenLabs, une entreprise spécialisée dans les technologies de synthèse vocale et d'intelligence artificielle, cherche à s'imposer dans l'environnement professionnel. Elle s'attaque ici au marché des outils de visioconférence comme Microsoft Teams, Google Meet et Zoom, qui sont des plateformes logicielles permettant d'organiser des réunions à distance avec partage d'écran et audio.",
+        "quoi": "L'entreprise lance ElevenAI, un nouvel assistant vocal conçu pour optimiser la gestion des réunions de travail. Cette solution propose des fonctionnalités de dictée universelle sans hésitations, la génération automatique de comptes rendus de réunion ainsi qu'un suivi des tâches dictées directement à la voix.",
+        "pourquoi": "ElevenLabs souhaite diversifier ses activités en intégrant le quotidien de bureau, un secteur stratégique où la productivité est au cœur des enjeux. En proposant un modèle économique basé sur un abonnement de 11 dollars par utilisateur après une période d'essai de trois mois, l'éditeur cherche à concurrencer directement les outils intégrés aux géants de la tech.",
+        "consequence": "Pour les utilisateurs finaux, cet outil promet un gain de temps significatif en automatisant la prise de notes et le suivi des actions. Pour les entreprises, l'adoption de cette solution représente un nouvel investissement logiciel à évaluer face aux outils déjà intégrés dans leurs suites collaboratives actuelles.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6133121",
+      "title": "Voiture électrique, BYD et Tesla accélèrent face à Renault, Stellantis et Kia",
+      "description": "Selon l'ACEA, les marques chinoises ont atteint 15,2 % du marché européen en novembre et 10,8 % en France. Porté par une hausse de 99 % en Europe et des ventes multipliées par cinq dans l'Hexagone, BYD talonne désormais Kia, double Hyundai et met Renault et Stellantis sous pression.",
+      "link": "https://www.zdnet.fr/actualites/voiture-electrique-byd-et-tesla-accelerent-face-a-renault-stellantis-et-kia-510813.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-23T09:12:07+00:00",
+      "published_ts": 1798017127,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le marché automobile européen connaît une mutation technologique majeure vers l'électrique, scrutée par l'ACEA (Association des Constructeurs Européens d'Automobiles). Cette organisation compile les données d'immatriculation pour analyser les parts de marché des constructeurs, permettant de mesurer l'adoption des véhicules à batterie face aux modèles thermiques traditionnels.",
+        "quoi": "Les constructeurs chinois, menés par BYD, enregistrent une progression fulgurante avec une hausse de 99 % des ventes en Europe et une multiplication par cinq des volumes en France. BYD atteint désormais une position concurrentielle forte, dépassant Hyundai et se rapprochant de Kia, tout en captant 15,2 % du marché européen et 10,8 % du marché français.",
+        "pourquoi": "Cette dynamique est portée par une stratégie d'expansion agressive des marques chinoises qui investissent massivement dans la production de véhicules électriques compétitifs. Cette montée en puissance place les constructeurs historiques comme Renault et Stellantis sous une pression économique directe, les forçant à réévaluer leur compétitivité face à ces nouveaux entrants qui redéfinissent les standards de prix et de volume.",
+        "consequence": "Pour les entreprises automobiles européennes, cette tendance impose une accélération de leur transition numérique et industrielle pour ne pas perdre de parts de marché significatives. Les consommateurs bénéficient quant à eux d'une offre élargie et d'une concurrence accrue, tandis que les analystes du secteur surveillent l'impact de cette restructuration sur l'écosystème industriel et l'emploi au sein de l'Union européenne.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-7264963",
+      "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
+      "description": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
+      "source": "IT-Connect",
+      "category": "Web",
+      "tags": [
+        "Web",
+        "Chiffrement",
+        "Cryptographie",
+        "HTTPS"
+      ],
+      "published_at": "2026-12-23T08:55:00+00:00",
+      "published_ts": 1798016100,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le chiffrement TLS est le standard qui sécurise les échanges sur Internet, symbolisé par le cadenas dans votre navigateur. Magnolia est une nouvelle autorité de certification européenne, un organisme de confiance qui délivre des certificats numériques pour prouver l'identité d'un site, en utilisant le protocole ACME qui permet d'automatiser gratuitement la gestion de ces certificats.",
+        "quoi": "L'organisation Geomys a dévoilé Magnolia, une autorité de certification basée en Italie qui proposera des certificats TLS gratuits et post-quantiques. Contrairement aux standards actuels, Magnolia utilise le format Merkle Tree Certificates (MTC) pour réduire drastiquement la taille des signatures post-quantiques, passant de 13,3 Ko à environ 2,3 Ko, rendant leur déploiement beaucoup plus efficace.",
+        "pourquoi": "Le projet est porté par des experts reconnus de la cryptographie et du protocole ACME, cherchant à renforcer la souveraineté numérique européenne face aux solutions dominantes. Le choix technologique des MTC répond à une contrainte technique majeure : les algorithmes post-quantiques produisent des clés et signatures trop volumineuses pour les infrastructures réseau actuelles, nécessitant une optimisation pour éviter de ralentir la navigation.",
+        "consequence": "Pour les administrateurs systèmes, cela offre une alternative souveraine et gratuite pour préparer la transition vers une sécurité résistante aux futurs ordinateurs quantiques. Les entreprises bénéficient d'une solution optimisée en termes de bande passante, tandis que l'écosystème web profite d'une diversification des autorités de certification, réduisant la dépendance envers les acteurs non européens.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8751447",
+      "title": "ZD Tech : Google et OpenAI perdent leurs experts sécurité, devez-vous vous inquiéter ?",
+      "description": "Après les départs de David Robinson et Caitlin Kalinowski chez OpenAI, Google perd Neel Nanda, responsable de l'interprétabilité. Entre modèles opaques et contrats avec le Pentagone, les DSI et CTO doivent désormais imposer des garde-fous à leurs fournisseurs d'IA.",
+      "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-23T08:12:34+00:00",
+      "published_ts": 1798013554,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le secteur de l'intelligence artificielle (IA) traverse une phase de turbulences marquée par le départ de figures clés de la sécurité. L'interprétabilité, domaine de Neel Nanda, désigne la capacité à comprendre comment un modèle d'IA prend ses décisions, un enjeu crucial pour éviter les comportements imprévisibles ou biaisés des systèmes complexes.",
+        "quoi": "Plusieurs experts en sécurité et en recherche ont quitté les géants OpenAI et Google. Ces départs concernent des profils stratégiques, notamment Neel Nanda, responsable de l'interprétabilité chez Google, ainsi que David Robinson et Caitlin Kalinowski chez OpenAI, dans un contexte où les modèles d'IA sont souvent critiqués pour leur opacité.",
+        "pourquoi": "Ces mouvements de personnel surviennent alors que les entreprises d'IA sont confrontées à des dilemmes éthiques et stratégiques majeurs, incluant la signature de contrats avec le Pentagone. La tension entre le développement rapide de technologies puissantes et la nécessité de maintenir des standards de sécurité rigoureux pousse certains chercheurs à quitter ces organisations.",
+        "consequence": "Pour les DSI et les CTO, cette instabilité au sein des équipes de recherche en sécurité impose une vigilance accrue. Il devient désormais indispensable d'imposer des garde-fous stricts et des audits indépendants lors de l'intégration de solutions d'IA fournies par des tiers, afin de pallier le manque de transparence inhérent aux modèles actuels.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-5467013",
+      "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
+      "description": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître.",
+      "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Docker",
+        "NAS",
+        "Open Source"
+      ],
+      "published_at": "2026-12-23T07:50:00+00:00",
+      "published_ts": 1798012200,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Immich est une solution auto-hébergée populaire permettant de gérer et de sauvegarder ses photos et vidéos, fonctionnant comme une alternative privée à Google Photos. Cette mise à jour majeure, la version 4.0, introduit des améliorations significatives pour moderniser l'expérience utilisateur et renforcer la sécurité de l'accès à la plateforme.",
+        "quoi": "La version 4.0 d'Immich apporte trois nouveautés majeures : l'intégration des passkeys pour une authentification plus sécurisée et sans mot de passe, la prise en charge des aperçus HDR pour une meilleure qualité visuelle des médias, et l'ajout des notifications via Apprise. Apprise est un service qui permet d'envoyer des notifications vers de nombreuses plateformes différentes via une interface unique.",
+        "pourquoi": "L'équipe de développement d'Immich cherche à répondre aux besoins croissants de la communauté en matière de sécurité et de confort d'utilisation. L'adoption des passkeys, une technologie d'authentification basée sur la cryptographie asymétrique, vise à réduire les risques liés au vol de mots de passe, tandis que l'intégration d'Apprise offre une flexibilité accrue pour les administrateurs souhaitant être alertés sur divers canaux.",
+        "consequence": "Pour les utilisateurs finaux, cette mise à jour améliore la qualité de visualisation des photos et simplifie la connexion au service. Les administrateurs systèmes doivent toutefois être vigilants, car cette version 4.0 introduit des 'breaking changes', c'est-à-dire des modifications structurelles qui peuvent nécessiter des ajustements de configuration lors de la mise à jour pour garantir la stabilité de l'instance.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-7020321",
+      "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+      "description": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant.",
+      "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Hyper-V",
+        "Microsoft",
+        "UEFI"
+      ],
+      "published_at": "2026-12-23T06:00:00+00:00",
+      "published_ts": 1798005600,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Le BIOS Legacy est une technologie ancienne qui gère le démarrage des ordinateurs depuis des décennies, tandis que l'UEFI est son successeur moderne, plus rapide et sécurisé. Le mode CSM (Compatibility Support Module) permettait jusqu'ici aux systèmes récents de simuler ce vieux BIOS pour assurer la compatibilité avec du matériel ou des logiciels obsolètes.",
+        "quoi": "Microsoft a annoncé la suppression définitive des composants permettant le démarrage en mode BIOS Legacy pour les prochaines versions de Windows 11 et Windows Server 2028. Cette décision rendra impossible l'installation ou la mise à niveau de ces systèmes sur des machines ne supportant pas nativement l'UEFI, bloquant ainsi les contournements techniques utilisés jusqu'à présent.",
+        "pourquoi": "Microsoft justifie ce choix par l'incapacité du BIOS Legacy à supporter le Secure Boot et d'autres protections modernes indispensables à la sécurité du démarrage. En supprimant ce code hérité, l'éditeur impose ses prérequis matériels pour garantir un environnement système plus robuste et mieux protégé contre les menaces actuelles.",
+        "consequence": "Pour les administrateurs systèmes et les utilisateurs, cela signifie que les machines virtuelles de génération 1 et les anciens PC devront être migrés ou remplacés pour bénéficier des futures versions de Windows. Si les systèmes actuels restent supportés, les nouvelles installations seront strictement limitées aux environnements UEFI, rendant obsolètes les méthodes de contournement utilisées par la communauté technique.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-1445516",
       "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
@@ -2532,212 +2738,6 @@
         "quoi": "Une nouvelle plateforme alternative à Facebook a enregistré une croissance fulgurante en attirant 98 000 nouveaux utilisateurs en seulement trois jours. Ce succès rapide met en lumière une dynamique de migration soudaine vers des solutions décentralisées ou communautaires qui cherchent à proposer une expérience utilisateur différente de celle des réseaux sociaux traditionnels.",
         "pourquoi": "Cette tendance est portée par une communauté d'utilisateurs cherchant à réduire leur dépendance technologique envers les grandes entreprises de la tech. La stratégie derrière cet engouement repose sur le besoin de souveraineté numérique et sur une méfiance croissante vis-à-vis des modèles économiques basés sur la collecte massive de données personnelles par les acteurs dominants du marché.",
         "consequence": "Pour les utilisateurs, cela représente une opportunité de reprendre le contrôle sur leurs interactions sociales numériques, bien que la pérennité de ces nouvelles plateformes reste à prouver face à la puissance de frappe de Meta. Pour les administrateurs et les éditeurs, cette migration rapide souligne la nécessité d'anticiper des changements de comportement majeurs et de surveiller l'émergence de nouveaux standards de communication décentralisés.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7640019",
-      "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
-      "description": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant.",
-      "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Smart Home",
-        "Vulnérabilité"
-      ],
-      "published_at": "2026-12-14T08:05:03+00:00",
-      "published_ts": 1797235503,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Home Assistant est une plateforme domotique populaire permettant de centraliser et piloter les objets connectés d'une maison. Elle repose sur des bibliothèques logicielles comme 'orjson', un outil utilisé par les développeurs pour traiter le format JSON, un standard universel d'échange de données entre applications, réputé pour sa rapidité d'exécution.",
-        "quoi": "Des chercheurs de Trail of Bits et d'OpenAI ont identifié cinq vulnérabilités critiques au sein de la bibliothèque orjson, référencées par plusieurs CVE. En réponse, l'équipe de Home Assistant a publié la version 2026.12.2, qui remplace le composant défaillant, tandis que Nabu Casa a suspendu préventivement l'accès à distance via Home Assistant Link pour les versions obsolètes.",
-        "pourquoi": "La découverte de ces failles par des experts en cybersécurité a poussé l'éditeur à agir par anticipation pour protéger les utilisateurs, bien qu'aucune exploitation malveillante n'ait été constatée à ce jour. La popularité massive d'orjson, téléchargée 8 millions de fois par jour pour ses performances, en fait une cible stratégique dont la sécurisation est cruciale pour l'écosystème logiciel global.",
-        "consequence": "Les utilisateurs de Home Assistant subissent une coupure immédiate de leur accès à distance via le cloud tant qu'ils n'ont pas mis à jour leur instance, bien que l'accès local ou via VPN reste fonctionnel. Cette mesure préventive force les administrateurs à appliquer rapidement le correctif pour rétablir les services, illustrant la réactivité nécessaire face à des vulnérabilités critiques dans des composants tiers largement diffusés.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6666637",
-      "title": "Osez l'IA : Bercy relance ses 600 ambassadeurs pour convertir enfin les PME",
-      "description": "La Direction générale des Entreprises ouvre jusqu'au 15 janvier 2027 un appel à manifestation d'intérêt pour renouveler son réseau de plus de 600 Ambassadeurs IA sur 2027-2028. Bercy veut passer de la sensibilisation au déploiement concret, alors que les entreprises françaises hésitent encore à financer leurs projets.",
-      "link": "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-14T07:12:31+00:00",
-      "published_ts": 1797232351,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "La Direction générale des Entreprises (DGE), un service de l'État français, cherche à accélérer l'adoption de l'intelligence artificielle (IA) au sein du tissu économique national. L'IA désigne ici des technologies capables d'imiter des processus cognitifs humains pour automatiser des tâches, analyser des données complexes ou générer du contenu, des outils devenus incontournables pour la compétitivité des entreprises.",
-        "quoi": "Bercy a lancé un appel à manifestation d'intérêt ouvert jusqu'au 15 janvier 2027 pour renouveler son réseau de plus de 600 'Ambassadeurs IA'. Ces experts auront pour mission d'accompagner les petites et moyennes entreprises (PME) durant la période 2027-2028, en passant d'une simple phase de sensibilisation à une phase de déploiement opérationnel et concret des solutions technologiques.",
-        "pourquoi": "L'initiative est portée par le ministère de l'Économie afin de lever les freins financiers et stratégiques qui ralentissent encore l'adoption de l'IA en France. Malgré l'intérêt croissant pour ces technologies, de nombreuses PME hésitent à investir dans des projets concrets par manque de visibilité sur le retour sur investissement ou par crainte de la complexité technique.",
-        "consequence": "Pour les entreprises, ce dispositif vise à transformer l'hésitation en action concrète, permettant une meilleure intégration des outils d'IA dans leurs processus métiers. À terme, cela devrait renforcer la productivité et la compétitivité des PME françaises, tout en structurant un écosystème d'accompagnement plus mature pour les techniciens et décideurs IT confrontés aux défis de la transformation numérique.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1196425",
-      "title": "Analyse des sentiments sans recours au cloud : la démo de HP sur un mini-PC... à 8 300 €",
-      "description": "Propulsée par une mini-station HP ZGX Nano G1n à puce Nvidia Blackwell et les modèles gratuits Gemma 4 et Nemotron, l'IA traite la vidéo en direct.",
-      "link": "https://www.zdnet.fr/informatique/analyse-des-sentiments-sans-recours-au-cloud-la-demo-de-hp-sur-un-mini-pc-a-8-300-e-510021.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-14T07:12:26+00:00",
-      "published_ts": 1797232346,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "HP a présenté une démonstration technologique mettant en avant l'analyse de sentiments en temps réel via l'intelligence artificielle. Cette solution repose sur une mini-station de travail HP ZGX Nano G1n, un ordinateur ultra-compact haute performance, équipée d'une puce Nvidia Blackwell, une architecture de processeur graphique conçue spécifiquement pour accélérer les calculs complexes liés à l'IA.",
-        "quoi": "La démonstration utilise les modèles de langage ouverts Gemma 4 et Nemotron pour traiter des flux vidéo en direct sans aucune connexion au cloud. Contrairement aux solutions habituelles qui envoient les données vers des serveurs distants, tout le traitement est effectué localement sur la machine, garantissant ainsi une autonomie totale du système.",
-        "pourquoi": "Cette initiative illustre la volonté de HP et de Nvidia de répondre aux besoins croissants de confidentialité et de latence réduite dans le traitement de données sensibles. En s'appuyant sur des modèles gratuits et une puissance de calcul locale, les entreprises cherchent à démontrer qu'il est possible d'exécuter des tâches d'IA sophistiquées sans dépendre d'infrastructures externes coûteuses ou risquées.",
-        "consequence": "Pour les entreprises, cette approche offre une alternative sécurisée pour l'analyse de données en temps réel tout en conservant la souveraineté sur les informations traitées. Toutefois, le coût élevé de la station, fixé à 8 300 euros, limite pour l'instant cette technologie à des usages professionnels spécifiques où la performance locale et la protection des données priment sur l'investissement matériel initial.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6029985",
-      "title": "Pourquoi Microsoft ne parle plus du tout de « Windows Recall » ?",
-      "description": "Qu'est-il advenu de Windows Recall ? Microsoft a décidé de ne plus en parler : voici pourquoi.",
-      "link": "https://www.zdnet.fr/actualites/pourquoi-microsoft-ne-parle-plus-du-tout-de-windows-recall-510091.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-14T05:12:31+00:00",
-      "published_ts": 1797225151,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Windows Recall est une fonctionnalité annoncée par Microsoft pour ses PC Copilot+, conçue pour agir comme une mémoire photographique de l'activité utilisateur. Elle capture régulièrement des captures d'écran de tout ce qui est affiché à l'écran pour permettre une recherche ultérieure via l'intelligence artificielle, soulevant immédiatement des questions majeures sur la confidentialité des données personnelles.",
-        "quoi": "Microsoft a adopté une stratégie de silence radio concernant Windows Recall, cessant toute communication officielle sur le déploiement ou l'évolution de cette fonctionnalité. Alors qu'elle devait être un pilier de l'expérience utilisateur sur les nouveaux PC dopés à l'IA, le projet semble avoir été mis en retrait total de la feuille de route médiatique de l'éditeur.",
-        "pourquoi": "Ce revirement fait suite à une levée de boucliers massive de la part des chercheurs en cybersécurité et des défenseurs de la vie privée, qui ont pointé des vulnérabilités critiques dans le stockage des données capturées. Microsoft a dû faire face à une pression intense pour revoir sa copie, la fonctionnalité étant perçue comme un risque sécuritaire majeur plutôt que comme une innovation utile.",
-        "consequence": "Pour les utilisateurs, cette incertitude crée un flou sur la pérennité des outils IA intégrés à Windows, tandis que les entreprises restent prudentes face à l'implémentation de telles fonctions intrusives. Microsoft, de son côté, tente de limiter les dégâts d'image en évitant de mettre en avant une technologie qui a cristallisé les craintes liées à la surveillance automatisée des postes de travail.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8812286",
-      "title": "Proqcima : l’État triple la mise sur trois pépites quantiques et vise 1 024 qubits en 2032",
-      "description": "La Direction générale de l’armement resserre les rangs autour d’Alice & Bob, Quandela et Quobly pour la phase 2 du programme Proqcima. Avec 36 millions d’euros par acteur, la France accélère sur le quantique souverain tout en actant la mise à l’écart de Pasqal et C12.",
-      "link": "https://www.zdnet.fr/actualites/proqcima-letat-triple-la-mise-sur-trois-pepites-quantiques-et-vise-1-024-qubits-en-2032-510084.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-14T03:12:40+00:00",
-      "published_ts": 1797217960,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le programme Proqcima est une initiative stratégique de la Direction générale de l'armement (DGA) visant à développer des ordinateurs quantiques souverains. L'informatique quantique utilise les qubits, des unités d'information bien plus puissantes que les bits classiques, pour résoudre des calculs complexes inaccessibles aux machines actuelles.",
-        "quoi": "La France lance la phase 2 du programme Proqcima en sélectionnant trois entreprises spécialisées : Alice & Bob, Quandela et Quobly. Chaque acteur bénéficie d'un financement de 36 millions d'euros avec pour objectif technologique d'atteindre une capacité de 1 024 qubits d'ici 2032.",
-        "pourquoi": "Cette décision marque une concentration des ressources étatiques sur des champions nationaux jugés les plus prometteurs pour garantir l'indépendance technologique française. En conséquence, les entreprises Pasqal et C12 sont écartées du dispositif, illustrant une volonté de rationaliser les investissements publics vers les projets ayant le plus fort potentiel de passage à l'échelle.",
-        "consequence": "Pour les entreprises sélectionnées, ce soutien financier massif accélère leur capacité de recherche et de développement industriel. Pour l'écosystème technologique français, cette restructuration impose une compétition accrue et souligne la priorité donnée par l'État à la maîtrise souveraine des technologies de rupture face aux enjeux de sécurité nationale.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7835256",
-      "title": "Microsoft publie un correctif de sécurité d'urgence pour les pros suite à une « exploitation active »",
-      "description": "Une deuxième faille de sécurité a été découverte dans les Services Internet de Windows (IIS), pouvant permettre l'injection de code à distance",
-      "link": "https://www.zdnet.fr/actualites/microsoft-publie-un-correctif-de-securite-durgence-pour-les-pros-suite-a-une-exploitation-active-510079.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-14T01:12:55+00:00",
-      "published_ts": 1797210775,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Les Services Internet de Windows, connus sous l'acronyme IIS (Internet Information Services), constituent le serveur web développé par Microsoft pour héberger des sites et des applications sur ses systèmes d'exploitation. Il s'agit d'un composant critique pour les entreprises, car il permet de gérer le trafic web et les échanges de données entre les serveurs et les utilisateurs finaux.",
-        "quoi": "Microsoft a publié un correctif de sécurité d'urgence pour remédier à une vulnérabilité critique découverte au sein de ses services IIS. Cette faille permet potentiellement à un attaquant distant d'injecter du code malveillant sur le serveur, prenant ainsi le contrôle de tout ou partie du système sans nécessiter d'accès physique préalable.",
-        "pourquoi": "Cette intervention rapide de Microsoft fait suite à la détection d'une exploitation active de la faille, ce qui signifie que des cybercriminels utilisent déjà cette vulnérabilité pour mener des attaques réelles. La réactivité de l'éditeur est motivée par la nécessité de protéger les infrastructures critiques des entreprises contre des intrusions qui pourraient compromettre l'intégrité des données et la disponibilité des services.",
-        "consequence": "Pour les administrateurs systèmes, cette situation impose une mise à jour immédiate des serveurs IIS afin de colmater la brèche et éviter une compromission totale. Les entreprises risquent, en cas d'inaction, une exfiltration de données sensibles ou une interruption de service prolongée, impactant directement la confiance des utilisateurs finaux et la continuité de leurs activités numériques.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-5452177",
-      "title": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
-      "description": "RSA, courbes elliptiques, post-quantique : comprenez les bases de la cryptographie et l'actualité du moment suite aux annonces de la NSA et des géants de l'IA.",
-      "link": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Cybersécurité",
-        "Pour les débutants",
-        "Chiffrement",
-        "Cryptographie"
-      ],
-      "published_at": "2026-12-11T16:45:00+00:00",
-      "published_ts": 1797007500,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "L'actualité récente est marquée par des annonces de la NSA et des géants de la Tech concernant la cryptographie, un domaine omniprésent mais invisible qui protège nos communications, nos paiements et nos connexions à distance comme le SSH. Pour bien comprendre, la cryptographie sert à masquer les données, l'algorithme est public tandis que le secret réside uniquement dans la clé selon le principe de Kerckhoffs, et le terme 'chiffrer' doit être préféré à 'crypter' car il implique l'usage légitime de la clé.",
-        "quoi": "L'article propose de reprendre les bases de la cryptographie pour vulgariser des notions complexes en expliquant la différence entre chiffrement symétrique et asymétrique, le fonctionnement de RSA et des courbes elliptiques, ainsi que la transition vers la cryptographie post-quantique. Il est rappelé que RSA et les courbes elliptiques sont des algorithmes à clé publique utilisés pour échanger des clés secrètes et signer, et qu'aucune attaque concrète contre eux n'a encore été rendue publique.",
-        "pourquoi": "Cette mise en lumière s'explique par les récentes alertes de la NSA et les annonces de Google et d'autres géants de l'industrie qui poussent à accélérer le remplacement de certains algorithmes actuels. Les autorités et les acteurs majeurs de la technologie agissent ainsi pour anticiper les menaces futures et préparer la transition vers des algorithmes dits post-quantiques avant qu'une véritable faille systémique ne survienne.",
-        "consequence": "Cette accélération du remplacement des algorithmes concerne l'ensemble des acteurs, du simple particulier utilisant des messageries chiffrées ou sa banque en ligne aux administrateurs systèmes gérant des serveurs. Pour les entreprises et les équipes techniques, cela implique de suivre de près l'évolution vers le post-quantique et de se préparer à intégrer ces nouveaux standards pour garantir la sécurité à long terme des échanges et des mots de passe.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9562768",
-      "title": "Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !",
-      "description": "Hiren's BootCD PE 2.0.0 est disponible : base Windows 11 PE à jour, démarrage avec Secure Boot, plus de pilotes et des outils revus. Voici l'essentiel à savoir.",
-      "link": "https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Logiciel",
-        "UEFI",
-        "USB"
-      ],
-      "published_at": "2026-12-11T15:41:49+00:00",
-      "published_ts": 1797003709,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Hiren's BootCD PE est une célèbre boîte à outils de secours pour ordinateurs, utilisée sous forme de Windows PE (Preinstallation Environment), c'est-à-dire un système d'exploitation Windows léger qui se lance directement depuis une clé USB sans toucher au disque dur de la machine. Cette solution permet aux techniciens de réparer Windows, de récupérer des données perdues ou de diagnostiquer le matériel informatique. L'actualité concerne la sortie de la version majeure 2.0.0 de cet outil de référence.",
-        "quoi": "L'équipe d'Hiren's BootCD a mis en ligne la version 2.0.0 de Hiren's BootCD PE, marquant une évolution majeure après près de trois ans sans mise à jour depuis la version 1.0.8. Cette nouvelle mouture repose sur un socle Windows 11 PE x64 mis à jour, introduit la prise en charge du Secure Boot grâce à un chargeur d'amorçage signé, et intègre une quantité bien plus importante de pilotes qui s'installent automatiquement au démarrage (contrôleurs NVMe, RAID, Intel RST, réseaux, graphiques et audio). De plus, le menu de démarrage intègre désormais des outils de test de la mémoire vive comme le diagnostic de mémoire Windows et Memtest86+.",
-        "pourquoi": "Ce projet est développé par des fans et membres de la communauté depuis 2018 pour faire vivre l'esprit de l'outil d'origine dont la dernière version officielle datait de 2012. La mise à jour vers la version 2.0.0 répond à un besoin technique impératif : s'adapter aux configurations matérielles modernes et sécurisées en éliminant les alertes de sécurité lors de l'utilisation de clés USB de dépannage sur des machines récentes équipées du Secure Boot.",
-        "consequence": "Pour les administrateurs systèmes et les techniciens informatiques, cette mise à jour simplifie considérablement les interventions sur le terrain en évitant de manipuler les paramètres de sécurité du BIOS pour lancer l'outil. Les utilisateurs et les entreprises bénéficient d'une compatibilité accrue avec les composants récents, bien qu'il soit recommandé de recréer entièrement les clés USB de dépannage pour éviter les conflits liés aux anciens chargeurs d'amorçage révoqués.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7026969",
-      "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
-      "description": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger.",
-      "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Apache",
-        "Cybersécurité",
-        "Vulnérabilité"
-      ],
-      "published_at": "2026-12-11T14:27:05+00:00",
-      "published_ts": 1796999225,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "La fondation Apache a publié un correctif de sécurité concernant une faille critique baptisée h2oodwink, enregistrée sous la référence CVE-2026-137827 et affectant le module HTTP/2 de son célèbre serveur Web. Pour les lecteurs curieux, le protocole HTTP/2 est la technologie standard qui permet de charger rapidement les pages web, tandis qu'un serveur Apache est un logiciel informatique qui héberge et distribue des sites web sur Internet. Le chercheur en sécurité Bartłomiej Dmitruk, rattaché à l'entreprise Striga, a mis en lumière cette vulnérabilité qui touche toutes les versions d'Apache HTTP Server comprises entre la 2.4.17 et la 2.4.71.",
-        "quoi": "La découverte s'articule autour d'une faille critique permettant l'exécution de code à distance sans qu'aucune authentification ne soit nécessaire de la part de l'attaquant. Concrètement, le problème survient lors de la résolution DNS inverse, c'est-à-dire l'opération par laquelle le serveur cherche à retrouver le nom d'hôte d'un visiteur à partir de son adresse IP. Avec HTTP/2, plusieurs requêtes circulant en parallèle sur la même connexion provoquent une situation de compétition temporelle, ou race condition, car un thread écrit le nom d'hôte dans une zone mémoire commune sans protection par verrou. Cette défaillance entraîne une corruption de la mémoire, le plantage des processus enfants et, dans le pire des scénarios, l'exécution de code malveillant sur le serveur.",
-        "pourquoi": "Cette situation critique résulte d'une faille de conception dans la gestion de la mémoire partagée du module HTTP/2 lors d'opérations réseau spécifiques, un historique déjà entaché par la précédente CVE-2026-119618 signalée le mois précédent. Les attaquants exploitent cette faiblesse en contrôlant simplement l'enregistrement PTR de leur propre adresse IP, ce qui force Apache à écrire un nom malicieux en mémoire lors de la connexion. Face à cette menace majeure évaluée avec un score CVSS critique de 9,8 sur 10 par Red Hat et validée par des tests d'exploitation réussis à 100 % sur l'image Docker officielle, la fondation Apache a réagi rapidement en publiant la version 2.4.72 pour colmater cette brèche.",
-        "consequence": "Les impacts de cette vulnérabilité sont extrêmement sérieux pour les administrateurs systèmes et les entreprises qui hébergent leurs services sur les versions vulnérables d'Apache, puisque des pirates peuvent potentiellement prendre le contrôle total des serveurs web avec les privilèges du compte www-data. Bien que l'éditeur Apache ait rapidement réagi en proposant un correctif global dans la version 2.4.72 qui résout un total de 14 vulnérabilités, l'urgence est maximale pour les équipes techniques. Celles-ci doivent auditer en priorité leurs infrastructures et appliquer les mises à jour nécessaires afin de prémunir leurs environnements de production contre l'exploitation automatisée de cette faille critique.",
         "generated_by": "gemini"
       }
     }
