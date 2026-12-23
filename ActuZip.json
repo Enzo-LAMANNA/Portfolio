@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:52:52.237832+00:00",
+  "updated_at": "2026-12-23T05:30:22.125251+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,77 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-1445516",
+      "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+      "description": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille.",
+      "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Android",
+        "Cybersécurité",
+        "Google"
+      ],
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "published_ts": 1798002000,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité met en lumière une faille de sécurité majeure baptisée RCS2Shell, découverte sur l'application Google Messages sous Android. Le protocole RCS, qui remplace progressivement les SMS traditionnels, permet d'envoyer des médias et des pièces jointes plus riches, mais il introduit de nouvelles surfaces d'attaque exploitées ici par des techniques de type path traversal et zero-click.",
+        "quoi": "Le chercheur Gabriele Digregorio a mis au point une attaque zero-click permettant d'exécuter du code à distance dans Google Messages sans aucune interaction de la victime. L'attaque exploite l'absence de contrôle sur les noms de fichiers des pièces jointes reçues via RCS, combinée au détournement du composant antispam de l'application pour charger et exécuter du code malveillant.",
+        "pourquoi": "Cette vulnérabilité a été découverte et analysée par le chercheur Gabriele Digregorio, membre du collectif Tower of Hanoi, qui l'a signalée à Google en septembre 2026. L'origine technique réside dans le comportement par défaut de l'application qui télécharge automatiquement les pièces jointes et enregistre les fichiers avec le nom choisi par l'expéditeur, permettant ainsi de manipuler l'arborescence du stockage.",
+        "consequence": "Pour les utilisateurs finaux, cette faille représentait un risque critique puisque la simple réception d'un message piégé suffisait à compromettre l'application Google Messages sans même l'ouvrir. Bien que le code s'exécute uniquement dans le périmètre de l'application et que la dernière étape dépende de la mémoire, la persistance des fichiers déposés permettait aux attaquants de multiplier les tentatives en cas de plantage.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8556913",
+      "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+      "description": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait.",
+      "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-23T04:25:00+00:00",
+      "published_ts": 1797999900,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "L'actualité se déroule chez DigiCert, l'un des géants mondiaux spécialisés dans la gestion des certificats TLS, qui permettent de sécuriser et de chiffrer les échanges sur Internet. Le rapport a été publié par les chercheurs de Sansec et met en cause le groupe d'attaquants QuickFetch, spécialisé dans le vol de données bancaires en ligne.",
+        "quoi": "Un script malveillant de type skimmer, conçu pour intercepter les données bancaires, a été découvert directement sur la page de paiement du site officiel de DigiCert. Ce code dérobait non seulement les numéros de cartes, dates d'expiration et cryptogrammes, mais aussi l'ensemble des coordonnées personnelles des acheteurs comme leur nom, adresse, e-mail et téléphone.",
+        "pourquoi": "L'intrusion s'est produite via un service tiers de traduction nommé OneLink, fourni par l'entreprise TransPerfect, dont la configuration intégrait du code JavaScript malveillant exécuté sur le site. Les chercheurs estiment que DigiCert a été visé spécifiquement puisque le serveur des pirates ne livrait le code qu'aux visiteurs de son panier, potentiellement en exploitant des clés d'accès volées ou des espaces de stockage mal sécurisés.",
+        "consequence": "Pour les utilisateurs finaux, cela représente un risque critique de vol de données personnelles et bancaires, venant ternir un peu plus l'année 2026 de DigiCert déjà marquée par des vols de certificats et des expositions de pièces d'identité. Pour les administrateurs et entreprises, cet incident met en lumière les dangers majeurs liés à la chaîne d'approvisionnement logicielle et à la sécurité des services tiers intégrés sur les sites web.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-1123772",
+      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+      "description": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.",
+      "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Proxmox",
+        "Virtualisation"
+      ],
+      "published_at": "2026-12-22T23:15:02+00:00",
+      "published_ts": 1797981302,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne Proxmox VE, une solution open-source très populaire permettant de faire de la virtualisation et de gérer des machines virtuelles sur un serveur physique, que l'on appelle ici un hyperviseur. Le compte root mentionné correspond au compte administrateur suprême qui possède tous les droits et le contrôle total sur le système informatique.",
+        "quoi": "Des failles de sécurité critiques ont été découvertes dans Proxmox VE, dont la vulnérabilité répertoriée sous l'identifiant CVE-2026-157312. Ces failles permettent à un utilisateur malintentionné ou à un processus disposant d'un simple accès à la console de s'élever au privilège maximum de l'hyperviseur pour devenir root, et des correctifs (patchs) ont été rapidement mis à disposition pour résoudre ce problème.",
+        "pourquoi": "Bien que les détails précis sur la découverte et les acteurs ne soient pas entièrement explicités dans la source, ce type de faille critique émerge généralement de travaux de recherche en cybersécurité visant à auditer le code des solutions logicielles. L'éditeur de Proxmox a dû réagir rapidement pour publier des patchs de sécurité afin de combler cette brèche majeure qui menaçait la robustesse de son système.",
+        "consequence": "Pour les administrateurs systèmes et les entreprises, l'impact est critique puisque la moindre brèche au niveau de la console pouvait compromettre l'ensemble des machines virtuelles hébergées sur l'hyperviseur. La conséquence directe pour sécuriser les infrastructures est l'obligation d'appliquer sans délai les mises à jour et les patchs correctifs fournis par l'éditeur.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-5894411",
       "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
@@ -2667,74 +2738,6 @@
         "quoi": "La découverte s'articule autour d'une faille critique permettant l'exécution de code à distance sans qu'aucune authentification ne soit nécessaire de la part de l'attaquant. Concrètement, le problème survient lors de la résolution DNS inverse, c'est-à-dire l'opération par laquelle le serveur cherche à retrouver le nom d'hôte d'un visiteur à partir de son adresse IP. Avec HTTP/2, plusieurs requêtes circulant en parallèle sur la même connexion provoquent une situation de compétition temporelle, ou race condition, car un thread écrit le nom d'hôte dans une zone mémoire commune sans protection par verrou. Cette défaillance entraîne une corruption de la mémoire, le plantage des processus enfants et, dans le pire des scénarios, l'exécution de code malveillant sur le serveur.",
         "pourquoi": "Cette situation critique résulte d'une faille de conception dans la gestion de la mémoire partagée du module HTTP/2 lors d'opérations réseau spécifiques, un historique déjà entaché par la précédente CVE-2026-119618 signalée le mois précédent. Les attaquants exploitent cette faiblesse en contrôlant simplement l'enregistrement PTR de leur propre adresse IP, ce qui force Apache à écrire un nom malicieux en mémoire lors de la connexion. Face à cette menace majeure évaluée avec un score CVSS critique de 9,8 sur 10 par Red Hat et validée par des tests d'exploitation réussis à 100 % sur l'image Docker officielle, la fondation Apache a réagi rapidement en publiant la version 2.4.72 pour colmater cette brèche.",
         "consequence": "Les impacts de cette vulnérabilité sont extrêmement sérieux pour les administrateurs systèmes et les entreprises qui hébergent leurs services sur les versions vulnérables d'Apache, puisque des pirates peuvent potentiellement prendre le contrôle total des serveurs web avec les privilèges du compte www-data. Bien que l'éditeur Apache ait rapidement réagi en proposant un correctif global dans la version 2.4.72 qui résout un total de 14 vulnérabilités, l'urgence est maximale pour les équipes techniques. Celles-ci doivent auditer en priorité leurs infrastructures et appliquer les mises à jour nécessaires afin de prémunir leurs environnements de production contre l'exploitation automatisée de cette faille critique.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9001377",
-      "title": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
-      "description": "Bloqué depuis le printemps 2025, le projet de loi cybersécurité a franchi une étape décisive le 10 décembre 2026 avec un accord en commission mixte paritaire. Le compromis encadre les obligations de plus de 15 000 entités sous NIS 2 et acte le statu quo sur le chiffrement.",
-      "link": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-11T12:12:25+00:00",
-      "published_ts": 1796991145,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Le projet de loi cybersécurité français a connu un blocage depuis le printemps 2025 avant de franchir une étape décisive le 10 décembre 2026. Pour comprendre, les directives NIS 2 (Network and Information Security) et le règlement DORA (Digital Operational Resilience Act) sont des cadres réglementaires européens majeurs visant à renforcer la cyberrésilience des infrastructures critiques et du secteur financier.",
-        "quoi": "Un accord a été trouvé en commission mixte paritaire entre députés et sénateurs sur le projet de loi cybersécurité. Ce compromis politique encadre officiellement les nouvelles obligations de sécurité pour plus de 15 000 entités assujetties à la directive NIS 2 et acte le statu quo concernant la question sensible du chiffrement.",
-        "pourquoi": "Cette avancée a été menée par les régulateurs et les parlementaires (députés et sénateurs) pour surmonter le blocage institutionnel persistant depuis 2025. L'enjeu était d'harmoniser le droit national avec les exigences européennes de cybersécurité tout en préservant l'équilibre sur des sujets hautement stratégiques comme la protection des données et le chiffrement.",
-        "consequence": "Pour les entreprises et les entités concernées, cet accord lève l'incertitude juridique et impose de se conformer aux exigences de NIS 2 et de DORA. Les administrateurs systèmes et réseaux ainsi que les responsables de la sécurité doivent désormais intégrer ces contraintes réglementaires dans leurs stratégies de conformité et de gestion des risques.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4469734",
-      "title": "ZDNET Morning 11/12/2026 : La Caisse des Dépôts inaugure le label Indice de Résilience Numérique, Agents IA et telco à risque, OpenAI accélère la modélisation moléculaire,...",
-      "description": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-      "link": "https://www.zdnet.fr/actualites/zdnet-morning-11-12-2026-la-caisse-des-depots-inaugure-le-label-indice-de-resilience-numerique-agents-ia-et-telco-a-risque-openai-accelere-la-modelisation-moleculaire-509977.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-11T10:12:32+00:00",
-      "published_ts": 1796983952,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le ZDNET Morning est un bulletin d'actualité technologique quotidien destiné aux professionnels pour suivre les évolutions du secteur. La transformation numérique désigne l'intégration des technologies numériques dans l'ensemble des activités d'une organisation, modifiant profondément son fonctionnement et sa valeur ajoutée.",
-        "quoi": "L'actualité met en avant plusieurs sujets majeurs du secteur technologique pour les professionnels, couvrant l'inauguration du label Indice de Résilience Numérique par la Caisse des Dépôts, l'évolution des agents IA et des télécommunications à risque, ainsi que l'accélération de la modélisation moléculaire par OpenAI.",
-        "pourquoi": "Ces annonces et tendances sont portées par des acteurs institutionnels et technologiques majeurs comme la Caisse des Dépôts et OpenAI. Elles répondent à des besoins croissants de sécurisation des infrastructures numériques, d'innovation dans l'intelligence artificielle et d'évaluation des risques dans les réseaux de télécommunications.",
-        "consequence": "Pour les entreprises et les professionnels de l'informatique, ces évolutions nécessitent d'intégrer de nouveaux repères de sécurité avec des labels dédiés, de surveiller les risques liés aux infrastructures télécoms et d'exploiter les avancées de l'IA pour des usages scientifiques et industriels.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7139488",
-      "title": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
-      "description": "Zorin OS 18.2 est disponible avec Wine 11, plus de 430 applications Windows reconnues, de nouvelles polices et le noyau Linux 7. Voici ce qu'il faut retenir.",
-      "link": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Linux",
-        "Open Source",
-        "Windows"
-      ],
-      "published_at": "2026-12-11T10:06:00+00:00",
-      "published_ts": 1796983560,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Zorin OS 18.2 est disponible depuis le 9 décembre 2026. Basée sur Ubuntu 24.04 LTS, cette distribution Linux vise à faciliter la transition pour les utilisateurs venant de Windows. Pour rappel, Wine est un outil de compatibilité permettant d'exécuter des applications conçues pour Windows sur un système d'exploitation Linux, tandis que les polices de caractères correspondent aux styles d'écriture numériques utilisés dans les logiciels de bureautique.",
-        "quoi": "La nouvelle version 18.2 intègre le noyau Linux 7 et la mise à jour de Wine 11 pour exécuter les applications Windows. Sa base de données reconnaît désormais plus de 430 programmes d'installation Windows pour orienter l'utilisateur vers des alternatives natives comme FreeCAD ou Photocraft. De plus, elle introduit de nouvelles polices compatibles avec les documents Microsoft pour préserver l'intégrité des mises en page.",
-        "pourquoi": "L'équipe de Zorin développe cette solution stratégique car près de 74 % des téléchargements de la version 18 proviennent de PC sous Windows, un chiffre qui a presque doublé en huit mois pour dépasser les 6 millions. L'objectif est de lever les freins techniques historiques liés à la migration vers l'Open Source, notamment l'incompatibilité des polices de caractères et la difficulté d'exécuter des logiciels familiers.",
-        "consequence": "Pour les utilisateurs finaux, cette mise à jour garantit un confort accru lors de l'ouverture de documents bureautiques et une installation simplifiée des logiciels grâce à des alternatives mieux identifiées. Les administrateurs et les entreprises bénéficient d'un système maintenu jusqu'en juin 2029, offrant une stabilité renforcée et facilitant l'adoption de postes de travail Linux au détriment de Windows.",
         "generated_by": "gemini"
       }
     }
