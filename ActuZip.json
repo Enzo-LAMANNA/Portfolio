@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:33:48.566882+00:00",
+  "updated_at": "2026-12-24T22:38:00.536678+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -165,6 +165,50 @@
         "quoi": "Microsoft a dévoilé deux nouveaux fonds d'écran gratuits, disponibles en résolution 5K, déclinés en versions jour et nuit. Ces visuels reprennent les courbes caractéristiques de Bliss tout en y intégrant l'esthétique 'Bloom' de Windows 11, caractérisée par des formes 3D lisses et stylisées, le tout sous un ciel étoilé pour la variante nocturne.",
         "pourquoi": "Cette initiative, portée par Pavan Davuluri, patron de Windows, sert de cadeau de fin d'année pour remercier la communauté des Windows Insiders, les utilisateurs testant les versions préliminaires du système. Ce projet rend également un hommage discret au photographe Charles O'Rear, auteur de la photo originale de 1996, décédé en novembre 2026, tout en fusionnant deux époques emblématiques du design de Microsoft.",
         "consequence": "Pour les utilisateurs finaux, cela offre une option de personnalisation esthétique qui s'intègre parfaitement au mode sombre de Windows 11. Pour Microsoft, cette stratégie renforce le lien émotionnel avec sa base d'utilisateurs historiques tout en valorisant l'identité visuelle moderne de son système d'exploitation actuel auprès du grand public.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-4969426",
+      "title": "Mistral Discovery, l'offensive scientifique de Mistral AI qui pose question",
+      "description": "Avec Mistral Discovery, Mistral AI veut séduire les chercheurs du CNRS, de l’INRIA et du CERN en promettant une IA scientifique ouverte et peu coûteuse face à OpenAI et Anthropic.",
+      "link": "https://www.zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-24T05:12:34+00:00",
+      "published_ts": 1798089154,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Mistral AI est une entreprise française spécialisée dans l'intelligence artificielle, un domaine qui conçoit des programmes informatiques capables de simuler l'intelligence humaine et de traiter de vastes quantités de données. Face à des géants américains comme OpenAI et Anthropic, la startup cherche à positionner ses technologies dans le milieu de la recherche.",
+        "quoi": "Mistral AI a annoncé le lancement de Mistral Discovery, une initiative visant à proposer une intelligence artificielle scientifique qui se veut ouverte et peu coûteuse. Ce projet est spécifiquement destiné à séduire de grandes institutions de recherche telles que le CNRS, l'INRIA et le CERN.",
+        "pourquoi": "Cette démarche stratégique permet à Mistral AI de se positionner face à la concurrence américaine tout en ciblant la communauté scientifique européenne. En proposant des solutions ouvertes et économiques, l'entreprise cherche à gagner la confiance de chercheurs institutionnels prestigieux pour asseoir sa crédibilité et développer son écosystème.",
+        "consequence": "Pour les institutions comme le CNRS, l'INRIA et le CERN, cette offre pourrait représenter une alternative plus accessible et ouverte pour leurs travaux de recherche en IA. Pour les éditeurs concurrents comme OpenAI et Anthropic, cela matérialise une concurrence européenne accrue sur le segment stratégique de la recherche scientifique.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-5667749",
+      "title": "Les avatars IA pourraient permettre aux managers surmenés de souffler un peu… mais à quel prix ?",
+      "description": "J'ai discuté avec Peter Hill, directeur technique de Synthesia, des formations basées sur l'IA et de ce à quoi ressemblera l'avenir du monde du travail.",
+      "link": "https://www.zdnet.fr/actualites/les-avatars-ia-pourraient-permettre-aux-managers-surmenes-de-souffler-un-peu-mais-a-quel-prix-510949.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-24T04:12:26+00:00",
+      "published_ts": 1798085546,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le monde du travail moderne fait face à une surcharge croissante des managers, tandis que l'intelligence artificielle générative progresse rapidement. Dans ce contexte, les avatars IA, qui sont des représentations numériques animées capables de simuler un visage et une voix humaine de manière réaliste à partir de texte, s'immiscent dans les pratiques professionnelles et de formation.",
+        "quoi": "Une discussion avec Peter Hill, directeur technique de l'entreprise Synthesia, a permis d'aborder l'utilisation des formations basées sur l'intelligence artificielle et l'évolution future du monde professionnel. L'échange met en lumière la façon dont ces avatars numériques pourraient assister les cadres d'entreprise dans leurs tâches quotidiennes, notamment en matière de communication et d'encadrement.",
+        "pourquoi": "Cette réflexion est portée par des acteurs clés comme Synthesia, un éditeur spécialisé dans la génération de vidéos par IA, à travers son directeur technique Peter Hill. Les motivations derrière cette tendance sont à la fois stratégiques et économiques, cherchant à répondre au surmenage des gestionnaires d'équipes tout en explorant de nouveaux usages pour les technologies d'automatisation visuelle.",
+        "consequence": "Pour les entreprises et les managers surmenés, l'adoption de ces outils pourrait offrir un répit bienvenu en automatisant certaines communications répétitives. Cependant, pour les utilisateurs finaux et les salariés, cela soulève des questions légitimes sur la qualité du lien managérial et l'acceptabilité de déléguer des interactions humaines à des représentations synthétiques.",
         "generated_by": "gemini"
       }
     },
@@ -2684,52 +2728,6 @@
         "quoi": "La société Anthropic a démontré une capacité inédite de ses modèles d'IA à résoudre ces problèmes mathématiques de haute volée. Cette percée marque un basculement technologique où l'IA ne se contente plus de traiter du langage, mais devient capable de raisonnement scientifique complexe.",
         "pourquoi": "Le médaillé Fields Cédric Villani souligne que cette avancée place les experts en R&D face à une dépendance cognitive croissante envers les outils automatisés. L'enjeu est stratégique : il s'agit de repenser les méthodes de formation des chercheurs et de garantir la souveraineté technologique en développant des IA scientifiques européennes ouvertes.",
         "consequence": "Pour les entreprises et les centres de recherche, cela signifie que les experts humains doivent évoluer vers un rôle de superviseur critique plutôt que de simple exécutant. À terme, cette dépendance aux outils propriétaires pourrait fragiliser l'indépendance scientifique si l'Europe ne parvient pas à bâtir ses propres infrastructures d'IA ouvertes et transparentes.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8639731",
-      "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
-      "description": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir.",
-      "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Ransomware"
-      ],
-      "published_at": "2026-12-15T06:49:00+00:00",
-      "published_ts": 1797317340,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le ransomware Akira est un logiciel malveillant de type 'double extorsion' apparu en 2023, qui non seulement chiffre les données des entreprises pour les rendre inaccessibles, mais les vole également pour faire pression sur les victimes. Ces attaques exploitent souvent des failles dans les VPN, des outils permettant de créer des connexions sécurisées à distance, afin de s'introduire dans les réseaux informatiques des organisations.",
-        "quoi": "L'opération internationale Dystopia, coordonnée par Europol et Eurojust le 9 décembre 2026, a permis de neutraliser une partie majeure de l'infrastructure du gang Akira. Cette action conjointe a abouti à la saisie de plus de 300 serveurs et domaines utilisés par les cybercriminels, ainsi qu'à l'arrestation en Roumanie d'un suspect ukrainien de 25 ans, spécialisé dans la gestion technique de ces serveurs.",
-        "pourquoi": "Cette opération répond à l'activité intense du groupe Akira, responsable de l'extorsion de 355 millions d'euros auprès de 12 000 entreprises mondiales depuis sa création. Treize pays, dont la France via l'OFAC, ont collaboré pour démanteler ce réseau qui utilisait des hébergements 'bulletproof' pour masquer ses activités et exploitait activement des vulnérabilités critiques, comme la faille CVE-2024-40766 sur les équipements SonicWall.",
-        "consequence": "Pour les entreprises, ce démantèlement représente un coup d'arrêt significatif contre une menace qui occupait le deuxième rang des ransomwares en France en 2025. Si cette saisie fragilise l'organisation criminelle, elle souligne également l'importance cruciale pour les administrateurs systèmes de maintenir une veille constante sur les vulnérabilités des accès distants et de renforcer la sécurité des infrastructures critiques pour contrer les futures mutations de ces groupes.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4497424",
-      "title": "Fumée blanche au Parlement : le projet de loi Résilience enfin voté !",
-      "description": "Après l’Assemblée nationale lundi, le Sénat a donné son feu vert définitif au projet de loi ce mardi.",
-      "link": "https://www.zdnet.fr/actualites/fumee-blanche-au-parlement-le-projet-de-loi-resilience-enfin-vote-510228.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-15T06:12:35+00:00",
-      "published_ts": 1797315155,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le domaine de la cybersécurité et de la gestion des infrastructures numériques est encadré par des textes législatifs majeurs. Dans cette actualité, il est question du projet de loi Résilience, un texte institutionnel visant à renforcer la robustesse des systèmes d'information et des réseaux face aux crises et aux cybermenaces.",
-        "quoi": "Le Parlement français a définitivement adopté le projet de loi Résilience. Après un vote favorable de l'Assemblée nationale un lundi, le Sénat a validé le texte à son tour dès le mardi suivant, franchissant ainsi l'étape législative finale.",
-        "pourquoi": "Cette adoption implique les plus hautes instances décisionnelles de l'État français, à savoir l'Assemblée nationale et le Sénat. L'accélération et la finalisation de ce vote répondent à un besoin stratégique et sécuritaire urgent de doter le pays d'un cadre juridique fort pour faire face aux défis croissants en matière de sécurité informatique.",
-        "consequence": "Pour les entreprises, les administrateurs systèmes et les utilisateurs finaux, la promulgation de ce projet de loi se traduira par de nouvelles obligations réglementaires et des standards de sécurité renforcés. Les équipes techniques devront adapter leurs infrastructures pour se conformer aux exigences de résilience fixées par le législateur.",
         "generated_by": "gemini"
       }
     }
