@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:21:37.030215+00:00",
+  "updated_at": "2026-12-25T13:24:26.423669+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,50 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-1067932",
+      "title": "Home cinéma : la gamme 2027 de Samsung ressemble beaucoup à ce que fait Sonos !",
+      "description": "Reprenant l’approche modulaire du leader dans ce domaine, la société a dévoilé, en avance sur le prochain CES, plusieurs produits dont le flagship HW-Q1000J en système 13.2.4 canaux.",
+      "link": "https://www.zdnet.fr/actualites/home-cinema-la-gamme-2027-de-samsung-ressemble-beaucoup-a-ce-que-fait-sonos-510966.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-25T11:12:58+00:00",
+      "published_ts": 1798197178,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Dans le domaine du matériel audio et des équipements de divertissement à domicile, Samsung prépare l'avenir en dévoilant sa gamme 2027. Pour les lecteurs non initiés, le sigle CES désigne le Consumer Electronics Show, qui est le plus grand salon mondial consacré à l'innovation technologique grand public et où les fabricants présentent leurs nouveautés en avant-première.",
+        "quoi": "En avance sur le prochain CES, Samsung a présenté plusieurs nouveaux produits pour son écosystème home cinéma. Parmi ces nouveautés figure le modèle phare HW-Q1000J, configuré en système 13.2.4 canaux, illustrant une orientation technique haut de gamme.",
+        "pourquoi": "La société Samsung a choisi d'adopter une stratégie inspirée du leader du secteur, Sonos, en reprenant une approche modulaire pour ses équipements. Cette décision stratégique et économique permet au fabricant de se positionner face à la concurrence sur le marché des installations audio modulaires et immersives.",
+        "consequence": "Pour les utilisateurs finaux et les passionnés de home cinéma, cette évolution offre des perspectives d'installation plus flexibles et performantes grâce à des systèmes multicanaux avancés. Pour les acteurs du marché et les concurrents comme Sonos, cette incursion dans l'approche modulaire pourrait intensifier la compétition technologique et commerciale dans le secteur.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6011440",
+      "title": "ZD Tech : Vos guirlandes de Noël connectées Govee peuvent-elles exposer votre entreprise ?",
+      "description": "Le chercheur Sammy Azdoufal a démontré qu'une faille dans l'application GoveeHome permettait de pirater 37 millions de guirlandes de Noël et d'objets Govee. L'incident révèle la présence d'équipements connectés jusque chez SpaceX et Disney World, un sérieux avertissement pour les entreprises.",
+      "link": "https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-25T08:12:01+00:00",
+      "published_ts": 1798186321,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Le contexte de cette actualité tourne autour de la sécurité des objets connectés, communément appelés IoT, qui désignent tous ces appareils électroniques reliés à internet et pilotables à distance via des applications mobiles. L'affaire concerne plus particulièrement l'écosystème de la marque Govee et son application de contrôle GoveeHome, utilisée pour gérer des éclairages et décorations connectés.",
+        "quoi": "Le chercheur Sammy Azdoufal a mis en évidence l'existence d'une faille de sécurité critique au sein de l'application GoveeHome. Cette vulnérabilité permettait potentiellement de pirater et de prendre le contrôle de 37 millions de guirlandes de Noël et d'autres objets connectés de la marque à travers le monde.",
+        "pourquoi": "Cette découverte a été menée par le chercheur en cybersécurité Sammy Azdoufal, qui a mis en lumière les risques inhérents à l'utilisation d'objets connectés grand public. L'incident met en cause les fabricants d'équipements IoT et souligne les défaillances de sécurité dans la conception de leurs applications et infrastructures, souvent négligées au profit de la simplicité d'utilisation.",
+        "consequence": "Cet incident représente un sérieux avertissement pour les entreprises, car l'enquête a révélé la présence de ces équipements connectés vulnérables jusque dans des structures sensibles comme chez SpaceX et Disney World. Pour les administrateurs systèmes et réseaux, cela démontre la menace du Shadow IT, où des appareils personnels ou non homologués introduisent des failles béantes au cœur des réseaux professionnels.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-1547902",
       "title": "Agents IA sur Windows, vérifiez si vos extensions skills.sh sont compromises",
@@ -2684,50 +2728,6 @@
         "quoi": "Apple a implémenté un filtrage au niveau réseau dans Safari 27 qui bloque activement plusieurs identifiants publicitaires alternatifs, tels que ID5, UID2 et LiveRamp. Des tests réalisés par la société Didomi démontrent que ce blocage est systématique et s'applique même lorsque l'utilisateur a explicitement donné son consentement pour être suivi.",
         "pourquoi": "Face à la fin annoncée des cookies tiers, l'industrie publicitaire a développé des solutions alternatives pour maintenir le ciblage des utilisateurs. Apple, dans sa stratégie de renforcement de la confidentialité, cherche à empêcher ces méthodes de contournement qui tentent de maintenir le traçage publicitaire malgré les protections natives du navigateur.",
         "consequence": "Pour les utilisateurs, cette mesure renforce la protection de leur vie privée en limitant le pistage publicitaire, même en cas de consentement. En revanche, pour les éditeurs de sites web et les régies publicitaires, cette mise à jour réduit l'efficacité des outils de ciblage, rendant la monétisation publicitaire plus complexe et nécessitant une adaptation technique immédiate.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-828460",
-      "title": "OpenAI dévoile Skydive, un ChatGPT qui clique pour vous au rythme de la voix",
-      "description": "Skydive est une interface où ChatGPT suit l'écran en flux vidéo continu et la voix de l'utilisateur pour piloter souris et clavier.",
-      "link": "https://www.zdnet.fr/actualites/openai-devoile-skydive-un-chatgpt-qui-clique-pour-vous-au-rythme-de-la-voix-510116.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T09:12:41+00:00",
-      "published_ts": 1797325961,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "OpenAI, l'entreprise derrière le célèbre agent conversationnel ChatGPT, explore de nouvelles frontières dans l'interaction homme-machine. Le projet Skydive représente une évolution majeure des interfaces utilisateur, passant de la simple saisie textuelle à une automatisation pilotée par l'intelligence artificielle, capable d'interpréter visuellement et auditivement un environnement informatique.",
-        "quoi": "Skydive est une interface innovante qui permet à ChatGPT de surveiller l'écran de l'utilisateur via un flux vidéo en temps réel tout en écoutant ses instructions vocales. Grâce à cette double entrée sensorielle, l'IA est capable de prendre le contrôle direct de la souris et du clavier pour exécuter des tâches complexes à la place de l'humain.",
-        "pourquoi": "OpenAI cherche à transformer ChatGPT d'un simple assistant textuel en un véritable agent opérationnel capable d'interagir avec n'importe quel logiciel. Cette stratégie vise à fluidifier l'expérience utilisateur en automatisant des flux de travail répétitifs qui nécessitent normalement une navigation manuelle sur plusieurs applications.",
-        "consequence": "Pour les utilisateurs, cela promet un gain de productivité significatif en déléguant des manipulations fastidieuses à l'IA. Toutefois, pour les administrateurs systèmes et les responsables de la sécurité, cette capacité d'automatisation soulève des questions sur le contrôle des accès et la gestion des privilèges, car une IA capable de cliquer et de taper peut potentiellement contourner les mesures de sécurité classiques si elle n'est pas strictement encadrée.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2119699",
-      "title": "ZD Tech : Pourquoi la percée d'Anthropic en mathématiques menace vos experts en R&D",
-      "description": "Le médaillé Fields Cédric Villani analyse le basculement provoqué par Anthropic après la résolution de l'hypothèse de Riemann et des équations de Navier-Stokes. Le mathématicien appelle à repenser la formation face à la dépendance cognitive et à bâtir des IA scientifiques européennes ouvertes.",
-      "link": "https://www.zdnet.fr/actualites/zd-tech-pourquoi-la-percee-danthropic-en-mathematiques-menace-vos-experts-en-rd-509916.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T08:12:17+00:00",
-      "published_ts": 1797322337,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "L'intelligence artificielle franchit un cap majeur dans le domaine des mathématiques pures et appliquées. L'hypothèse de Riemann est un problème fondamental sur la distribution des nombres premiers, tandis que les équations de Navier-Stokes décrivent le mouvement des fluides, deux piliers complexes de la recherche scientifique mondiale.",
-        "quoi": "La société Anthropic a démontré une capacité inédite de ses modèles d'IA à résoudre ces problèmes mathématiques de haute volée. Cette percée marque un basculement technologique où l'IA ne se contente plus de traiter du langage, mais devient capable de raisonnement scientifique complexe.",
-        "pourquoi": "Le médaillé Fields Cédric Villani souligne que cette avancée place les experts en R&D face à une dépendance cognitive croissante envers les outils automatisés. L'enjeu est stratégique : il s'agit de repenser les méthodes de formation des chercheurs et de garantir la souveraineté technologique en développant des IA scientifiques européennes ouvertes.",
-        "consequence": "Pour les entreprises et les centres de recherche, cela signifie que les experts humains doivent évoluer vers un rôle de superviseur critique plutôt que de simple exécutant. À terme, cette dépendance aux outils propriétaires pourrait fragiliser l'indépendance scientifique si l'Europe ne parvient pas à bâtir ses propres infrastructures d'IA ouvertes et transparentes.",
         "generated_by": "gemini"
       }
     }
