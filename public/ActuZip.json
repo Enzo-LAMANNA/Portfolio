@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:18:19.802307+00:00",
+  "updated_at": "2026-12-26T12:42:52.252019+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,30 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-2269419",
+      "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+      "description": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027.",
+      "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Microsoft",
+        "Patch Tuesday"
+      ],
+      "published_at": "2026-12-26T07:00:00+00:00",
+      "published_ts": 1798268400,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le contexte tourne autour du bilan annuel des failles de sécurité corrigées par Microsoft via ses Patch Tuesday, c'est-à-dire ses traditionnelles vagues de correctifs de sécurité publiées chaque mois. Pour bien comprendre, les CVE mentionnées sont des identifiants uniques attribués aux vulnérabilités informatiques, tandis que l'autorité d'attribution désigne l'entité officielle qui répertorie ces failles.",
+        "quoi": "En 2026, Microsoft a corrigé un total exceptionnel de 6 498 failles de sécurité, soit presque six fois plus qu'en 2025 et pulvérisant le précédent record de 2020 qui s'établissait à 1 246 failles. Ce volume massif s'explique par un changement radical intervenu au printemps, le mois de mai marquant le début d'une forte accélération après un début d'année pourtant comparable aux exercices précédents.",
+        "pourquoi": "Cette explosion du nombre de failles corrigées est largement attribuée à l'utilisation par Microsoft de modèles d'intelligence artificielle avancés, comme l'a expliqué Tom Gallagher du MSRC (Microsoft Security Response Center). Ces technologies permettent d'analyser le code à grande échelle pour identifier des vulnérabilités de manière automatisée et beaucoup plus rapide qu'auparavant.",
+        "consequence": "Ce changement d'échelle fait entrer l'écosystème informatique dans une nouvelle ère, impactant directement les administrateurs systèmes et réseaux qui doivent faire face à un flux de mises à jour nettement plus volumineux. Pour les entreprises et les utilisateurs finaux, cela démontre une capacité accrue des éditeurs à découvrir des failles en amont, mais renforce l'urgence absolue d'appliquer rigoureusement ces correctifs constants pour maintenir la sécurité des infrastructures.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-1067932",
       "title": "Home cinéma : la gamme 2027 de Samsung ressemble beaucoup à ce que fait Sonos !",
@@ -2706,28 +2730,6 @@
         "quoi": "La Liga a formulé une demande visant à bloquer instantanément 217 080 sites web en seulement 14 minutes, une requête massive visant à couper l'accès aux plateformes de diffusion illégale. En réponse, ProtonVPN, un fournisseur de services VPN, a officiellement refusé de se plier à cette exigence, marquant une résistance notable face aux pressions exercées par les organisations sportives et les diffuseurs.",
         "pourquoi": "Ce bras de fer oppose les détenteurs de droits de diffusion, qui cherchent à protéger leurs revenus économiques contre le streaming illicite, aux fournisseurs de services de protection de la vie privée. Ces derniers estiment que de telles demandes de blocage automatisé et massif menacent la neutralité du net et leur mission fondamentale de garantir l'anonymat et la liberté d'accès à l'information pour leurs utilisateurs.",
         "consequence": "Cette situation crée une tension croissante en Europe entre les régulateurs et les entreprises technologiques, posant un défi pour les administrateurs réseaux qui doivent naviguer entre conformité légale et éthique de service. Pour les utilisateurs finaux, cela soulève des questions sur la pérennité de l'accès aux outils de contournement, tandis que pour les éditeurs, cela illustre la difficulté croissante de faire appliquer des mesures de blocage à l'échelle mondiale face à des infrastructures décentralisées.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1492230",
-      "title": "ZDNET Morning 15/12/2026 : IA 2026 : les gagnants et les perdants, Red Hat corrige plus de 1 000 failles zero-day, De antennes pilotées par logiciel,...",
-      "description": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-      "link": "https://www.zdnet.fr/actualites/zdnet-morning-15-12-2026-ia-2026-les-gagnants-et-les-perdants-red-hat-corrige-plus-de-1-000-failles-zero-day-de-antennes-pilotees-par-logiciel-510132.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T10:12:31+00:00",
-      "published_ts": 1797329551,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Red Hat est un éditeur majeur de solutions basées sur Linux, le système d'exploitation open source qui propulse une grande partie des serveurs mondiaux. Une faille zero-day désigne une vulnérabilité informatique découverte par des attaquants avant que les développeurs n'aient eu le temps de créer un correctif, rendant les systèmes particulièrement exposés.",
-        "quoi": "L'éditeur Red Hat a publié une série de correctifs massifs visant à résoudre plus de 1 000 vulnérabilités de type zero-day identifiées au sein de ses infrastructures logicielles. Cette opération de maintenance exceptionnelle témoigne d'une campagne de sécurisation de grande ampleur pour protéger l'écosystème de l'entreprise.",
-        "pourquoi": "Cette intervention est motivée par la nécessité impérative de maintenir l'intégrité des systèmes critiques utilisés par les entreprises clientes de Red Hat. Les équipes de sécurité de l'éditeur ont dû agir rapidement pour combler ces failles avant qu'elles ne soient exploitées par des acteurs malveillants cherchant à compromettre des serveurs ou à exfiltrer des données sensibles.",
-        "consequence": "Pour les administrateurs systèmes, cette situation impose une mise à jour immédiate et prioritaire de leurs environnements pour éviter toute intrusion. Les entreprises doivent désormais auditer leurs infrastructures pour s'assurer qu'aucune exploitation n'a eu lieu avant l'application des correctifs, garantissant ainsi la continuité de service et la protection de leurs actifs numériques.",
         "generated_by": "gemini"
       }
     }
