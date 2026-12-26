@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:42:52.252019+00:00",
+  "updated_at": "2026-12-26T21:35:04.605967+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,54 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-9233292",
+      "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+      "description": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ?",
+      "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Debian",
+        "Linux"
+      ],
+      "published_at": "2026-12-26T20:50:00+00:00",
+      "published_ts": 1798318200,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Une porte dérobée, ou backdoor, a été découverte dans Anacron, un outil Linux essentiel qui permet de rattraper les tâches planifiées manquées (comme des sauvegardes ou des scripts de maintenance) lorsque la machine était éteinte. L'incident implique la faille CVE-2026-159651, affichant un score de gravité de 7 sur 10, et touche des distributions majeures comme Debian testing, Ubuntu 26.10 et Kali Linux.",
+        "quoi": "Découverte par Charlie Schaezlein, un chercheur de Google Security, une porte dérobée est restée cachée pendant un an dans les versions 2.3-46 à 2.3-53 d'Anacron. Le code malveillant s'exécute lors du fonctionnement d'Anacron en masquant sa présence dans les journaux de bord (logs), et permet d'exécuter du code en tant que root, bien qu'il nécessite qu'un attaquant puisse d'abord écrire un fichier spécifique sur la machine.",
+        "pourquoi": "L'origine de cette faille remonte à novembre 2025, lorsqu'un contributeur se faisant appeler Henri P. a proposé un correctif légitime pour détecter les scripts modifiés via une vérification d'empreinte, ce qui a été intégré le 18 décembre 2025 après validation. En masquant une charge utile au milieu de ce code, l'auteur a introduit un stager, c'est-à-dire un petit programme initial chargé de lancer une attaque plus large, dont l'empreinte exacte reste inconnue de Google.",
+        "consequence": "Bien que la porte dérobée nécessite un accès préalable à l'écriture de fichiers sur la cible (ce qui limite sa dangerosité immédiate par rapport à des failles d'accès à distance comme celle de XZ Utils en 2024), elle représente un risque critique car elle s'exécute avec les privilèges maximaux de root. Pour les administrateurs systèmes et les utilisateurs des distributions touchées, cela souligne la difficulté de auditer les contributions open source et renforce la nécessité d'une vigilance accrue sur la chaîne d'approvisionnement logicielle.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6338919",
+      "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+      "description": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer.",
+      "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "VPN"
+      ],
+      "published_at": "2026-12-26T20:08:49+00:00",
+      "published_ts": 1798315729,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "ZeroTier est un outil informatique qui permet de créer un VPN maillé et chiffré, c'est-à-dire un réseau virtuel sécurisé permettant à des machines situées n'importe où dans le monde de communiquer ensemble comme si elles étaient branchées sur le même réseau local physique. Contrairement à d'autres solutions qui utilisent le protocole WireGuard, ZeroTier repose sur son propre protocole et dépend d'un contrôleur, généralement géré par l'éditeur, pour intégrer les appareils et distribuer les paramètres.",
+        "quoi": "L'éditeur de ZeroTier a subi une cyberattaque et une intrusion dans ses systèmes entre le 18 et le 22 décembre 2026, détectée le 21 décembre. Un bulletin de sécurité publié dans la nuit du 24 au 25 décembre 2026 invite les utilisateurs à recréer l'ensemble de leurs réseaux virtuels et à y migrer tous leurs appareils de manière préventive. Bien que le trafic chiffré de bout en bout ne soit pas compromis, les clés des contrôleurs ont pu être exposées aux attaquants.",
+        "pourquoi": "L'attaquant a eu un accès potentiel aux systèmes internes de l'éditeur ZeroTier, ce qui a pu lui donner la main sur les clés de gestion des réseaux virtuels. L'éditeur n'ayant aucune preuve formelle que ces clés ont été consultées mais ne pouvant pas non plus l'exclure, il recommande cette action par mesure de prévention. De plus, bien que l'éditeur ait renouvelé ses propres clés et identifiants, le lien entre un réseau et son contrôleur reste inscrit dans l'identifiant du réseau d'origine, nécessitant une intervention active des utilisateurs.",
+        "consequence": "Entre les mains d'un tiers malveillant, ces clés de contrôleurs suffiraient à modifier les réglages d'un réseau ou à y introduire un appareil non autorisé qui serait alors considéré comme de confiance au sein du VPN maillé. Pour les administrateurs systèmes et les utilisateurs finaux, cette situation implique un travail de migration manuel conséquent pour recréer les réseaux et y réassigner chaque machine afin de garantir l'intégrité et la sécurité de leur infrastructure à distance.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-2269419",
       "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
@@ -2686,50 +2734,6 @@
         "quoi": "De nombreux utilisateurs font face à des échecs d'installation lors de leur dernière mise à jour de Windows 11. Microsoft soutient de son côté que ce dysfonctionnement d'installation se limite exclusivement aux ordinateurs équipés au préalable d'une version préliminaire d'octobre 2026, bien que les nombreux témoignages partagés sur les forums spécialisés contredisent cette version officielle.",
         "pourquoi": "L'éditeur Microsoft tente d'expliquer l'origine technique de ces anomalies en pointant du doigt l'utilisation préalable de versions d'évaluation par les utilisateurs. En face, la communauté des utilisateurs et les participants des forums en ligne interviennent pour partager leurs expériences, remettant en cause la communication officielle de l'entreprise sur l'étendue réelle du problème.",
         "consequence": "Pour les utilisateurs finaux et les administrateurs systèmes, ces échecs de mise à jour génèrent de la frustration, une perte de temps en résolution de problèmes et des risques potentiels de stabilité sur les postes de travail. Quant à l'éditeur Microsoft, cet événement met en lumière un décalage entre ses déclarations officielles et la réalité du terrain rapportée par la communauté, ce qui peut affecter la confiance envers ses processus de déploiement.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2321187",
-      "title": "Comment obtenir Microsoft Solitaire gratuitement et sans publicité, 4 méthodes",
-      "description": "Le jeu Solitaire de Microsoft coûte désormais 20 dollars pour un abonnement annuel sans publicité. Mais nous avons trouvé des moyens de contourner cette restriction.",
-      "link": "https://www.zdnet.fr/actualites/comment-obtenir-microsoft-solitaire-gratuitement-et-sans-publicite-4-methodes-510141.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T11:12:14+00:00",
-      "published_ts": 1797333134,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Microsoft Solitaire est une suite de jeux de cartes classique intégrée historiquement aux systèmes d'exploitation Windows. Aujourd'hui, Microsoft propose une version moderne appelée Microsoft Solitaire Collection, qui inclut des publicités intégrées pour monétiser l'usage gratuit du logiciel.",
-        "quoi": "L'éditeur a instauré un modèle économique payant pour supprimer les publicités, facturé 20 dollars par an via un abonnement. Des méthodes alternatives ont été identifiées pour permettre aux utilisateurs de continuer à jouer sans publicité sans avoir à souscrire à cet abonnement annuel.",
-        "pourquoi": "Microsoft cherche à maximiser les revenus générés par ses applications grand public en introduisant des modèles d'abonnement récurrents. De leur côté, les utilisateurs cherchent des solutions pour contourner ces restrictions financières afin de retrouver une expérience de jeu fluide et sans interruption publicitaire.",
-        "consequence": "Pour les utilisateurs finaux, cela signifie une recherche accrue de solutions de contournement pour éviter le coût de l'abonnement. Pour Microsoft, cette stratégie illustre une volonté de transformer des logiciels utilitaires gratuits en sources de revenus stables, ce qui peut toutefois nuire à l'image de simplicité associée aux jeux classiques de Windows.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-5240892",
-      "title": "La Liga voulait bloquer 217 080 sites en 14 minutes, ProtonVPN dit non",
-      "description": "Face aux exigences de La Liga, de DAZN ou encore de Canal+ et de la LFP, les services de VPN et de DNS alternatifs se rebiffent. Le bras de fer s'intensifie en Europe.",
-      "link": "https://www.zdnet.fr/actualites/piratage-vises-par-des-mesures-restrictives-vpn-et-dns-alternatifs-font-de-la-resistance-510104.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T10:12:54+00:00",
-      "published_ts": 1797329574,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur du streaming sportif fait face à une recrudescence de la lutte contre le piratage, impliquant des acteurs majeurs comme La Liga, DAZN, Canal+ et la LFP. Pour contrer ces pratiques, les ayants droit sollicitent le blocage massif de sites via les fournisseurs de VPN (Virtual Private Network), des outils qui sécurisent et masquent l'adresse IP des utilisateurs, et les services DNS (Domain Name System), qui traduisent les noms de domaine en adresses IP pour naviguer sur le web.",
-        "quoi": "La Liga a formulé une demande visant à bloquer instantanément 217 080 sites web en seulement 14 minutes, une requête massive visant à couper l'accès aux plateformes de diffusion illégale. En réponse, ProtonVPN, un fournisseur de services VPN, a officiellement refusé de se plier à cette exigence, marquant une résistance notable face aux pressions exercées par les organisations sportives et les diffuseurs.",
-        "pourquoi": "Ce bras de fer oppose les détenteurs de droits de diffusion, qui cherchent à protéger leurs revenus économiques contre le streaming illicite, aux fournisseurs de services de protection de la vie privée. Ces derniers estiment que de telles demandes de blocage automatisé et massif menacent la neutralité du net et leur mission fondamentale de garantir l'anonymat et la liberté d'accès à l'information pour leurs utilisateurs.",
-        "consequence": "Cette situation crée une tension croissante en Europe entre les régulateurs et les entreprises technologiques, posant un défi pour les administrateurs réseaux qui doivent naviguer entre conformité légale et éthique de service. Pour les utilisateurs finaux, cela soulève des questions sur la pérennité de l'accès aux outils de contournement, tandis que pour les éditeurs, cela illustre la difficulté croissante de faire appliquer des mesures de blocage à l'échelle mondiale face à des infrastructures décentralisées.",
         "generated_by": "gemini"
       }
     }
