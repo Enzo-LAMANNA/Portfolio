@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:54:30.188890+00:00",
+  "updated_at": "2026-12-27T22:00:25.161066+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,101 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-4342745",
+      "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+      "description": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait.",
+      "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Développeur",
+        "IA",
+        "Open Source"
+      ],
+      "published_at": "2026-12-27T18:39:00+00:00",
+      "published_ts": 1798396740,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le paysage du développement logiciel évolue rapidement avec l'émergence d'outils conçus spécifiquement pour les agents d'intelligence artificielle. Un langage système est un langage de programmation, comme Rust ou C++, permettant de gérer directement les ressources matérielles d'un ordinateur, tandis que le WebAssembly est un format binaire permettant d'exécuter du code haute performance dans les navigateurs web.",
+        "quoi": "L'équipe Anomaly a lancé Blood, un langage système open source capable de générer des exécutables natifs et des modules WebAssembly sans utiliser de garbage collector, un mécanisme automatique de nettoyage de la mémoire souvent gourmand en ressources. Le langage se distingue par une architecture optimisée pour la vitesse, utilisant un système de cache intelligent qui permet de vérifier et tester uniquement les portions de code modifiées, réduisant drastiquement les temps de compilation.",
+        "pourquoi": "Face à la prolifération des agents IA qui génèrent du code à une vitesse fulgurante, les développeurs comme Kit Langton ont identifié un goulot d'étranglement : le temps d'attente lié à la compilation et aux tests. Anomaly a donc créé Blood pour répondre à ce besoin de réactivité, allant jusqu'à réécrire le compilateur du langage en Blood lui-même pour gagner en efficacité, dans un contexte où la création de langages spécialisés devient une tendance forte, illustrée également par l'initiative Rattle d'Anthropic.",
+        "consequence": "Pour les développeurs et les entreprises, Blood promet une accélération significative des cycles de développement assistés par IA, avec des temps de vérification de modification extrêmement courts, comme les 0,2 seconde observées sur une base de 3,6 millions de lignes. Par ailleurs, la mise à disposition d'outils en ligne de commande dérivés, tels que bgrep ou bjq, permet aux utilisateurs d'adopter cet écosystème sans nécessairement réécrire l'intégralité de leurs projets, facilitant ainsi une transition technologique vers des outils optimisés pour l'ère de l'IA.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-7208759",
+      "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+      "description": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés.",
+      "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Apple",
+        "Linux",
+        "Mac"
+      ],
+      "published_at": "2026-12-27T17:16:50+00:00",
+      "published_ts": 1798391810,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Le projet Asahi Linux est une initiative communautaire visant à porter le système d'exploitation Linux sur les ordinateurs Apple équipés de puces propriétaires Apple Silicon, comme les séries M3 et M5. Le noyau Linux, quant à lui, est le cœur du système qui fait le pont entre le matériel physique et les logiciels utilisés par l'utilisateur.",
+        "quoi": "L'intégration du support pour les puces Apple M5 a été officialisée dans le noyau Linux 7.5, marquant une avancée majeure pour la compatibilité matérielle. Parallèlement, les utilisateurs de modèles équipés de puces M3 bénéficient désormais de la virtualisation accélérée, une technologie permettant de faire tourner des systèmes d'exploitation virtuels avec des performances proches de la machine réelle.",
+        "pourquoi": "Cette avancée est le fruit du travail acharné des développeurs du projet Asahi Linux, qui effectuent une ingénierie inverse complexe pour comprendre le fonctionnement fermé des puces Apple. L'objectif est de permettre aux utilisateurs de choisir leur système d'exploitation tout en garantissant une expérience fluide sur du matériel haut de gamme qui, par défaut, est verrouillé par Apple.",
+        "consequence": "Pour les utilisateurs, cela signifie une meilleure prise en charge du matériel récent, bien que l'installation reste réservée à un public averti car macOS demeure indispensable pour certaines fonctionnalités critiques. Pour les administrateurs et passionnés, cette progression renforce la viabilité de Linux sur les machines Apple, offrant une alternative robuste pour ceux qui souhaitent s'affranchir de l'écosystème propriétaire tout en conservant la puissance de calcul des puces M3 et M5.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-4888153",
+      "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+      "description": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez.",
+      "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Apple",
+        "Cybersécurité",
+        "iOS"
+      ],
+      "published_at": "2026-12-27T16:00:00+00:00",
+      "published_ts": 1798387200,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "AirDrop est une fonctionnalité native des appareils Apple permettant le transfert rapide de fichiers entre terminaux situés à proximité via Bluetooth et Wi-Fi. Cette technologie est largement utilisée par le grand public pour partager des documents, des photos ou des vidéos sans avoir recours à un service cloud ou à une connexion internet.",
+        "quoi": "Une vulnérabilité critique a été identifiée dans la gestion des fichiers reçus via AirDrop sur les iPhone. Cette faille permettait à un attaquant de prendre le contrôle total d'un appareil cible en envoyant simplement un fichier malveillant, tel qu'un PDF, sans que l'utilisateur n'ait besoin d'interagir ou de cliquer sur quoi que ce soit.",
+        "pourquoi": "Apple a dû réagir rapidement face à cette menace sécuritaire majeure qui exploitait une faille dans le traitement des données entrantes. La correction apportée par la mise à jour iOS 17.3.1 est essentielle pour empêcher l'exploitation de cette vulnérabilité par des attaquants cherchant à compromettre la confidentialité et l'intégrité des données des utilisateurs.",
+        "consequence": "Pour les utilisateurs finaux, le risque de compromission totale de leur appareil est éliminé par l'installation immédiate de la mise à jour iOS 17.3.1. Pour les administrateurs de parcs informatiques en entreprise, cette situation souligne l'importance cruciale de déployer rapidement les correctifs de sécurité sur l'ensemble des terminaux mobiles pour prévenir toute intrusion malveillante.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-2296587",
+      "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+      "description": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer.",
+      "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Vulnérabilité"
+      ],
+      "published_at": "2026-12-27T13:28:00+00:00",
+      "published_ts": 1798378080,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "MongoDB Ops Manager est une plateforme logicielle utilisée par les entreprises pour gérer, déployer et surveiller leurs bases de données MongoDB à grande échelle. Une base de données est le cœur numérique d'une organisation où sont stockées toutes les informations critiques, et l'administrateur est le profil utilisateur possédant les droits les plus élevés pour contrôler cet environnement.",
+        "quoi": "Une vulnérabilité critique, référencée sous l'identifiant CVE-2026-155101, a été découverte au sein de MongoDB Ops Manager. Cette faille de sécurité permet à un attaquant de modifier le mot de passe du compte administrateur, lui offrant ainsi un accès total et non autorisé à la gestion de la base de données.",
+        "pourquoi": "Cette alerte est émise par l'éditeur MongoDB pour protéger ses clients contre une exploitation malveillante de leur infrastructure. La découverte de cette faille souligne l'importance cruciale de maintenir les outils de gestion à jour, car une telle vulnérabilité représente une cible de choix pour des attaquants cherchant à prendre le contrôle complet des données sensibles d'une entreprise.",
+        "consequence": "Pour les administrateurs systèmes, cette faille impose une intervention immédiate afin d'appliquer les correctifs fournis par l'éditeur et sécuriser les accès. Si cette mise à jour n'est pas effectuée, l'entreprise s'expose à une compromission totale de ses données, pouvant entraîner des fuites d'informations, des interruptions de service ou des manipulations malveillantes sur les bases de données critiques.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-3836309",
       "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
@@ -2645,98 +2740,6 @@
         "quoi": "Google a dévoilé de nouvelles capacités pour son agent IA Gemini, lui permettant désormais de rédiger des e-mails de façon proactive, de gérer l'agenda de l'utilisateur et d'effectuer des appels téléphoniques vers des entreprises. Cette mise à jour positionne Google comme un concurrent direct des solutions d'agents autonomes développées par Meta et OpenAI, bien que la fonctionnalité soit actuellement restreinte au marché américain.",
         "pourquoi": "Cette course à l'innovation est motivée par une stratégie de domination du marché de l'IA grand public, où chaque géant technologique cherche à intégrer son assistant au cœur de l'écosystème numérique des utilisateurs. En proposant ces services gratuitement, Google cherche à fidéliser sa base d'utilisateurs face à la concurrence intense de Meta et OpenAI, tout en démontrant la supériorité de son intégration logicielle.",
         "consequence": "Pour les utilisateurs finaux, cette évolution promet un gain de productivité significatif grâce à l'automatisation de tâches administratives chronophages. Toutefois, cette disponibilité limitée aux États-Unis crée une fracture numérique temporaire, tandis que les entreprises et administrateurs devront anticiper les défis liés à la sécurité des données et à la gestion des accès que ces agents autonomes manipulant des informations personnelles vont engendrer.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8472252",
-      "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
-      "description": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait.",
-      "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Apple",
-        "Cybersécurité",
-        "iOS"
-      ],
-      "published_at": "2026-12-15T13:55:00+00:00",
-      "published_ts": 1797342900,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Le paysage de la sécurité mobile est confronté à une nouvelle vulnérabilité critique touchant les systèmes d'exploitation mobiles d'Apple. Pour les lecteurs non techniques, une faille zero-day est une faille de sécurité informatique qui était inconnue jusqu'alors des équipes de développement et pour laquelle aucun correctif n'est encore disponible au moment de sa divulgation.",
-        "quoi": "Une vulnérabilité baptisée Hotd0g et qualifiée de zero-day a été publiée directement sur la plateforme GitHub. Cette faille de sécurité concerne les systèmes iOS et iPadOS, permettant concrètement à une application malveillante d'obtenir la capacité de lire mais aussi de modifier les données appartenant à d'autres applications installées sur l'iPhone ou l'iPad.",
-        "pourquoi": "Cette publication publique émane de chercheurs ou d'acteurs de la communauté de la cybersécurité qui ont choisi de partager cette découverte sur GitHub, bien que les motivations précises ou les détails de l'implémentation technique exacte restent restreints par les éléments fournis. La mise en lumière de telles vulnérabilités s'inscrit généralement dans la volonté de tester la robustesse des environnements cloisonnés d'Apple et de pousser l'éditeur à réagir rapidement.",
-        "consequence": "Pour les utilisateurs finaux, cette faille représente un risque majeur pour la confidentialité et l'intégrité de leurs données personnelles stockées dans différentes applications sur leur smartphone ou leur tablette. Pour Apple et l'écosystème de sécurité, cette publication sur GitHub oblige les équipes à enquêter d'urgence et à préparer un correctif de sécurité pour combler cette brèche avant qu'elle ne soit massivement exploitée par des individus malveillants.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1378494",
-      "title": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
-      "description": "Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur.",
-      "link": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Linux",
-        "Microsoft",
-        "Open Source"
-      ],
-      "published_at": "2026-12-15T12:50:52+00:00",
-      "published_ts": 1797339052,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le site IT-Connect rapporte l'émergence d'un nouvel outil nommé Rusty Teams, un client alternatif pour la plateforme de communication Microsoft Teams. Pour les lecteurs moins familiers, un 'client open source' désigne un logiciel dont le code source est public et modifiable par tous, tandis que 'Rust' est un langage de programmation moderne très apprécié pour sa robustesse et sa sécurité en matière de gestion mémoire.",
-        "quoi": "L'actualité met en avant le lancement de Rusty Teams, un client Microsoft Teams développé en Rust et compatible avec les systèmes d'exploitation Windows, Linux et macOS. Sa particularité technique majeure est qu'il parvient à fonctionner en s'affranchissant du processus de consentement administrateur habituellement requis.",
-        "pourquoi": "Cette initiative portée par la communauté open source répond à un besoin d'alternative aux applications officielles, souvent plus lourdes ou restreintes sur certains systèmes comme Linux. Le choix du langage Rust s'explique par la volonté d'offrir des performances élevées et une meilleure fiabilité, tandis que le contournement du consentement administrateur vise à faciliter le déploiement rapide de l'outil par les utilisateurs.",
-        "consequence": "Pour les utilisateurs finaux, notamment sous Linux, cela représente une opportunité d'accéder plus facilement à Teams sans dépendre des versions officielles parfois délaissées. En revanche, pour les administrateurs systèmes et les entreprises, cette capacité à contourner le consentement administrateur peut poser des défis en matière de gouvernance, de sécurité et de contrôle des applications autorisées sur le réseau de l'organisation.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-5562140",
-      "title": "Le conseil de Linus Torvalds aux développeurs : « Ne prêtez pas attention à tout ce battage autour des LLM » au moins jusqu’en 2027",
-      "description": "Linux 7.4-rc7 est une version monumentale, et elle devrait bien sortir pour Noël, selon le « pingouin en chef ».",
-      "link": "https://www.zdnet.fr/actualites/le-conseil-de-linus-torvalds-aux-developpeurs-ne-pretez-pas-attention-a-tout-ce-battage-autour-des-llm-au-moins-jusquen-2027-510158.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T12:12:32+00:00",
-      "published_ts": 1797336752,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Cette actualité concerne le développement du noyau Linux, le logiciel fondamental qui fait fonctionner de nombreux systèmes informatiques, serveurs et appareils à travers le monde. Linus Torvalds, son créateur historique souvent appelé le « pingouin en chef », s'exprime régulièrement sur l'évolution de l'industrie technologique et la gestion de ses projets open source.",
-        "quoi": "Linus Torvalds a adressé un conseil direct aux développeurs en leur demandant de ne pas prêter attention au battage médiatique autour des LLM (les grands modèles de langage, c'est-à-dire l'intelligence artificielle générative) au moins jusqu'en 2027. Parallèlement, il a indiqué que la version Linux 7.4-rc7 est une mise à jour monumentale qui devrait bien sortir pour Noël.",
-        "pourquoi": "En tant que leader de la communauté Linux, Linus Torvalds cherche à recentrer les efforts des contributeurs sur le code concret et la stabilité du système d'exploitation plutôt que sur les tendances technologiques spéculatives. Cette prise de position vise à maintenir la rigueur légendaire du développement du noyau face à l'effervescence marketing qui entoure l'intelligence artificielle.",
-        "consequence": "Pour les administrateurs systèmes et les développeurs, cette annonce confirme que la priorité de la communauté reste la livraison de versions robustes et majeures comme Linux 7.4-rc7, plutôt que l'intégration précipitée d'outils d'IA. Les utilisateurs finaux et les entreprises peuvent ainsi compter sur la poursuite d'un développement fondé sur la stabilité technique et la fiabilité à long terme du système.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4390627",
-      "title": "Apple reporte la sortie de Siri Recap et Live Rewind afin de « tenir compte des commentaires des utilisateurs »",
-      "description": "Les fonctionnalités d'IA « toujours à l'écoute » d'Apple, qui ont suscité la polémique, ne verront finalement pas le jour cette année.",
-      "link": "https://www.zdnet.fr/actualites/apple-reporte-la-sortie-de-siri-recap-et-live-rewind-afin-de-tenir-compte-des-commentaires-des-utilisateurs-510138.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T11:12:45+00:00",
-      "published_ts": 1797333165,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Apple a récemment annoncé des évolutions pour son assistant vocal Siri, notamment des fonctionnalités d'intelligence artificielle (IA) dites « toujours à l'écoute ». Ces outils, nommés Siri Recap et Live Rewind, visent à analyser et résumer les interactions de l'utilisateur en temps réel, soulevant des questions légitimes sur la confidentialité et la protection des données personnelles.",
-        "quoi": "Apple a officiellement décidé de reporter le déploiement de Siri Recap et Live Rewind, initialement prévus pour cette année. Ces fonctionnalités, qui devaient permettre une analyse continue des activités de l'utilisateur, ne seront donc pas intégrées aux mises à jour logicielles immédiates de la firme.",
-        "pourquoi": "Cette décision fait suite à une vive polémique concernant le respect de la vie privée et la surveillance constante que ces outils pourraient induire. Apple a choisi de réagir face aux retours critiques de ses utilisateurs, privilégiant une approche plus prudente pour aligner ses innovations technologiques avec les attentes en matière de sécurité et de confidentialité.",
-        "consequence": "Pour les utilisateurs, cela signifie une attente prolongée avant de bénéficier de ces capacités d'IA, mais avec une garantie accrue de protection de leurs données. Pour Apple, ce report permet d'éviter une crise de confiance majeure tout en réévaluant l'architecture de ses outils pour mieux répondre aux standards éthiques et techniques exigés par le public.",
         "generated_by": "gemini"
       }
     }
