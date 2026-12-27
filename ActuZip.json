@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:04:14.720271+00:00",
+  "updated_at": "2026-12-27T12:54:30.188890+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,30 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-3836309",
+      "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+      "description": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger.",
+      "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Microsoft",
+        "SMB"
+      ],
+      "published_at": "2026-12-27T12:00:00+00:00",
+      "published_ts": 1798372800,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne une vulnérabilité critique en cybersécurité affectant les systèmes Windows 11 et Windows Server, référencée sous le nom de CVE-2026-126983. Pour bien comprendre, le protocole SMB (Server Message Block) sert à partager des fichiers et des ressources au sein d'un réseau informatique, tandis que la signature SMB agit comme un cachet de cire numérique pour garantir que personne n'a altéré les messages échangés entre un ordinateur et un serveur.",
+        "quoi": "Microsoft a publié l'avis de sécurité ADV260003 le 23 décembre 2026 pour alerter sur une faille de score CVSS de 7,4 permettant de falsifier la signature SMB. Concrètement, la vulnérabilité repose sur un dysfonctionnement de la fonction SMB Multichannel, activée par défaut, qui réinitialise la numérotation des messages lors de connexions parallèles tout en conservant la clé de signature. En combinant cette faiblesse avec l'algorithme AES-GMAC utilisé par les machines récentes, un attaquant peut analyser les signatures, déduire le moyen de signer ses propres messages et usurper l'identité d'un utilisateur.",
+        "pourquoi": "Cette faille a été mise en lumière suite à l'utilisation par défaut de l'algorithme performant AES-GMAC sur les systèmes récents comme Windows 11 et Windows Server 2022, qui nécessite un nonce (une valeur à usage unique) calculé à partir du numéro de message. Les versions plus anciennes comme Windows 10 et Windows Server 2019 ne sont pas concernées car elles utilisent l'ancien algorithme AES-CMAC. De plus, Samba, l'implémentation open source de SMB, a également été touchée mais a corrigé le problème dès le 10 décembre 2026, tandis que Microsoft n'a pas encore publié de correctif officiel.",
+        "consequence": "En l'absence de correctif de la part de Microsoft, les entreprises et les administrateurs systèmes se trouvent exposés à des risques majeurs de sécurité. Un attaquant capable d'intercepter le trafic réseau peut lire, modifier ou supprimer des fichiers partagés sans même posséder de compte sur le serveur cible. Pour les utilisateurs finaux, cela se traduit par une compromission totale de la confidentialité et de l'intégrité de leurs données, puisque l'attaquant hérite directement de leurs droits et peut se faire passer pour eux.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-5225556",
       "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
@@ -2713,28 +2737,6 @@
         "quoi": "Apple a officiellement décidé de reporter le déploiement de Siri Recap et Live Rewind, initialement prévus pour cette année. Ces fonctionnalités, qui devaient permettre une analyse continue des activités de l'utilisateur, ne seront donc pas intégrées aux mises à jour logicielles immédiates de la firme.",
         "pourquoi": "Cette décision fait suite à une vive polémique concernant le respect de la vie privée et la surveillance constante que ces outils pourraient induire. Apple a choisi de réagir face aux retours critiques de ses utilisateurs, privilégiant une approche plus prudente pour aligner ses innovations technologiques avec les attentes en matière de sécurité et de confidentialité.",
         "consequence": "Pour les utilisateurs, cela signifie une attente prolongée avant de bénéficier de ces capacités d'IA, mais avec une garantie accrue de protection de leurs données. Pour Apple, ce report permet d'éviter une crise de confiance majeure tout en réévaluant l'architecture de ses outils pour mieux répondre aux standards éthiques et techniques exigés par le public.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-755170",
-      "title": "Apple passerait directement aux puces M7 pour ses nouveaux MacBook",
-      "description": "La production de puces d'Apple s'accélère, et la société fait l'impasse sur les modèles M6 Pro et Max pour se concentrer entièrement sur une toute nouvelle gamme de puces M7.",
-      "link": "https://www.zdnet.fr/actualites/apple-passerait-directement-aux-puces-m7-pour-ses-nouveaux-macbook-510144.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T11:12:41+00:00",
-      "published_ts": 1797333161,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Dans le secteur informatique, la fabrication des processeurs (ou puces) représente le cœur battant des ordinateurs, déterminant leur puissance et leur efficacité énergétique. Apple, géant de la tech, conçoit ses propres processeurs de la gamme \"M\" pour équiper ses ordinateurs portables, les MacBook.",
-        "quoi": "Apple accélère sa cadence de production et décide de sauter l'étape des modèles intermédiaires, à savoir les puces M6 Pro et Max. La marque à la pomme choisit de concentrer tous ses efforts et ses ressources sur le développement d'une toute nouvelle gamme de puces, directement nommée M7.",
-        "pourquoi": "Cette décision stratégique et industrielle prise par Apple vise à optimiser son calendrier de production et à proposer un bond en avant technologique significatif pour ses futurs équipements. En faisant l'impasse sur certaines déclinaisons, l'entreprise redéfinit sa feuille de route pour maintenir sa compétitivité sur le marché des composants haute performance.",
-        "consequence": "Pour les utilisateurs finaux et les entreprises, cette stratégie annonce l'arrivée future de MacBook équipés de générations de processeurs potentiellement plus avancées que prévu, modifiant le cycle habituel de renouvellement du matériel. Les administrateurs systèmes et les professionnels devront s'attendre à intégrer de nouvelles architectures matérielles dans leurs parcs informatiques selon ce calendrier redéfini par Apple.",
         "generated_by": "gemini"
       }
     }
