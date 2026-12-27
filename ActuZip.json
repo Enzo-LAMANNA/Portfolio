@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:35:04.605967+00:00",
+  "updated_at": "2026-12-27T05:04:14.720271+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,29 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-5225556",
+      "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
+      "description": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire.",
+      "link": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Cybersécurité",
+        "Kali Linux"
+      ],
+      "published_at": "2026-12-26T22:00:00+00:00",
+      "published_ts": 1798322400,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Kali Linux est la distribution GNU/Linux de référence en matière de tests d'intrusion et d'audits de sécurité, largement utilisée par les professionnels de la cybersécurité et les étudiants. GNOME est quant à lui un environnement de bureau très populaire qui fournit l'interface graphique permettant aux utilisateurs d'interagir facilement avec leur système d'exploitation.",
+        "quoi": "La version 2026.4 de Kali Linux a officiellement été rendue disponible au téléchargement. Cette nouvelle version intègre notamment l'environnement graphique GNOME 51, un menu des applications entièrement repensé pour améliorer l'ergonomie, ainsi que l'ajout de cinq nouveaux outils de sécurité.",
+        "pourquoi": "Les développeurs et la communauté derrière Kali Linux publient régulièrement ces mises à jour périodiques pour intégrer les dernières évolutions logicielles et maintenir l'efficacité des auditeurs. L'intégration de GNOME 51 et la refonte du menu répondent à un besoin constant d'amélioration de l'expérience utilisateur et de modernisation de l'interface.",
+        "consequence": "Pour les utilisateurs finaux et les administrateurs systèmes, cette mise à jour apporte une interface plus moderne et de nouvelles fonctionnalités offensives ou d'analyse. Il est recommandé de procéder à la mise à jour du système pour bénéficier de ces nouveautés et de l'intégration des cinq nouveaux outils.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-9233292",
       "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
@@ -2712,28 +2735,6 @@
         "quoi": "Apple accélère sa cadence de production et décide de sauter l'étape des modèles intermédiaires, à savoir les puces M6 Pro et Max. La marque à la pomme choisit de concentrer tous ses efforts et ses ressources sur le développement d'une toute nouvelle gamme de puces, directement nommée M7.",
         "pourquoi": "Cette décision stratégique et industrielle prise par Apple vise à optimiser son calendrier de production et à proposer un bond en avant technologique significatif pour ses futurs équipements. En faisant l'impasse sur certaines déclinaisons, l'entreprise redéfinit sa feuille de route pour maintenir sa compétitivité sur le marché des composants haute performance.",
         "consequence": "Pour les utilisateurs finaux et les entreprises, cette stratégie annonce l'arrivée future de MacBook équipés de générations de processeurs potentiellement plus avancées que prévu, modifiant le cycle habituel de renouvellement du matériel. Les administrateurs systèmes et les professionnels devront s'attendre à intégrer de nouvelles architectures matérielles dans leurs parcs informatiques selon ce calendrier redéfini par Apple.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1763887",
-      "title": "Si votre dernière mise à jour de Windows 11 a échoué, voici pourquoi, et ce qu'il faut faire ensuite",
-      "description": "Microsoft affirme que cette erreur d'installation n'a été constatée que sur les PC sur lesquels la version préliminaire d'octobre 2026 avait déjà été installée, mais les témoignages publiés sur les forums d'utilisateurs suggèrent le contraire.",
-      "link": "https://www.zdnet.fr/actualites/si-votre-derniere-mise-a-jour-de-windows-11-a-echoue-voici-pourquoi-et-ce-quil-faut-faire-ensuite-510156.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-15T11:12:39+00:00",
-      "published_ts": 1797333159,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Cette actualité concerne les systèmes d'exploitation Windows 11 de Microsoft et les difficultés rencontrées par certains utilisateurs lors de l'application des dernières mises à jour logicielles. Pour rappel, une mise à jour est un correctif ou une amélioration apportée par un éditeur pour sécuriser et optimiser un système informatique.",
-        "quoi": "De nombreux utilisateurs font face à des échecs d'installation lors de leur dernière mise à jour de Windows 11. Microsoft soutient de son côté que ce dysfonctionnement d'installation se limite exclusivement aux ordinateurs équipés au préalable d'une version préliminaire d'octobre 2026, bien que les nombreux témoignages partagés sur les forums spécialisés contredisent cette version officielle.",
-        "pourquoi": "L'éditeur Microsoft tente d'expliquer l'origine technique de ces anomalies en pointant du doigt l'utilisation préalable de versions d'évaluation par les utilisateurs. En face, la communauté des utilisateurs et les participants des forums en ligne interviennent pour partager leurs expériences, remettant en cause la communication officielle de l'entreprise sur l'étendue réelle du problème.",
-        "consequence": "Pour les utilisateurs finaux et les administrateurs systèmes, ces échecs de mise à jour génèrent de la frustration, une perte de temps en résolution de problèmes et des risques potentiels de stabilité sur les postes de travail. Quant à l'éditeur Microsoft, cet événement met en lumière un décalage entre ses déclarations officielles et la réalité du terrain rapportée par la communauté, ce qui peut affecter la confiance envers ses processus de déploiement.",
         "generated_by": "gemini"
       }
     }
