@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:00:25.161066+00:00",
+  "updated_at": "2026-12-28T05:37:55.106376+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,30 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-4088400",
+      "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+      "description": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer.",
+      "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Nginx",
+        "Open Source"
+      ],
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "published_ts": 1798434000,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne authentik, un fournisseur d'identité open source et auto-hébergé qui sert de SSO, c'est-à-dire un système centralisé permettant de gérer une connexion unique pour accéder à plusieurs applications. Dans ce mécanisme, NGINX agit comme un serveur web de premier plan qui intercepte les requêtes des utilisateurs et s'appuie sur authentik (via son composant outpost) pour filtrer les accès et bloquer les personnes non connectées.",
+        "quoi": "Une faille critique référencée CVE-2026-160086, affichant un score CVSS de 9,1 sur 10, a été identifiée dans l'intégration entre authentik et NGINX. Cette vulnérabilité permet à un utilisateur non authentifié d'accéder directement à une application protégée sans fournir le moindre mot de passe, alors que le correctif officiel est disponible depuis le 25 novembre 2026.",
+        "pourquoi": "Le problème technique provient d'une divergence d'interprétation des chemins d'URL entre NGINX et l'outpost d'authentik, notamment autour du préfixe /outpost.goauthentik.io réservé aux pages de connexion publiques. En utilisant des caractères encodés bien choisis, les attaquants trompent le système qui valide faussement l'accès, tandis que la diffusion tardive de l'identifiant CVE, un mois après le bulletin de sécurité initial, a retardé la prise de conscience des administrateurs dont la veille dépend de ces alertes.",
+        "consequence": "Les entreprises et administrateurs systèmes risquent de voir leurs applications hébergées compromises, car des exploits circulent activement en ligne pour exploiter cette brèche. Les utilisateurs finaux s'exposent à une perte de confidentialité de leurs données, tandis que les équipes techniques doivent auditer leurs serveurs et appliquer d'urgence le correctif de novembre pour neutraliser le risque.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-4342745",
       "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
@@ -2718,28 +2742,6 @@
         "quoi": "Un rapport récent d'Accenture révèle un décalage critique dans l'adoption technologique : si 95 % des entreprises ont intégré l'IA dans leurs processus, seulement 10 % d'entre elles ont mis en place des mesures de sécurité adéquates. Ce constat souligne une vulnérabilité généralisée face à la montée en puissance des cyberattaques qui exploitent elles-mêmes les capacités de l'IA pour devenir plus sophistiquées.",
         "pourquoi": "Le cabinet de conseil Accenture met en lumière cette tendance pour alerter sur la vitesse à laquelle les menaces évoluent par rapport aux défenses organisationnelles. Les entreprises privilégient souvent l'innovation et la rapidité d'exécution au détriment de la gouvernance des données, créant ainsi des failles que les attaquants exploitent pour automatiser leurs intrusions ou contourner les protections classiques.",
         "consequence": "Pour les administrateurs systèmes et les responsables de la sécurité, cette situation impose une urgence de mise en conformité et de renforcement des protocoles de protection autour des outils d'IA. Les entreprises s'exposent à des risques accrus de fuites de données sensibles et d'attaques automatisées, ce qui nécessite une refonte rapide des stratégies de défense pour ne pas laisser les infrastructures numériques sans protection face à des menaces de plus en plus intelligentes.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9951769",
-      "title": "La réponse de Google à Meta Muse et OpenAI Dots est arrivée, et elle est gratuite (mais pas chez nous)",
-      "description": "Le nouvel agent IA Gemini peut rédiger les e-mails de manière proactive, gérer votre agenda et même appeler des entreprises à votre place. Voici comment cela fonctionne, aux Etats-Unis pour l'instant.",
-      "link": "https://www.zdnet.fr/actualites/la-reponse-de-google-a-meta-muse-et-openai-dots-est-arrivee-et-elle-est-gratuite-mais-pas-chez-nous-510303.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-16T01:12:30+00:00",
-      "published_ts": 1797383550,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur de l'intelligence artificielle générative est en pleine effervescence avec l'émergence des agents IA, des programmes capables d'exécuter des tâches complexes de manière autonome. Ces outils, comme Gemini de Google, Muse de Meta ou Dots d'OpenAI, visent à automatiser des actions quotidiennes en interagissant directement avec les applications et services numériques de l'utilisateur.",
-        "quoi": "Google a dévoilé de nouvelles capacités pour son agent IA Gemini, lui permettant désormais de rédiger des e-mails de façon proactive, de gérer l'agenda de l'utilisateur et d'effectuer des appels téléphoniques vers des entreprises. Cette mise à jour positionne Google comme un concurrent direct des solutions d'agents autonomes développées par Meta et OpenAI, bien que la fonctionnalité soit actuellement restreinte au marché américain.",
-        "pourquoi": "Cette course à l'innovation est motivée par une stratégie de domination du marché de l'IA grand public, où chaque géant technologique cherche à intégrer son assistant au cœur de l'écosystème numérique des utilisateurs. En proposant ces services gratuitement, Google cherche à fidéliser sa base d'utilisateurs face à la concurrence intense de Meta et OpenAI, tout en démontrant la supériorité de son intégration logicielle.",
-        "consequence": "Pour les utilisateurs finaux, cette évolution promet un gain de productivité significatif grâce à l'automatisation de tâches administratives chronophages. Toutefois, cette disponibilité limitée aux États-Unis crée une fracture numérique temporaire, tandis que les entreprises et administrateurs devront anticiper les défis liés à la sécurité des données et à la gestion des accès que ces agents autonomes manipulant des informations personnelles vont engendrer.",
         "generated_by": "gemini"
       }
     }
