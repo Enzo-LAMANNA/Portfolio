@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:37:55.106376+00:00",
+  "updated_at": "2026-12-28T16:00:09.849044+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,146 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-4652750",
+      "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+      "description": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.",
+      "link": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Microsoft",
+        "Teams"
+      ],
+      "published_at": "2026-12-28T15:36:00+00:00",
+      "published_ts": 1798472160,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "Microsoft Teams est un outil incontournable de communication collaborative en entreprise, intégrant des fonctionnalités de messagerie instantanée, de partage de fichiers et de visioconférence. La fonction Weaponizable File Protection de Teams agit comme un bouclier de sécurité en bloquant automatiquement la transmission de fichiers potentiellement dangereux dans les chats et les canaux pour protéger l'infrastructure informatique.",
+        "quoi": "Jusqu'à présent figée et imposée par Microsoft avec une liste de 53 extensions, la liste des fichiers bloqués dans les conversations peut désormais être personnalisée par les administrateurs informatiques. Ces derniers ont la possibilité d'ajouter ou de retirer des extensions de fichiers selon les besoins spécifiques de leur organisation, une nouveauté passée au statut « Lancé » en décembre 2026.",
+        "pourquoi": "Microsoft a introduit cette flexibilité pour répondre aux limites de sa configuration par défaut, qui oublie curieusement des formats à risque comme les scripts PowerShell (ps1), JavaScript (js), les classeurs Excel avec macros (xlsm) ou encore les archives (zip, 7z, rar). Toutefois, l'éditeur prévient que modifier cette liste désactive les mises à jour automatiques des extensions bloquées, transférant ainsi la responsabilité de la veille et de la maintenance sur les équipes techniques des entreprises.",
+        "consequence": "Pour les administrateurs systèmes, cela offre une maîtrise accrue mais implique une vigilance accrue pour enrichir manuellement la liste de sécurité. Lorsqu'un message est bloqué, l'expéditeur ne peut pas le faire passer et doit retirer la pièce jointe, tandis que le destinataire est informé du blocage sans pouvoir lire le contenu du message, ce qui renforce la posture de sécurité globale de l'organisation face aux menaces véhiculées par fichiers.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8925847",
+      "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
+      "description": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE.",
+      "link": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Linux",
+        "Open Source",
+        "Proxmox"
+      ],
+      "published_at": "2026-12-28T14:57:16+00:00",
+      "published_ts": 1798469836,
+      "ai_summary": {
+        "badge": "Mise à jour",
+        "contexte": "CachyOS est une distribution Linux basée sur Arch Linux, réputée pour ses optimisations de performance et son noyau dédié. Proxmox VE est une plateforme de virtualisation open source permettant de gérer des machines virtuelles (VM) et des conteneurs, tandis que le cloud désigne des serveurs distants accessibles via Internet pour héberger des services.",
+        "quoi": "L'équipe de CachyOS a officiellement lancé 'CachyOS Server Edition', une version adaptée aux serveurs, disponible via des images prêtes à l'emploi pour Proxmox VE, le cloud et les conteneurs. Cette édition intègre un noyau spécifique, 'linux-cachyos-server', et propose des variantes optimisées pour différentes architectures de processeurs, notamment x86-64-v3 et v4.",
+        "pourquoi": "Après une année de développement, le projet CachyOS souhaite étendre son influence au-delà du poste de travail pour répondre aux besoins de performance dans les environnements serveurs. Cette stratégie vise à offrir aux administrateurs système une distribution Linux hautement réactive, capable de tirer pleinement parti des instructions processeurs modernes comme l'AVX2.",
+        "consequence": "Les administrateurs système bénéficient désormais d'une base optimisée pour leurs déploiements, bien qu'ils doivent rester vigilants : le compte root est verrouillé par défaut et le pare-feu n'est pas activé automatiquement. Il incombe donc aux utilisateurs de configurer manuellement les règles nftables et le durcissement SSH fournis par le système pour garantir la sécurité de leurs serveurs.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-260682",
+      "title": "Deux français de plus reliés au groupe « Shinyhunters » par la justice américaine",
+      "description": "Un nouvel acte d’accusation américain vise deux jeunes hommes, déjà poursuivis par la justice française.",
+      "link": "https://www.zdnet.fr/actualites/deux-francais-de-plus-relies-au-groupe-shinyhunters-par-la-justice-americaine-510993.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-28T10:12:45+00:00",
+      "published_ts": 1798452765,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le groupe « Shinyhunters » est un collectif de cybercriminels notoire, spécialisé dans le vol et la revente de bases de données sensibles dérobées à des entreprises. Dans le domaine de la cybersécurité, un acte d'accusation est un document juridique formel par lequel une autorité judiciaire, ici américaine, engage des poursuites pénales contre des individus suspectés d'avoir commis des infractions numériques graves.",
+        "quoi": "La justice américaine a émis un nouvel acte d'accusation ciblant deux jeunes hommes de nationalité française. Ces individus étaient déjà dans le viseur des autorités judiciaires françaises pour leur implication présumée dans les activités malveillantes du groupe Shinyhunters.",
+        "pourquoi": "Cette action coordonnée entre les systèmes judiciaires français et américain souligne la dimension internationale de la lutte contre la cybercriminalité. Les régulateurs cherchent à démanteler les réseaux de hackers en multipliant les poursuites transfrontalières, afin de décourager les attaquants qui pensent pouvoir échapper à la justice en opérant depuis différents pays.",
+        "consequence": "Pour les cybercriminels, cette coopération accrue réduit considérablement leur sentiment d'impunité et complique leurs déplacements internationaux. Pour les entreprises et les utilisateurs finaux, cela représente un signal fort de la part des autorités, visant à renforcer la protection des données personnelles et à dissuader les futurs acteurs malveillants de s'attaquer aux infrastructures numériques.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-618325",
+      "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+      "description": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger.",
+      "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Docker",
+        "PHP"
+      ],
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "published_ts": 1798452000,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Adminer est un outil de gestion de bases de données très populaire, souvent utilisé comme alternative légère à phpMyAdmin pour administrer des serveurs via une interface web. Dans ce contexte, une base de données est un espace de stockage structuré pour les informations d'un site, tandis qu'un serveur web est la machine qui héberge ces données et les rend accessibles aux utilisateurs via Internet.",
+        "quoi": "Une vulnérabilité critique a été identifiée au sein de l'outil Adminer, permettant à un attaquant d'exécuter du code malveillant directement sur le serveur web. Cette faille est particulièrement dangereuse car elle peut être exploitée sans nécessiter de mot de passe, contournant ainsi le mécanisme d'authentification standard de l'application.",
+        "pourquoi": "Cette découverte met en lumière les risques liés aux outils d'administration exposés sur le web, qui deviennent des cibles privilégiées pour les attaquants cherchant à prendre le contrôle total d'un serveur. La communauté de sécurité souligne l'importance de sécuriser les environnements PHP, Docker et Debian, car ces composants forment l'infrastructure logicielle sur laquelle repose l'outil vulnérable.",
+        "consequence": "Pour les administrateurs systèmes, cette faille impose une mise à jour immédiate des instances d'Adminer pour éviter une compromission totale du serveur. Les entreprises utilisant cet outil s'exposent à des risques majeurs de vol de données ou de prise de contrôle de leur infrastructure, nécessitant une vigilance accrue sur la configuration et le déploiement de leurs services web.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-9340078",
+      "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
+      "description": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles.",
+      "link": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Open Source"
+      ],
+      "published_at": "2026-12-28T08:00:00+00:00",
+      "published_ts": 1798444800,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le domaine de l'administration système (Sysadmin), de la cybersécurité et de l'auto-hébergement repose sur des outils open source, c'est-à-dire des logiciels dont le code source est librement accessible et modifiable par tous. Ces solutions permettent aux professionnels et aux passionnés de gérer leurs infrastructures informatiques, de protéger leurs réseaux ou d'héberger leurs propres services sans dépendre de solutions propriétaires fermées.",
+        "quoi": "L'article propose une compilation récapitulative de 24 outils open source mis en avant lors d'un calendrier de l'Avent dédié en 2026. Cette sélection couvre un large spectre de besoins techniques, allant de la maintenance des serveurs à la sécurisation des données et à la mise en place de services auto-hébergés.",
+        "pourquoi": "Cette initiative vise à mettre en lumière la richesse et la diversité de l'écosystème open source pour la communauté IT. En partageant ces ressources, l'auteur souhaite encourager l'adoption de solutions transparentes et collaboratives, tout en offrant aux administrateurs et aux curieux une base de connaissances pratique pour enrichir leur boîte à outils technique.",
+        "consequence": "Pour les administrateurs systèmes et les professionnels de la cybersécurité, ce récapitulatif constitue une ressource précieuse pour découvrir de nouveaux logiciels capables d'optimiser leurs flux de travail ou de renforcer leur posture de sécurité. Les utilisateurs finaux et les entreprises bénéficient ainsi d'une meilleure visibilité sur les alternatives disponibles pour gagner en autonomie numérique et réduire leur dépendance aux éditeurs de logiciels commerciaux.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-6433325",
+      "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+      "description": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir.",
+      "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Open Source",
+        "Proxmox",
+        "Smart Home"
+      ],
+      "published_at": "2026-12-28T06:15:00+00:00",
+      "published_ts": 1798438500,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Home Assistant est une plateforme open source populaire permettant de centraliser et de piloter les objets connectés d'une maison, créant ainsi un écosystème domotique privé. Pour fonctionner, ce logiciel nécessite un système d'exploitation dédié, souvent installé sur des mini-ordinateurs comme le Raspberry Pi ou au sein d'une machine virtuelle (VM), qui est une simulation logicielle d'un ordinateur physique tournant sur un hyperviseur comme Proxmox VE.",
+        "quoi": "Le développeur Franck Nijhof a lancé Home Assistant Installer 1.0, une application officielle gratuite disponible sur Windows, macOS et Linux. Cet outil simplifie radicalement le déploiement de Home Assistant OS en automatisant la configuration matérielle pour les Raspberry Pi, les mini-PC et surtout les serveurs Proxmox VE, où il crée et paramètre automatiquement la machine virtuelle avec des réglages optimisés.",
+        "pourquoi": "L'objectif est de réduire la barrière technique pour les utilisateurs souhaitant installer un serveur domotique, en remplaçant les scripts tiers non officiels par une solution standardisée et maintenue par l'éditeur. Cette initiative stratégique vise à offrir une expérience d'installation plus fiable et sécurisée, tout en garantissant que la configuration de la machine virtuelle respecte les meilleures pratiques de performance et de compatibilité.",
+        "consequence": "Pour les utilisateurs et les administrateurs de homelab, cette nouveauté permet un gain de temps significatif et une installation plus propre sans nécessiter de compétences avancées en ligne de commande. Toutefois, il est crucial de noter que cet outil est strictement réservé aux nouvelles installations : il ne permet ni la mise à jour d'un système existant, ni la migration de données depuis une instance déjà en service.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-4088400",
       "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
@@ -34,6 +174,28 @@
         "quoi": "Une faille critique référencée CVE-2026-160086, affichant un score CVSS de 9,1 sur 10, a été identifiée dans l'intégration entre authentik et NGINX. Cette vulnérabilité permet à un utilisateur non authentifié d'accéder directement à une application protégée sans fournir le moindre mot de passe, alors que le correctif officiel est disponible depuis le 25 novembre 2026.",
         "pourquoi": "Le problème technique provient d'une divergence d'interprétation des chemins d'URL entre NGINX et l'outpost d'authentik, notamment autour du préfixe /outpost.goauthentik.io réservé aux pages de connexion publiques. En utilisant des caractères encodés bien choisis, les attaquants trompent le système qui valide faussement l'accès, tandis que la diffusion tardive de l'identifiant CVE, un mois après le bulletin de sécurité initial, a retardé la prise de conscience des administrateurs dont la veille dépend de ces alertes.",
         "consequence": "Les entreprises et administrateurs systèmes risquent de voir leurs applications hébergées compromises, car des exploits circulent activement en ligne pour exploiter cette brèche. Les utilisateurs finaux s'exposent à une perte de confidentialité de leurs données, tandis que les équipes techniques doivent auditer leurs serveurs et appliquer d'urgence le correctif de novembre pour neutraliser le risque.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-4874392",
+      "title": "Les coupures de courant liées aux intempéries pourraient coûter cher à votre entreprise, 6 conseils pour éviter les dégâts",
+      "description": "Les lignes fixes en cuivre continuaient de fonctionner en cas de coupure de courant. Leurs équivalents numériques, en revanche, ont besoin d'être alimentés. Voici comment rester connecté chez vous ou au travail.",
+      "link": "https://www.zdnet.fr/actualites/les-coupures-de-courant-liees-aux-intemperies-pourraient-couter-cher-a-votre-entreprise-6-conseils-pour-eviter-les-degats-510952.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Informatique",
+      "tags": [
+        "Actualités",
+        "Informatique"
+      ],
+      "published_at": "2026-12-28T04:12:00+00:00",
+      "published_ts": 1798431120,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le paysage des télécommunications évolue avec le remplacement progressif des anciennes lignes téléphoniques analogiques en cuivre par des technologies numériques modernes. Contrairement au cuivre qui transportait un signal électrique autonome, les systèmes numériques actuels reposent sur des équipements actifs comme les box internet ou les routeurs, qui nécessitent une alimentation électrique constante pour fonctionner.",
+        "quoi": "L'article souligne une vulnérabilité majeure liée à cette transition technologique : la dépendance des nouveaux réseaux numériques à l'électricité. En cas de coupure de courant provoquée par des intempéries, les services de communication numériques deviennent inopérants, contrairement aux anciens réseaux fixes qui restaient fonctionnels même sans alimentation secteur.",
+        "pourquoi": "Cette situation découle de la modernisation des infrastructures réseau opérée par les opérateurs télécoms pour améliorer les débits et les services. La nécessité de maintenir une connectivité permanente pousse les entreprises et les particuliers à repenser la résilience de leurs installations face aux aléas climatiques qui menacent la stabilité du réseau électrique.",
+        "consequence": "Pour les entreprises et les utilisateurs, cette dépendance accrue impose de mettre en place des solutions de secours, comme des onduleurs ou des batteries de secours, pour garantir la continuité de service. Les administrateurs systèmes doivent désormais intégrer la gestion des coupures électriques comme un risque critique pour la disponibilité des communications, sous peine de subir des interruptions d'activité coûteuses.",
         "generated_by": "gemini"
       }
     },
@@ -2584,164 +2746,6 @@
         "quoi": "Lyria 4 permet aux utilisateurs de transformer une simple mélodie fredonnée en un morceau de musique complet d'une durée de cinq minutes. Contrairement aux outils classiques qui génèrent un résultat final figé, cette technologie est conçue pour offrir une base de travail flexible que l'utilisateur peut retravailler et modifier à sa guise.",
         "pourquoi": "Google cherche à positionner ses outils d'IA non plus comme des générateurs automatiques de contenu fini, mais comme des assistants créatifs pour les musiciens. Cette approche stratégique vise à intégrer l'IA dans le processus de production artistique, en transformant le résultat généré en un matériau brut modulable plutôt qu'en un produit prêt à l'emploi.",
         "consequence": "Pour les créateurs et les utilisateurs, cette évolution offre une nouvelle manière d'aborder la composition musicale en abaissant les barrières techniques à la création. Pour l'industrie musicale et les éditeurs, cela soulève des questions sur l'usage des outils d'IA dans les flux de travail professionnels et sur la manière dont ces technologies redéfinissent la collaboration entre l'humain et la machine.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4322809",
-      "title": "Framework exploit_agent : l'autopsie de Stormshield démystifie l'attaque IA 100 % autonome",
-      "description": "L'équipe Cyber Threat Intelligence de Stormshield a analysé 2 Go de données brutes issues d'un serveur d'attaque piloté par IA. Si près de 60 % des 67 000 sessions ciblaient des domaines français, l'agent n'a généré que dix failles exploitables sans intervention humaine.",
-      "link": "https://www.zdnet.fr/actualites/framework-exploit_agent-lautopsie-de-stormshield-demystifie-lattaque-ia-100-autonome-510363.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-16T07:12:58+00:00",
-      "published_ts": 1797405178,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "L'actualité tourne autour de l'analyse par l'équipe Cyber Threat Intelligence de l'entreprise Stormshield de données issues d'un serveur d'attaque piloté par une intelligence artificielle. Pour les lecteurs curieux, le terme Cyber Threat Intelligence désigne l'activité qui consiste à collecter, analyser et diffuser des informations sur les menaces informatiques pour mieux s'en protéger, tandis qu'un serveur d'attaque piloté par IA est un système automatisé utilisant des algorithmes intelligents pour lancer des cyberattaques sans intervention humaine constante.",
-        "quoi": "L'analyse de 2 Go de données brutes provenant de ce serveur d'attaque a permis de décortiquer le fonctionnement d'un framework nommé exploit_agent. Les résultats montrent que sur un total de 67 000 sessions enregistrées, près de 60 % ciblaient spécifiquement des domaines français, mettant en lumière une orientation géographique marquée de la menace. Cependant, malgré ce volume massif de tentatives, l'agent intelligent n'est parvenu à générer que dix failles véritablement exploitables de manière totalement autonome.",
-        "pourquoi": "Cette démarche d'investigation a été menée par les experts en renseignement sur les menaces de l'éditeur de sécurité Stormshield afin de démystifier la réalité des attaques menées par l'intelligence artificielle. Les chercheurs ont voulu comprendre le niveau réel de dangerosité et l'autonomie opérationnelle de ces nouveaux outils d'attaque afin d'aider la communauté de la cybersécurité à dépasser le simple effet de mode ou la peur irrationnelle de l'IA.",
-        "consequence": "Sur le plan concret, ces découvertes rassurent en partie les administrateurs systèmes et les entreprises en démontrant que l'autonomie des IA d'attaque reste encore limitée, avec un rendement final faible de dix failles exploitables sur des dizaines de milliers de tentatives. Néanmoins, pour les éditeurs de solutions de sécurité et les équipes informatiques, cela confirme que les attaques automatisées à grande échelle existent et ciblent massivement les infrastructures françaises, imposant de maintenir une vigilance accrue et des défenses robustes.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1102710",
-      "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-      "description": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires.",
-      "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "IIS",
-        "Microsoft"
-      ],
-      "published_at": "2026-12-16T06:58:00+00:00",
-      "published_ts": 1797404280,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "Le serveur IIS (Internet Information Services) est le logiciel de Microsoft qui permet aux machines Windows d'héberger des sites web et des applications via le framework ASP.NET. Un ver informatique est un programme malveillant autonome capable de se propager seul d'un ordinateur à un autre en exploitant des failles de sécurité, sans intervention humaine.",
-        "quoi": "Le ver NemesIIS Autohunt exploite la vulnérabilité critique CVE-2026-142748, notée 9,8/10, pour prendre le contrôle de serveurs IIS non mis à jour. Ce logiciel malveillant scanne Internet pour identifier les serveurs vulnérables et peut s'y installer automatiquement via une simple requête HTTP, sans nécessiter d'authentification préalable.",
-        "pourquoi": "Découvert par ESET Research, ce ver cible prioritairement 34 pays, dont la France, les États-Unis et l'Allemagne, pour maximiser son impact. Les attaquants utilisent cette faille pour déployer des outils malveillants tels que des webshells, des mineurs de cryptomonnaie ou des ransomwares, profitant du délai entre la publication du correctif par Microsoft le 8 décembre et son application par les administrateurs.",
-        "consequence": "Pour les administrateurs systèmes, cette menace impose une mise à jour immédiate des serveurs Windows (de 2012 à 2025) pour contrer l'exécution de code à distance. Les entreprises touchées risquent une compromission totale de leurs données, le vol de clés de chiffrement ASP.NET ou l'immobilisation de leur infrastructure par des rançongiciels, nécessitant une vigilance accrue et une réponse rapide aux alertes de sécurité.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6365436",
-      "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
-      "description": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés.",
-      "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
-      "source": "IT-Connect",
-      "category": "Web",
-      "tags": [
-        "Web",
-        "Google",
-        "IA"
-      ],
-      "published_at": "2026-12-16T06:29:00+00:00",
-      "published_ts": 1797402540,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Google a dévoilé Lyria 4, la nouvelle itération de son modèle d'intelligence artificielle dédié à la génération musicale. Ce système s'inscrit dans la lignée des outils de création assistée par IA, permettant de transformer des idées sonores brutes en compositions complètes, tout en s'appuyant sur les avancées récentes de Google DeepMind en matière de traitement de données audio.",
-        "quoi": "Lyria 4 introduit une approche modulaire de la composition musicale, s'inspirant de la technologie Nano Banana 3 utilisée pour l'édition d'images. Le modèle permet de structurer un morceau étape par étape, de transformer des enregistrements vocaux ou instrumentaux en pistes complètes, et surtout de retoucher des segments spécifiques sans avoir à régénérer l'intégralité du titre.",
-        "pourquoi": "Google cherche à positionner ses outils au sein de Google Flow Music pour offrir une expérience de création plus méthodique et interactive aux utilisateurs. Cette évolution stratégique répond à un besoin de précision dans la génération assistée par IA, permettant aux créateurs de garder un contrôle granulaire sur les paroles, le tempo et l'instrumentation tout au long du processus de production.",
-        "consequence": "Pour les utilisateurs, cette mise à jour offre une flexibilité accrue, permettant de modifier des éléments isolés comme un instrument ou un couplet spécifique au sein d'un morceau allant jusqu'à cinq minutes. Sur le plan technique, la capacité à générer un rendu audio en 48 kHz tout en travaillant par pistes distinctes marque une avancée significative dans l'accessibilité des outils de production musicale professionnelle pour le grand public.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-826993",
-      "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-      "description": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir.",
-      "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "ONLYOFFICE",
-        "Vulnérabilité"
-      ],
-      "published_at": "2026-12-16T05:53:40+00:00",
-      "published_ts": 1797400420,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "ONLYOFFICE Workspace est une plateforme collaborative auto-hébergée, ce qui signifie que les entreprises installent et gèrent le logiciel sur leurs propres serveurs Linux plutôt que d'utiliser un service cloud externe. La faille concerne le 'ViewState', un mécanisme utilisé dans les applications web ASP.NET pour conserver l'état des formulaires entre deux échanges avec le serveur, garantissant que les données saisies par l'utilisateur ne sont pas perdues lors du rechargement d'une page.",
-        "quoi": "La vulnérabilité CVE-2026-142119, notée 9,8/10 sur l'échelle de criticité CVSS, permet à un attaquant non authentifié d'exécuter des commandes arbitraires sur un serveur Linux hébergeant ONLYOFFICE. Le problème provient d'une mauvaise configuration du fichier 'Web.config' qui désactive la signature cryptographique du ViewState, une protection essentielle. Sous Linux, l'utilisation de l'environnement Mono (une alternative open source à .NET) rend cette absence de vérification exploitable, contrairement à Windows qui impose cette sécurité nativement.",
-        "pourquoi": "Découverte par Barricade Cyber Solutions lors d'une réponse à incident et par Mattéo Ricordeau de l'Airbus Security Lab, cette faille est activement exploitée par des attaquants. La CISA, l'agence américaine de cybersécurité, a intégré cette vulnérabilité à son catalogue KEV (Known Exploited Vulnerabilities), soulignant le danger immédiat pour les organisations. Cette situation illustre une faiblesse critique dans la gestion des configurations par défaut lors du portage d'applications .NET vers l'environnement Linux via Mono.",
-        "consequence": "Pour les administrateurs systèmes, cette faille représente un risque majeur d'intrusion permettant une prise de contrôle totale du serveur avec les privilèges du compte de service ONLYOFFICE. Les entreprises utilisant cette solution doivent agir immédiatement pour sécuriser leurs instances, sous peine de compromission de leurs données et de leur infrastructure. L'ajout au catalogue KEV par la CISA impose une vigilance accrue et une priorité de correction maximale pour les équipes de sécurité informatique.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-5157799",
-      "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
-      "description": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC.",
-      "link": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
-      "source": "IT-Connect",
-      "category": "Matériel",
-      "tags": [
-        "Matériel"
-      ],
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "published_ts": 1797397200,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le choix d'une alimentation PC est souvent réduit à sa puissance brute en watts, mais ce composant est le cœur électrique de la machine. Des termes comme 'pics transitoires' désignent des appels de courant soudains et très brefs, tandis que la norme 'ATX 3.1' définit les standards de conception actuels pour garantir la stabilité des composants modernes.",
-        "quoi": "L'analyse souligne que la puissance en watts ne suffit plus à dimensionner correctement une alimentation. Il est désormais crucial de prendre en compte la certification '80 PLUS' qui mesure le rendement énergétique, la présence de protections électriques intégrées, et la conformité aux nouvelles normes comme l'ATX 3.1 pour gérer les variations de charge.",
-        "pourquoi": "Cette mise au point répond à l'évolution technologique des composants informatiques, notamment les cartes graphiques et processeurs récents qui exigent une gestion plus fine de l'énergie. Les experts et les constructeurs cherchent ainsi à prévenir les instabilités système et les dommages matériels causés par une alimentation inadaptée aux besoins réels des composants.",
-        "consequence": "Pour les utilisateurs finaux et les techniciens, cela signifie qu'un changement de stratégie est nécessaire lors de l'achat ou de la maintenance d'un PC. Ignorer ces critères techniques au profit du seul wattage expose le matériel à des risques de pannes prématurées, de redémarrages intempestifs ou d'une inefficacité énergétique coûteuse sur le long terme.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7130168",
-      "title": "8 façons dont les agents IA ont transformé nos achats de Noël pendant la Cyber Week",
-      "description": "Selon l'étude Cyber Week de Salesforce, les commerçants équipés d'agents IA voient leurs ventes grimper 69 % plus vite. Portée par des assistants comme Grok Bot ou Meta Muse et confirmée par Gartner, cette tendance redéfinit déjà l'e-commerce en France.",
-      "link": "https://www.zdnet.fr/actualites/8-facons-dont-les-agents-ia-ont-transforme-nos-achats-de-noel-pendant-la-cyber-week-510312.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-16T04:12:45+00:00",
-      "published_ts": 1797394365,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "La période de la Cyber Week, qui désigne les jours de promotions intenses suivant le Black Friday, est devenue un terrain d'expérimentation majeur pour l'intelligence artificielle générative. Les agents IA sont des programmes capables d'interagir de manière autonome avec les utilisateurs pour répondre à des questions, conseiller des produits ou finaliser des transactions, remplaçant ainsi les interfaces de recherche classiques par des conversations fluides.",
-        "quoi": "Une étude menée par Salesforce révèle que les commerçants ayant intégré des agents IA, tels que Grok Bot ou Meta Muse, ont enregistré une croissance de leurs ventes 69 % plus rapide que leurs concurrents. Cette performance, confirmée par les analyses du cabinet Gartner, démontre une adoption massive et efficace de ces outils conversationnels dans le secteur de l'e-commerce en France.",
-        "pourquoi": "Cette transformation est portée par des géants technologiques comme Meta et xAI qui déploient des assistants IA de plus en plus sophistiqués pour capter l'attention des consommateurs. Les entreprises adoptent ces solutions pour optimiser le taux de conversion et offrir une expérience client personnalisée en temps réel, répondant ainsi à une demande croissante de fluidité dans le parcours d'achat numérique.",
-        "consequence": "Pour les entreprises, l'adoption de ces agents devient un levier de compétitivité indispensable pour ne pas perdre de parts de marché face à une concurrence automatisée. Pour les utilisateurs finaux, cela signifie une interaction plus naturelle et rapide avec les sites marchands, bien que cela soulève des questions sur la gestion des données personnelles et la dépendance aux algorithmes de recommandation.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-206560",
-      "title": "95 % des entreprises utilisent l'IA, mais seules 10 % disposent des mesures de sécurité nécessaires pour en garantir la sécurité",
-      "description": "Les cyberattaques basées sur l'IA sont en hausse, et les entreprises ne parviennent pas à suivre le rythme, selon un nouveau rapport d'Accenture.",
-      "link": "https://www.zdnet.fr/actualites/95-des-entreprises-utilisent-lia-mais-seules-10-disposent-des-mesures-de-securite-necessaires-pour-en-garantir-la-securite-510294.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-16T01:12:54+00:00",
-      "published_ts": 1797383574,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "L'intelligence artificielle (IA) désigne des systèmes informatiques capables d'imiter l'intelligence humaine pour effectuer des tâches complexes comme l'analyse de données ou la génération de contenu. Dans le monde professionnel, ces outils sont devenus omniprésents pour gagner en productivité, mais leur intégration rapide pose des défis majeurs en matière de cybersécurité, c'est-à-dire la protection des systèmes et des données contre les accès non autorisés.",
-        "quoi": "Un rapport récent d'Accenture révèle un décalage critique dans l'adoption technologique : si 95 % des entreprises ont intégré l'IA dans leurs processus, seulement 10 % d'entre elles ont mis en place des mesures de sécurité adéquates. Ce constat souligne une vulnérabilité généralisée face à la montée en puissance des cyberattaques qui exploitent elles-mêmes les capacités de l'IA pour devenir plus sophistiquées.",
-        "pourquoi": "Le cabinet de conseil Accenture met en lumière cette tendance pour alerter sur la vitesse à laquelle les menaces évoluent par rapport aux défenses organisationnelles. Les entreprises privilégient souvent l'innovation et la rapidité d'exécution au détriment de la gouvernance des données, créant ainsi des failles que les attaquants exploitent pour automatiser leurs intrusions ou contourner les protections classiques.",
-        "consequence": "Pour les administrateurs systèmes et les responsables de la sécurité, cette situation impose une urgence de mise en conformité et de renforcement des protocoles de protection autour des outils d'IA. Les entreprises s'exposent à des risques accrus de fuites de données sensibles et d'attaques automatisées, ce qui nécessite une refonte rapide des stratégies de défense pour ne pas laisser les infrastructures numériques sans protection face à des menaces de plus en plus intelligentes.",
         "generated_by": "gemini"
       }
     }
