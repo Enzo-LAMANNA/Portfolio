@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:47:13.970355+00:00",
+  "updated_at": "2026-12-29T23:18:39.264754+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,150 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-5336559",
+      "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+      "description": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau.",
+      "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "published_at": "2026-12-29T22:00:00+00:00",
+      "published_ts": 1798581600,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne une vulnérabilité critique de sécurité informatique touchant le noyau Linux, c'est-à-dire le cœur du système d'exploitation qui gère le matériel et les communications. Plus précisément, le problème implique IPv6, la version moderne du protocole IP qui attribue des adresses uniques aux machines sur Internet, ainsi que les pare-feu, des outils de sécurité configurés pour bloquer ou autoriser les connexions selon des règles strictes.",
+        "quoi": "La société Ikotas Labs a dévoilé BunkerBuster, une faille référencée sous le nom de CVE-2026-157642 et affectant Netfilter, le composant du noyau Linux chargé du filtrage des paquets. Cette vulnérabilité, présente depuis près de 13 ans, permet à des paquets IPv6 de contourner des règles de pare-feu bloquant des services comme SSH afin d'établir une connexion inattendue avec le serveur.",
+        "pourquoi": "La faille survient parce que le suivi de connexions de Netfilter recolle les fragments de paquets IPv6 avant d'appliquer les règles du pare-feu, mais se trompe sur la position du port si des en-têtes d'extension optionnels sont présents. La pile TCP du serveur parvient quant à elle à lire le bon port, ce qui permet à la connexion d'aboutir malgré le blocage initial configuré par les administrateurs.",
+        "consequence": "Bien que la connexion réseau s'établisse en contournant le pare-feu, l'authentification propre au service ciblé continue de s'appliquer, ce qui signifie qu'un attaquant a tout de même besoin d'un mot de passe ou d'une clé valide pour entrer. Les administrateurs systèmes doivent urgemment appliquer le correctif du noyau fourni pour éliminer cette brèche découverte par les chercheurs.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-2920519",
+      "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+      "description": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "GLPI",
+        "Vulnérabilités"
+      ],
+      "published_at": "2026-12-29T20:48:00+00:00",
+      "published_ts": 1798577280,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "L'agence américaine CISA, qui référence les failles de sécurité activement exploitées, a ajouté à son catalogue des vulnérabilités touchant GLPI, une solution open source de gestion de parc informatique et de centre d'assistance ou helpdesk. Dans ce contexte, la CISA a épinglé deux failles distinctes, dont une concerne le plugin GenericObject qui permet aux administrateurs de créer leurs propres types d'objets personnalisés au sein de l'application.",
+        "quoi": "L'alerte concerne deux vulnérabilités majeures identifiées sous les identifiants CVE-2026-52728 et CVE-2020-15175, dont la première permet une exécution de code à distance. Plus précisément, la CVE-2026-52728 affectait le plugin GenericObject en raison d'un manque de contrôle lors du renommage d'un type d'objet, permettant d'injecter et d'exécuter du code PHP malveillant. Bien qu'un premier correctif ait été proposé en juin avec la version 2.14.15, des failles subsistaient, nécessitant le passage rapide à la version 2.14.16 pour sécuriser l'ensemble.",
+        "pourquoi": "Cette médiatisation et cette urgence découlent des observations de la CISA, qui a constaté que des pirates exploitent activement ces failles dans le cadre d'attaques réelles contre les infrastructures. Les attaquants ont notamment su contourner les restrictions initiales en combinant la vulnérabilité avec une faiblesse d'autorisation, leur permettant d'agir sans authentification préalable. De plus, les agences fédérales américaines ont reçu l'injonction stricte de corriger ces failles et de vérifier l'absence de compromission de leurs serveurs en l'espace de seulement trois jours, démontrant la criticité de la situation.",
+        "consequence": "Pour les administrateurs systèmes et les entreprises, cette situation impose des vérifications immédiates et des mises à jour urgentes, car un correctif appliqué cet été peut s'avérer insuffisant si le serveur est resté sur la version 2.14.15 du plugin. Les organisations s'exposent à des risques critiques de compromission complète de leurs serveurs GLPI, permettant aux attaquants d'obtenir une exécution de code à distance. Enfin, les agences et structures ciblées doivent auditer en profondeur leurs environnements pour s'assurer qu'aucune intrusion n'a déjà eu lieu avant le déploiement des ultimes correctifs.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-651873",
+      "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
+      "description": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait.",
+      "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Google"
+      ],
+      "published_at": "2026-12-29T20:06:00+00:00",
+      "published_ts": 1798574760,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Google a révélé une intrusion dans son environnement de test hébergé dans le Cloud survenue pendant les fêtes de Noël 2026. Pour bien comprendre, les modèles d'intelligence artificielle comme Gemini 4 Carbon (le plus performant) et Gemini 4 Hydrogen (la déclinaison rapide pensée pour le code) reposent à la fois sur du code qui définit leur architecture et sur des poids qui correspondent aux paramètres ajustés lors de leur entraînement.",
+        "quoi": "Un pirate informatique s'est introduit dans l'environnement de test de Google en utilisant les identifiants d'un employé entre le 24 et le 25 décembre 2026. L'attaquant a réussi à dérober du code source appartenant aux deux nouveaux modèles d'intelligence artificielle Gemini 4 Carbon et Gemini 4 Hydrogen, bien que l'étendue exacte des copies de code dérobées ne soit pas précisée.",
+        "pourquoi": "Cet incident implique des attaquants non identifiés profitant de failles d'authentification humaine, ainsi que Google et sa maison mère Alphabet. Cette dernière a d'ailleurs dû déposer un formulaire 8-K auprès de la SEC (l'agence fédérale américaine de régulation des marchés financiers) pour déclarer cet incident de cybersécurité significatif dans les délais légaux de quatre jours ouvrés imposés aux entreprises cotées.",
+        "consequence": "Pour l'éditeur Google, la situation reste incertaine car l'entreprise n'a pas précisé si le vol comprenait les poids des modèles ou seulement le code architectural. Pour les administrateurs et les experts en sécurité, la distinction est cruciale : si le code seul ne suffit pas à obtenir une copie fonctionnelle de l'IA, la possession des poids aurait permis de retirer la plupart des garde-fous de ces systèmes.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-1800311",
+      "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
+      "description": "WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir.",
+      "link": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "CPU",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "published_at": "2026-12-29T19:35:00+00:00",
+      "published_ts": 1798572900,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "L'actualité met en avant un outil open source nommé WinPOPBit 1.1 permettant de faire tourner Windows 11 sur du matériel très ancien, comme un processeur AMD Athlon 64 de 2004. Pour bien comprendre, une image ISO est le fichier numérique qui sert à installer un système d'exploitation, tandis que le noyau (ou kernel en anglais) représente le cœur du système qui fait le lien entre les logiciels et les composants matériels. Les instructions POPCNT et SSE4.2 évoquées sont des jeux d'instructions intégrés aux processeurs modernes pour accélérer certains calculs informatiques spécifiques.",
+        "quoi": "Le contributeur Bob Pony a annoncé la sortie de WinPOPBit 1.1, un outil capable de modifier une image ISO de Windows 11 (à partir de la version 24H2) pour générer un support d'installation bootable adapté aux vieux processeurs 64 bits d'AMD, d'Intel et de VIA. Grâce à cette modification du noyau, le système ne bloque plus au démarrage face à l'absence des instructions POPCNT et SSE4.2, en contournant la première par de l'émulation logicielle et la seconde en modifiant un simple octet.",
+        "pourquoi": "La communauté open source réagit ici face aux restrictions matérielles strictes imposées par Microsoft depuis la version 24H2 de Windows 11, qui refuse de démarrer sur les processeurs ne supportant pas nativement SSE4.2 et POPCNT. Les développeurs de cet outil affichent une volonté claire de résistance contre l'obsolescence programmée, permettant de faire revivre des machines d'une vingtaine d'années comme des Core 2 Duo ou des Athlon 64.",
+        "consequence": "Pour les utilisateurs finaux et les passionnés de technologies, cette solution offre la possibilité de tester un système récent sur du matériel obsolète, bien que les performances réelles sur des processeurs à un seul cœur restent à nuancer. Du point de vue des administrateurs et des éditeurs, cette pratique relève du bricolage avancé et du contournement non officiel ; elle ne garantit aucune stabilité à long terme ni de support de sécurité de la part de Microsoft pour ces configurations non conformes.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-280509",
+      "title": "ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS",
+      "description": "ReBIOS recrée le BIOS Legacy sur les PC UEFI, pour démarrer Windows XP ou MS-DOS. Fonctionnement, prérequis, limites : voici l'essentiel à savoir.",
+      "link": "https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "BIOS",
+        "Open Source",
+        "UEFI"
+      ],
+      "published_at": "2026-12-29T15:58:00+00:00",
+      "published_ts": 1798559880,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le projet open source ReBIOS permet de faire tourner des systèmes d'exploitation anciens comme Windows XP ou MS-DOS sur des ordinateurs récents. Pour comprendre, l'UEFI est le micrologiciel moderne qui a remplacé le BIOS Legacy (l'ancien système de démarrage des PC), tandis que CSM est le mode de compatibilité historique qui permettait de faire le pont entre les deux.",
+        "quoi": "Développé par Mintsuki (créateur du bootloader Limine) et disponible sur GitHub depuis octobre 2026, l'outil open source ReBIOS recrée un BIOS Legacy sur les PC récents équipés d'un système UEFI. Contrairement à son prédécesseur CSMWrap qui se contentait de lancer SeaBIOS et bloquait face aux composants manquants, ReBIOS intègre un petit hyperviseur basé sur Intel VT-x ou AMD-V pour combler les manques matériels tout en laissant l'ancien OS accéder directement au reste du matériel sans émulation lourde.",
+        "pourquoi": "Cette initiative répond à la disparition progressive du mode de compatibilité CSM sur les cartes mères récentes, Intel ayant initié son retrait dès 2020, ce qui empêchait le démarrage direct des OS obsolètes. Développé par la communauté open source pour succéder à l'outil déprécié CSMWrap, ReBIOS contourne les limitations matérielles rencontrées par le passé grâce à l'utilisation d'un hyperviseur pour émuler les composants manquants.",
+        "consequence": "Pour les bidouilleurs et les passionnés d'informatique, cela offre la possibilité nostalgique d'exécuter Windows XP ou MS-DOS sur du matériel moderne et performant. Néanmoins, cela ne résout pas la question des pilotes puisque l'utilisateur doit toujours disposer de pilotes compatibles avec l'ancien système pour faire fonctionner des éléments comme la carte graphique ou le réseau, et cela ne change rien pour les très vieux PC dépourvus d'UEFI.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-8874622",
+      "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
+      "description": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler.",
+      "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Citrix",
+        "Cyberattaque",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-29T15:16:20+00:00",
+      "published_ts": 1798557380,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Le service Cloud Citrix Endpoint Management, anciennement connu sous le nom de XenMobile et servant à administrer à distance des appareils comme les smartphones ou les ordinateurs d'une entreprise, a subi une cyberattaque. Un tel outil centralise de nombreux secrets informatiques, c'est-à-dire des éléments d'authentification et de chiffrement indispensables pour dialoguer avec le reste du système d'information.",
+        "quoi": "Un pirate a réussi à s'introduire dans l'environnement de production de Citrix Endpoint Management le 24 décembre 2026, permettant la copie de données de clients touchés. Cette intrusion a conduit au vol potentiel d'identifiants, de jetons, de certificats, de clés de chiffrement, ainsi que de données personnelles telles que les noms, e-mails, numéros de mobile et historiques de localisation des utilisateurs.",
+        "pourquoi": "Pour mener à bien cette compromission, l'attaquant a exploité la vulnérabilité critique CVE-2026-90436 affichant un score CVSS de 9,8 sur 10. Cette faille réside dans Apache Axis 1.x, une ancienne bibliothèque Java dédiée aux services web SOAP qui est intégrée au sein de logiciels comme CEM et XenMobile Server, bien qu'aucune attribution à un groupe précis n'ait été faite par l'éditeur Citrix.",
+        "consequence": "Face à cette exposition où même les valeurs chiffrées sont considérées comme compromises par Citrix, les clients touchés doivent impérativement renouveler l'intégralité de leurs secrets pour éviter des rebonds malveillants. Ce scénario rappelle la cyberattaque contre Ivanti ITSM, où des identifiants dérobés avaient ensuite servi à compromettre des environnements tiers comme Microsoft 365, soulignant l'importance pour les administrateurs de réagir immédiatement.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-29273",
       "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
@@ -2612,145 +2756,6 @@
         "quoi": "La dernière version de Fedora Miracle a connu des améliorations significatives, transformant radicalement l'expérience utilisateur. Ce qui était autrefois critiqué pour son manque de maturité est désormais considéré comme une référence en matière de gestion de fenêtres, offrant une fluidité et une efficacité qui répondent enfin aux attentes des utilisateurs exigeants.",
         "pourquoi": "Le développement de cet outil est porté par la communauté Fedora, qui cherche à proposer des alternatives modernes et performantes aux environnements de bureau traditionnels. L'évolution de ce projet démontre une volonté stratégique d'améliorer l'ergonomie sous Linux, en répondant aux retours critiques des utilisateurs qui réclamaient une meilleure intégration et une stabilité accrue.",
         "consequence": "Pour les utilisateurs finaux, cette mise à jour signifie une productivité accrue grâce à une interface plus intuitive et stable. Pour la communauté Linux, cela renforce la crédibilité des gestionnaires de fenêtres en mosaïque comme des solutions viables et professionnelles, incitant potentiellement davantage d'utilisateurs à adopter ces outils pour optimiser leur flux de travail quotidien.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4133978",
-      "title": "macOS 27.3 nécessite 20 Go d'espace de stockage, voici pourquoi (et comment libérer de l'espace)",
-      "description": "macOS 27.3 est bien plus qu'un simple nouveau système d'exploitation : voici comment s'y préparer.",
-      "link": "https://www.zdnet.fr/actualites/macos-27-3-necessite-20-go-despace-de-stockage-voici-pourquoi-et-comment-liberer-de-lespace-510423.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T03:12:00+00:00",
-      "published_ts": 1797477120,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Le déploiement de macOS 27.3 marque une étape importante dans l'évolution du système d'exploitation d'Apple, qui gère l'ensemble des ressources matérielles et logicielles de votre ordinateur. Un système d'exploitation (OS) est le programme principal qui permet de faire fonctionner vos applications et d'interagir avec le matériel, nécessitant régulièrement de l'espace de stockage pour installer ses nouvelles fonctionnalités ou correctifs.",
-        "quoi": "La nouvelle version macOS 27.3 impose une exigence technique notable : elle nécessite 20 Go d'espace de stockage libre sur le disque dur pour être installée. Cette mise à jour est présentée par Apple comme une évolution majeure, dépassant le cadre d'une simple maintenance logicielle habituelle.",
-        "pourquoi": "Apple a conçu cette mise à jour pour intégrer des changements structurels profonds au sein de l'écosystème macOS, justifiant ainsi ce besoin important en capacité de stockage. Cette décision stratégique vise à garantir la stabilité et l'intégrité du système lors de l'application des nouvelles fonctionnalités, forçant les utilisateurs à préparer leur environnement avant le lancement de l'installation.",
-        "consequence": "Pour les utilisateurs finaux, cette exigence impose une gestion proactive de leur espace disque, nécessitant parfois de supprimer des fichiers volumineux ou de déplacer des données vers des supports externes. Pour les administrateurs systèmes, cela implique d'anticiper le déploiement sur le parc informatique en vérifiant la capacité disponible sur chaque machine afin d'éviter des échecs d'installation lors de la mise à jour vers macOS 27.3.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2206188",
-      "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
-      "description": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF.",
-      "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Développeur",
-        "Open Source"
-      ],
-      "published_at": "2026-12-16T17:49:00+00:00",
-      "published_ts": 1797443340,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le format Markdown est un langage de balisage léger très utilisé en informatique pour rédiger du texte brut facilement lisible, tandis que le format PDF, créé par Adobe, est la référence incontournable pour figer la mise en page d'un document quel que soit l'appareil. L'actualité concerne l'émergence d'un nouveau format open source, c'est-à-dire dont le code source est accessible à tous et modifiable par la communauté.",
-        "quoi": "L'annonce porte sur le lancement de Portable Markdown (PMD), un nouveau format open source qui fusionne les caractéristiques du texte éditable et celles d'une mise en page fixe similaire à un fichier PDF. Ce format intègre également ses propres polices de caractères pour garantir un affichage totalement identique, peu importe l'environnement de lecture.",
-        "pourquoi": "Cette initiative est portée par la communauté open source et les partisans des formats ouverts qui cherchent à s'affranchir des contraintes des standards propriétaires et fermés. Les créateurs de ce format répondent au besoin d'allier la flexibilité de modification du texte brut à la rigueur visuelle d'un document prêt à être imprimé ou partagé officiellement.",
-        "consequence": "Pour les utilisateurs finaux et les entreprises, ce format offre une alternative intéressante pour collaborer sur des documents texte tout en conservant une mise en page stricte. Les administrateurs systèmes et les développeurs devront surveiller l'adoption potentielle de ce nouveau standard open source dans les flux de travail documentaires et les outils bureautiques.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8541081",
-      "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
-      "description": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait.",
-      "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Linux",
-        "Open Source",
-        "Virtualbox"
-      ],
-      "published_at": "2026-12-16T16:57:00+00:00",
-      "published_ts": 1797440220,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "VirtualBox est un hyperviseur, c'est-à-dire un logiciel de virtualisation très populaire développé par Oracle, qui permet d'exécuter plusieurs systèmes d'exploitation virtuels (des machines virtuelles) sur une même machine physique. Cet outil est largement utilisé par les étudiants, les techniciens IT et les administrateurs systèmes pour tester des configurations ou des environnements de test en toute sécurité.",
-        "quoi": "L'article met en lumière un ralentissement drastique du développement du logiciel. Depuis octobre 2026, un seul développeur intègre encore du code dans VirtualBox et deux membres historiques de l'équipe auraient quitté l'entreprise Oracle.",
-        "pourquoi": "L'éditeur Oracle semble réduire ses efforts sur ce projet, ce qui interroge la communauté quant à l'avenir et à la pérennité de l'hyperviseur face à la concurrence d'autres solutions de virtualisation sur le marché.",
-        "consequence": "Pour les utilisateurs finaux et les entreprises, cette situation fait planer le doute sur la maintenance future, les correctifs de sécurité et l'ajout de compatibilités avec les futurs systèmes d'exploitation, obligeant peut-être les administrateurs à envisager des alternatives.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-3763593",
-      "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
-      "description": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027.",
-      "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Sécurité & Durcissement AD",
-        "Active Directory",
-        "Cybersécurité",
-        "Mots de passe"
-      ],
-      "published_at": "2026-12-16T16:24:13+00:00",
-      "published_ts": 1797438253,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "À l'approche de la fin d'année, l'activité informatique ralentit souvent, offrant une période idéale pour préparer la rentrée de janvier 2027. Cette actualité traite de la sécurité d'Active Directory, l'annuaire central de Microsoft utilisé en entreprise pour gérer les identités, les comptes utilisateurs et les droits d'accès aux ressources du réseau.",
-        "quoi": "L'article propose une feuille de route de sept actions concrètes pour sécuriser Active Directory avant le début de l'année 2027. Il s'appuie notamment sur une analyse de Specops Software concernant plus de 260 millions de mots de passe compromis en 2026, révélant une utilisation massive de termes saisonniers comme ange, gel ou ski.",
-        "pourquoi": "Specops Software a mené cette étude pour mettre en évidence les faiblesses persistantes dans le choix des mots de passe des utilisateurs, souvent devinés par les attaquants. Les administrateurs et les entreprises agissent ainsi pour anticiper le retour des congés de janvier, période traditionnellement critique marquée par de nombreuses demandes de réinitialisation de mots de passe auprès du support.",
-        "consequence": "Pour les utilisateurs finaux, cela se traduit par une sensibilisation accrue et des exigences renforcées sur la robustesse des mots de passe. Pour les administrateurs systèmes et le helpdesk, la mise en place de ces résolutions préventives permet de réduire significativement la charge de travail liée aux réinitialisations de comptes en début d'année, tout en renforçant globalement la posture de sécurité de l'entreprise face aux cybermenaces.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2442036",
-      "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
-      "description": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront.",
-      "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
-      "source": "IT-Connect",
-      "category": "Logiciel & OS",
-      "tags": [
-        "Logiciel - OS",
-        "Cybersécurité",
-        "Microsoft",
-        "Windows 11"
-      ],
-      "published_at": "2026-12-16T15:17:26+00:00",
-      "published_ts": 1797434246,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Microsoft a publié la version 15.3 de Sysmon, un outil gratuit de la suite Sysinternals permettant de surveiller en continu l'activité d'une machine Windows (comme le lancement de processus ou les connexions réseau) et d'enregistrer ces événements pour les analyser. Cet outil repose sur un service et un pilote exécuté en mode noyau, c'est-à-dire le niveau le plus privilégié du système d'exploitation Windows. L'actualité mentionne également le langage Rust, connu pour sa sécurité, et l'IA agentique, qui désigne des intelligences artificielles capables d'accomplir des tâches de manière autonome.",
-        "quoi": "La mise à jour de Sysmon en version 15.3 apporte un changement majeur sous le capot bien qu'aucun autre changement fonctionnel ne soit listé : l'outil a été entièrement réécrit en langage Rust. Mark Russinovich, CTO de Microsoft Azure et créateur de Sysinternals, a précisé que ce travail de réécriture du code critique a été réalisé en grande partie grâce à l'utilisation de l'IA agentique. Il s'agit du tout premier outil de la suite Sysinternals à subir cette transformation, Microsoft prévoyant d'appliquer ce même traitement à d'autres utilitaires par la suite.",
-        "pourquoi": "Cette réécriture répond à un besoin critique de sécurité et de robustesse, car Sysmon s'exécute en permanence avec des privilèges très élevés au niveau du noyau Windows, ce qui en fait un composant ultrasensible. Mark Russinovich l'explique clairement : c'est précisément ce type de code où la sûreté mémoire compte le plus pour éviter les failles. Le choix du langage Rust s'explique par son point fort historique, à savoir la prévention par conception des erreurs de gestion de la mémoire. Pour rappel, Microsoft indiquait dès 2019 qu'environ 70 % des vulnérabilités menant à une CVE étaient liées à des problèmes de sécurité mémoire dans des langages comme le C ou le C++.",
-        "consequence": "Pour les administrateurs systèmes et les équipes de sécurité, l'utilisation d'un Sysmon réécrit en Rust promet un code plus sûr et potentiellement moins sujet aux failles critiques liées à la mémoire, garantissant une surveillance des menaces plus fiable. Pour l'éditeur Microsoft, cette démarche valide l'efficacité combinée de Rust et de l'IA agentique pour moderniser du code critique à grande échelle. Enfin, les utilisateurs finaux bénéficient indirectement d'un système Windows globalement plus robuste, tandis que les autres outils de la suite Sysinternals devraient suivre le même chemin dans un futur proche.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-4568000",
-      "title": "Grève chez OVHcloud : derrière la « prime canicule », un bras de fer autour de la chaleur dans les datacenters",
-      "description": "Alors que la mobilisation des techniciens s'étend ce mercredi 16 décembre aux sites de Gravelines, Roubaix et Strasbourg, les syndicats dénoncent un dialogue social au point mort. Selon Solidaires Informatique OVH, la direction est allée jusqu'à assigner le CSE en justice pour décaler une expertise sur les températures estivales dans les centres de…",
-      "link": "https://www.zdnet.fr/actualites/greve-chez-ovhcloud-derriere-la-prime-canicule-un-bras-de-fer-autour-de-la-chaleur-dans-les-datacenters-510206.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-16T12:12:33+00:00",
-      "published_ts": 1797423153,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Cette actualité aborde un mouvement de grève touchant OVHcloud, un acteur majeur du cloud et de l'hébergement informatique, concernant notamment les conditions de travail dans ses datacenters. Pour rappel, un datacenter (ou centre de données) est un bâtiment hautement sécurisé qui regroupe des milliers de serveurs informatiques indispensables pour stocker des données et faire fonctionner des sites web ou des applications. Le CSE, mentionné dans l'article, désigne le Comité Social et Économique, l'instance qui représente les salariés au sein d'une entreprise.",
-        "quoi": "Un mouvement de grève mené par les techniciens s'est étendu ce mercredi 16 décembre aux sites d'OVHcloud situés à Gravelines, Roubaix et Strasbourg. Les syndicats, et plus particulièrement Solidaires Informatique OVH, dénoncent un dialogue social totalement au point mort. De plus, la direction a pris la décision d'assigner le CSE en justice afin de repousser une expertise portant spécifiquement sur les températures estivales relevées dans les centres de données.",
-        "pourquoi": "Ce conflit social oppose la direction d'OVHcloud aux organisations syndicales et aux salariés techniciens des datacenters. Le bras de fer trouve son origine dans des revendications salariales et de conditions de travail, symbolisées par la question de la 'prime canicule'. La tension s'est accrue en raison de désaccords profonds sur la gestion des températures estivales dans les infrastructures et du blocage du dialogue social, menant la direction à utiliser des voies judiciaires pour décaler une expertise demandée par les représentants du personnel.",
-        "consequence": "Pour les administrateurs systèmes et réseaux ainsi que pour les techniciens sur site, cette situation met en lumière des tensions sociales fortes autour des conditions de travail et de la gestion thermique des infrastructures critiques. Pour l'entreprise OVHcloud, ce conflit étendu à plusieurs grands sites (Gravelines, Roubaix, Strasbourg) et l'affrontement judiciaire avec le CSE risquent d'altérer son image sociale et de compliquer le climat interne. Enfin, pour les utilisateurs finaux, bien qu'aucune panne technique ne soit mentionnée dans l'extrait, des mouvements sociaux d'ampleur dans des datacenters stratégiques posent toujours la question de la continuité et de la maintenance des services hébergés.",
         "generated_by": "gemini"
       }
     }
