@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:38:55.257751+00:00",
+  "updated_at": "2026-12-29T14:47:13.970355+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,29 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-29273",
+      "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+      "description": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ?",
+      "link": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Commandes et Système",
+        "Linux",
+        "Ubuntu"
+      ],
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "published_ts": 1798531200,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Sous le système d'exploitation Ubuntu, un utilitaire nommé Apport gère la détection et le signalement des plantages. Pour les utilisateurs non initiés, Apport est un programme système en arrière-plan qui collecte des informations techniques lorsqu'une application cesse de fonctionner de manière inattendue.",
+        "quoi": "L'article explique comment supprimer la pop-up récurrente 'Un problème logiciel a été détecté' qui s'affiche à l'ouverture de session sous Ubuntu. Cette fenêtre est déclenchée par la présence d'anciens rapports de plantage, enregistrés sous forme de fichiers portant l'extension .crash et stockés dans le répertoire système /var/crash/.",
+        "pourquoi": "Ce mécanisme a été imaginé par la communauté et les développeurs d'Ubuntu pour faciliter la remontée de bugs et améliorer la stabilité globale de l'OS grâce aux rapports d'erreurs. Cependant, la persistance de ces fichiers sur le disque amène le système à afficher systématiquement l'alerte à chaque démarrage, sans toujours expliciter clairement quel binaire est concerné.",
+        "consequence": "Pour les utilisateurs finaux, cette pop-up génère une gêne visuelle et une fausse inquiétude dès le début de leur session de travail, alors qu'il ne s'agit souvent que de traces d'anciens plantages anodins. Pour les techniciens et administrateurs systèmes, la résolution de ce désagrément ne demande que quelques commandes simples pour nettoyer le dossier dédié ou désactiver l'outil Apport.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-2670389",
       "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
@@ -2728,30 +2751,6 @@
         "quoi": "Un mouvement de grève mené par les techniciens s'est étendu ce mercredi 16 décembre aux sites d'OVHcloud situés à Gravelines, Roubaix et Strasbourg. Les syndicats, et plus particulièrement Solidaires Informatique OVH, dénoncent un dialogue social totalement au point mort. De plus, la direction a pris la décision d'assigner le CSE en justice afin de repousser une expertise portant spécifiquement sur les températures estivales relevées dans les centres de données.",
         "pourquoi": "Ce conflit social oppose la direction d'OVHcloud aux organisations syndicales et aux salariés techniciens des datacenters. Le bras de fer trouve son origine dans des revendications salariales et de conditions de travail, symbolisées par la question de la 'prime canicule'. La tension s'est accrue en raison de désaccords profonds sur la gestion des températures estivales dans les infrastructures et du blocage du dialogue social, menant la direction à utiliser des voies judiciaires pour décaler une expertise demandée par les représentants du personnel.",
         "consequence": "Pour les administrateurs systèmes et réseaux ainsi que pour les techniciens sur site, cette situation met en lumière des tensions sociales fortes autour des conditions de travail et de la gestion thermique des infrastructures critiques. Pour l'entreprise OVHcloud, ce conflit étendu à plusieurs grands sites (Gravelines, Roubaix, Strasbourg) et l'affrontement judiciaire avec le CSE risquent d'altérer son image sociale et de compliquer le climat interne. Enfin, pour les utilisateurs finaux, bien qu'aucune panne technique ne soit mentionnée dans l'extrait, des mouvements sociaux d'ampleur dans des datacenters stratégiques posent toujours la question de la continuité et de la maintenance des services hébergés.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9083278",
-      "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-      "description": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel.",
-      "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "anssi",
-        "Chiffrement",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-16T11:12:00+00:00",
-      "published_ts": 1797419520,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "La directive NIS 2 (Network and Information Security 2) est une réglementation européenne visant à renforcer le niveau commun de cybersécurité au sein de l'Union. Elle succède à une première version pour mieux protéger les infrastructures critiques et les services essentiels contre les cybermenaces croissantes.",
-        "quoi": "Le Parlement français a définitivement adopté la loi Résilience, marquant la transposition officielle de la directive européenne NIS 2 dans le droit national. Ce texte législatif arrive avec un retard de plus de deux ans par rapport au calendrier initialement prévu par les instances européennes.",
-        "pourquoi": "Cette législation est portée par les régulateurs européens et nationaux afin d'harmoniser la résilience numérique face à l'augmentation des cyberattaques ciblant les organisations stratégiques. L'objectif est d'imposer des standards de sécurité plus stricts pour protéger les données et la continuité des services essentiels à la société.",
-        "consequence": "Plus de 15 000 organisations françaises sont désormais concernées par ces nouvelles obligations de sécurité et de reporting. Pour les administrateurs systèmes et les entreprises, cela implique une mise en conformité rigoureuse, des audits renforcés et une gestion des risques accrue pour éviter des sanctions potentielles.",
         "generated_by": "gemini"
       }
     }
