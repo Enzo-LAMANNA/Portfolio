@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:42:47.932727+00:00",
+  "updated_at": "2026-12-30T13:55:47.956205+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,75 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-6096169",
+      "title": "Cadastre, amendes et ministère de l’Intérieur : le Noël mouvementé de l’administration",
+      "description": "Plusieurs intrusions ont été repérées juste avant Noël, des périodes de fêtes justement visées par les attaquants tablant sur une absence des défenseurs.",
+      "link": "https://www.zdnet.fr/actualites/cadastre-amendes-et-ministere-de-linterieur-le-noel-mouvemente-de-ladministration-511084.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actualités",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-30T09:12:47+00:00",
+      "published_ts": 1798621967,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité aborde le domaine de la cybersécurité en se concentrant sur les intrusions informatiques ciblant l'administration publique. Dans ce contexte, une intrusion correspond à l'accès non autorisé d'un individu malveillant au sein d'un système d'information ou d'un réseau informatique protégé.",
+        "quoi": "Plusieurs intrusions informatiques ont été repérées et identifiées de manière précise juste avant la période de Noël au sein de l'administration. Ces incidents touchent des entités et ministères sensibles, mettant en lumière des actions malveillantes menées contre les infrastructures étatiques pendant un moment clé.",
+        "pourquoi": "Ces attaques ont été planifiées et menées par des attaquants informatiques qui ont délibérément choisi de cibler la période des fêtes de fin d'année. Leur stratégie repose sur l'exploitation d'une faille humaine et organisationnelle, en tablant spécifiquement sur l'absence des équipes de défense et de surveillance informatique.",
+        "consequence": "Pour les administrateurs systèmes et réseaux ainsi que pour les équipes de sécurité, ces intrusions en période de congés provoquent une mobilisation d'urgence imprévue pour contenir la menace. Pour l'administration et les structures visées, cela entraîne un risque accru de compromission des données et met en évidence la vulnérabilité des services publics face à des offensives opportunistes.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-574293",
+      "title": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
+      "description": "Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes.",
+      "link": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Commandes et Système",
+        "Linux",
+        "python"
+      ],
+      "published_at": "2026-12-30T07:30:00+00:00",
+      "published_ts": 1798615800,
+      "ai_summary": {
+        "badge": "Actu / Tendance",
+        "contexte": "Le partage de lignes de code ou de résultats de commandes Linux sur les réseaux sociaux ou dans des documentations techniques se solde souvent par des captures d'écran illisibles ou des blocs de texte monochrome. Pour y remédier, l'outil open source pyclishot permet d'automatiser la mise en forme visuelle de ces extraits.",
+        "quoi": "Développé par Martial Puygrenier, pyclishot est un outil open source qui prend en paramètre une commande Linux pour générer automatiquement une image PNG et SVG propre et esthétique. L'outil capture la sortie standard et d'erreur avec leurs couleurs d'origine et les intègre dans une fenêtre de terminal stylisée sans fioritures.",
+        "pourquoi": "L'auteur du projet a conçu cet utilitaire pour répondre à un besoin esthétique et pratique souvent rencontré par la communauté des professionnels de l'informatique et des créateurs de contenu. Il s'agit de valoriser le partage de connaissances sur les réseaux sociaux comme LinkedIn, X ou Mastodon, ainsi que dans les documentations internes, les fichiers README et les blogs, en évitant le rendu amateur des photos d'écran.",
+        "consequence": "Les administrateurs systèmes, les rédacteurs techniques et les développeurs disposent désormais d'un moyen simple et rapide pour produire des illustrations visuellement professionnelles de leurs travaux en ligne de commande. Cela améliore considérablement le confort de lecture pour les lecteurs et les étudiants tout en valorisant la qualité des documentations techniques produites.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-9977908",
+      "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+      "description": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "IA",
+        "Malware"
+      ],
+      "published_at": "2026-12-30T06:00:00+00:00",
+      "published_ts": 1798610400,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité met en lumière l'utilisation d'agents d'intelligence artificielle dans le cadre de cyberattaques. Pour bien comprendre, un infostealer est un type de logiciel malveillant spécialisé dans le vol d'informations confidentielles, comme les identifiants de connexion enregistrés sur les navigateurs web.",
+        "quoi": "Des agents IA ont été configurés et testés pour exploiter massivement un ensemble de 181 899 identifiants. Cette campagne de tests automatisés a révélé que certains de ces comptes, initialement dérobés par des infostealers, fonctionnaient encore au moment de l'expérimentation.",
+        "pourquoi": "Cette initiative illustre l'automatisation croissante des cyberattaques par l'utilisation de l'intelligence artificielle, permettant aux attaquants de traiter des volumes massifs de données volées beaucoup plus rapidement et efficacement qu'avec des méthodes traditionnelles.",
+        "consequence": "Pour les utilisateurs finaux et les entreprises, cela signifie qu'un compte compromis peut rapidement être automatisé et exploité à grande échelle par des machines. Les administrateurs systèmes doivent redoubler de vigilance en renforçant les politiques de mots de passe et en adoptant l'authentification multifacteur pour contrer ces menaces automatisées.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-8762606",
       "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
@@ -2692,74 +2761,6 @@
         "quoi": "La start-up française C12, spécialisée dans les technologies quantiques, a annoncé avoir franchi trois jalons expérimentaux majeurs concernant ses qubits basés sur des nanotubes de carbone. Cette communication intervient juste après l'annonce de son élimination de la deuxième phase du programme Proqcima, marquant une volonté de démontrer la viabilité technique de son approche malgré ce revers institutionnel.",
         "pourquoi": "La DGA a choisi de concentrer ses financements publics sur trois autres acteurs du secteur : Alice & Bob, Quandela et Quobly, laissant C12 en dehors de cette sélection stratégique. Pour C12, cette annonce est une manœuvre cruciale pour rassurer ses investisseurs privés sur la solidité de sa feuille de route technologique et maintenir sa compétitivité dans la course mondiale à l'informatique quantique.",
         "consequence": "Pour C12, l'enjeu est désormais de prouver que sa technologie peut atteindre une maturité industrielle sans le soutien direct de l'État, sous peine de perdre la confiance de ses partenaires financiers. Pour l'écosystème quantique français, cette situation illustre une sélection drastique des champions nationaux, ce qui pourrait accélérer la consolidation du marché ou, à l'inverse, fragiliser les entreprises écartées des financements publics majeurs.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-6671788",
-      "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-      "description": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait.",
-      "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "Apple",
-        "Cybersécurité",
-        "iPhone"
-      ],
-      "published_at": "2026-12-17T05:58:15+00:00",
-      "published_ts": 1797487095,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "La startup Intelligence a mis en lumière une vulnérabilité liée à l'analyse vidéo native du nouveau modèle d'intelligence artificielle GPT-6.3 Astra d'OpenAI. Ce modèle, capable de traiter des flux vidéo en temps réel, peut désormais interpréter des mouvements complexes, comme la saisie d'un code PIN sur un smartphone, même lorsque l'écran est masqué.",
-        "quoi": "Lors d'une démonstration, GPT-6.3 Astra a réussi à deviner le code PIN à quatre chiffres d'un iPhone dans 80 % des cas, soit 4 essais sur 5, en se basant uniquement sur l'observation des mouvements du pouce et l'inclinaison de l'appareil. Le modèle analyse les trajectoires du doigt par rapport aux repères physiques du téléphone, comme le bloc photo ou les bords, pour déduire les touches pressées malgré l'absence de visibilité directe sur l'écran.",
-        "pourquoi": "Cette expérience souligne les capacités avancées de perception multimodale d'OpenAI, qui permet au modèle de traiter des séquences vidéo avec une haute fréquence d'échantillonnage. La startup Intelligence a réalisé ce test pour démontrer que les capacités d'analyse spatiale et comportementale des IA actuelles dépassent largement les mesures de sécurité physique traditionnelles, rendant obsolète la protection par simple masquage visuel de l'écran.",
-        "consequence": "Pour les utilisateurs, cette découverte impose une vigilance accrue dans les lieux publics, car un simple enregistrement vidéo peut suffire à compromettre un code de verrouillage. Pour les entreprises et les développeurs, cela soulève des questions critiques sur la confidentialité des données biométriques et comportementales, suggérant que les méthodes d'authentification basées sur des gestes physiques répétitifs deviennent vulnérables face à l'IA générative.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-3021752",
-      "title": "Pourquoi TikTok devra modifier votre fil vidéo après son amende de 1,91 milliard",
-      "description": "La Commission européenne inflige une amende record à TikTok pour ses fonctionnalités jugées addictives et exige la refonte de son interface. Cette sanction historique soulligne l'offensive de Bruxelles contre l'économie de l'attention.",
-      "link": "https://www.zdnet.fr/actualites/regulation-algorithmique-lamende-de-19-milliard-deuros-contre-tiktok-impose-le-safety-by-design-510450.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T05:12:40+00:00",
-      "published_ts": 1797484360,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "La Commission européenne, l'organe exécutif de l'Union européenne chargé de faire respecter les lois, a pris une décision majeure concernant TikTok. Le terme 'économie de l'attention' désigne ici un modèle économique où les plateformes numériques cherchent à capter le temps et l'engagement des utilisateurs le plus longtemps possible, souvent au détriment de leur bien-être, pour maximiser les revenus publicitaires.",
-        "quoi": "TikTok a été condamné à une amende record de 1,91 milliard d'euros par les autorités européennes. Cette sanction impose à l'entreprise une refonte profonde de son interface utilisateur, visant spécifiquement à supprimer ou modifier les fonctionnalités jugées addictives qui maintiennent les utilisateurs captifs sur le flux vidéo.",
-        "pourquoi": "Cette décision est le résultat d'une offensive réglementaire de Bruxelles contre les pratiques des géants du numérique. La Commission européenne estime que les mécanismes de conception de l'application exploitent des vulnérabilités psychologiques pour favoriser une consommation compulsive, ce qui contrevient aux nouvelles normes de protection des utilisateurs au sein de l'espace européen.",
-        "consequence": "Pour TikTok, cette sanction impose une restructuration technique et stratégique coûteuse de son algorithme de recommandation et de son design. Pour les utilisateurs, cela pourrait se traduire par une expérience moins intrusive et une diminution des sollicitations addictives, tandis que pour les autres plateformes sociales, cette décision crée un précédent juridique strict qui pourrait les forcer à revoir leurs propres interfaces pour éviter des sanctions similaires.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-1159431",
-      "title": "PHP publie un 3e correctif critique en deux mois : attention à la confusion sur les CVE et à la fin de PHP 8.2",
-      "description": "Nouvelle alerte de fin d’année sur PHP. L’équipe sécurité publie ce jeudi un troisième correctif critique en moins de soixante jours. Si les failles visées exigent des configurations particulières, ce cycle oblige surtout les DSI à trier le vrai du faux sur les CVE et à anticiper l’arrêt de PHP 8.2.",
-      "link": "https://www.zdnet.fr/actualites/php-publie-un-3e-correctif-critique-en-deux-mois-attention-a-la-confusion-sur-les-cve-et-a-la-fin-de-php-8-2-510444.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-17T04:12:55+00:00",
-      "published_ts": 1797480775,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "PHP est un langage de programmation incontournable utilisé pour créer des sites web dynamiques, faisant fonctionner une immense partie de l'Internet actuel. Une CVE (Common Vulnerabilities and Exposures) est une référence publique identifiant une faille de sécurité spécifique dans un logiciel, permettant aux administrateurs de suivre et de corriger les vulnérabilités découvertes.",
-        "quoi": "L'équipe de sécurité de PHP a publié un troisième correctif critique en moins de soixante jours. Cette série de mises à jour vise à colmater des failles de sécurité qui, bien que nécessitant des configurations système spécifiques pour être exploitées, imposent une vigilance accrue de la part des équipes techniques.",
-        "pourquoi": "Cette multiplication rapide des correctifs est motivée par la nécessité de protéger l'écosystème PHP contre des vulnérabilités potentiellement exploitables par des attaquants. Parallèlement, la communauté PHP pousse les DSI à anticiper la fin de vie de la version 8.2, une étape stratégique pour garantir la pérennité et la sécurité des infrastructures serveurs sur le long terme.",
-        "consequence": "Pour les administrateurs systèmes, cette situation impose un travail rigoureux de tri et d'analyse pour distinguer les CVE réellement critiques de celles moins urgentes. Les entreprises doivent impérativement planifier la migration de leurs environnements PHP 8.2 vers des versions supportées afin d'éviter de laisser leurs applications exposées à des failles non corrigées après l'arrêt du support officiel.",
         "generated_by": "gemini"
       }
     }
