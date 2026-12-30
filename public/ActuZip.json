@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:55:47.956205+00:00",
+  "updated_at": "2026-12-30T23:26:53.439338+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,125 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-8673907",
+      "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+      "description": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ?",
+      "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "VMware",
+        "Vulnérabilités"
+      ],
+      "published_at": "2026-12-30T22:39:00+00:00",
+      "published_ts": 1798670340,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Broadcom a publié un bulletin de sécurité concernant VMware vCenter, une solution logicielle incontournable pour centraliser et gérer la virtualisation des serveurs et des machines virtuelles au sein des entreprises. La situation implique la CISA, l'agence américaine de cybersécurité, ainsi que le catalogue KEV qui répertorie les failles dont l'exploitation est avérée sur les réseaux informatiques.",
+        "quoi": "La vulnérabilité CVE-2026-149566, consistant en une injection de commandes dans le workflow sendmail de vCenter avec un score CVSS de 7,2, a été corrigée par Broadcom à la mi-décembre 2026. Deux semaines plus tard, la CISA a ajouté cette faille à son catalogue KEV car elle est désormais exploitée dans des cyberattaques, sachant que les mises à jour de novembre protègent contre d'autres failles mais pas celle-ci.",
+        "pourquoi": "L'éditeur Broadcom a réagi en publiant des correctifs pour vCenter 8.0, 9.0 et 9.1 à la suite de la découverte de 13 failles de sécurité. Bien que l'exploitation de la CVE-2026-149566 exige initialement des privilèges administrateur et un accès réseau, la menace est critique car d'autres failles corrigées en novembre permettaient précisément d'obtenir ces accès sans mot de passe, un scénario déjà exploité par le groupe d'attaquants ARMORY CASTLE analysé par Mandiant.",
+        "consequence": "Pour les administrateurs systèmes et les entreprises, ne pas avoir appliqué la dernière mise à jour de décembre laisse les serveurs vCenter vulnérables à une exécution de commandes à distance si un attaquant a compromis le système au préalable. Un tel compromis permettrait aux acteurs malveillants d'activer SSH pour voler des informations sensibles telles que la clé maître et les identifiants PostgreSQL, forçant les agences fédérales américaines à appliquer les correctifs avant le 2 janvier 2027.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-481433",
+      "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
+      "description": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger.",
+      "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Apple",
+        "Cybersécurité",
+        "iPhone"
+      ],
+      "published_at": "2026-12-30T21:39:00+00:00",
+      "published_ts": 1798666740,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Une campagne de cyberattaques massive cible les utilisateurs d'iPhone à travers le monde, y compris en France. Le malware, nommé P7, utilise des techniques de stéganographie, une méthode consistant à dissimuler des informations secrètes à l'intérieur de fichiers banals, comme des images de logos de marques célèbres, pour communiquer avec ses serveurs de contrôle.",
+        "quoi": "Le malware P7 exploite des failles de sécurité via des kits d'exploitation comme DarkSword et Coruna, capables de compromettre un iPhone par la simple visite d'un site web malveillant. Ces images piégées, hébergées sur le cloud, servent de vecteurs pour transmettre la liste des serveurs de commande où sont exfiltrés les mots de passe et les données personnelles des victimes.",
+        "pourquoi": "La société de sécurité iVerify et l'équipe de Report URI ont identifié cette menace, probablement orchestrée par un opérateur basé en Chine continentale qui loue ses kits d'exploitation à divers groupes criminels. Ces attaquants utilisent des publicités Google et des faux sites de streaming pour attirer des utilisateurs possédant des appareils non mis à jour, exploitant ainsi la vulnérabilité des versions obsolètes d'iOS.",
+        "consequence": "Pour les utilisateurs finaux, cette infection entraîne un vol massif de données personnelles et d'identifiants, soulignant l'importance critique de maintenir son système iOS à jour pour corriger les failles exploitées par ces kits. Pour les administrateurs et les experts en sécurité, cette découverte met en lumière la sophistication croissante des méthodes de dissimulation des attaquants, rendant la détection des flux de données malveillants plus complexe au sein des réseaux.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-1021913",
+      "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
+      "description": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir.",
+      "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Apache",
+        "Cyberattaque",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-30T20:57:00+00:00",
+      "published_ts": 1798664220,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "L'Apache Software Foundation (ASF) est une organisation majeure qui gère des centaines de projets open source essentiels comme le serveur web Apache, Tomcat ou Kafka. L'incident concerne Apache Syncope, une solution de gestion des identités et des accès (IAM), qui permet de centraliser et synchroniser les comptes utilisateurs entre différents annuaires comme Active Directory ou LDAP.",
+        "quoi": "Un pirate a exploité une instance de démonstration publique de Syncope qui fournissait des accès administrateur à tout utilisateur. En utilisant la vulnérabilité CVE-2026-149407, située dans un connecteur système nommé CMD, l'attaquant a pu exécuter des commandes arbitraires sur le serveur avec les privilèges de l'application, sans même avoir besoin d'enregistrer une configuration.",
+        "pourquoi": "La faille, notée 7,2 sur l'échelle CVSS, permettait une exécution de code à distance via une fonctionnalité de test intégrée aux connecteurs. L'ASF a été victime d'une erreur de configuration critique sur sa plateforme de démonstration, offrant ainsi une porte d'entrée directe aux attaquants vers son infrastructure interne, ses sauvegardes et ses identifiants stockés.",
+        "consequence": "Bien que les projets open source eux-mêmes ne semblent pas compromis, l'intrusion a permis l'accès à des données sensibles internes et des sauvegardes de la fondation. Pour les administrateurs, cet incident souligne le danger extrême des environnements de test exposés avec des privilèges élevés, forçant l'ASF à retirer sa démo et rappelant la nécessité de sécuriser strictement les instances de démonstration.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-3836253",
+      "title": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
+      "description": "Le support de Microsoft a-t-il utilisé un crack ? Un client affirme que son Windows 11 Pro a été activé avec MAS, l'outil de Massgrave. Voici ce que l'on sait.",
+      "link": "https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/",
+      "source": "IT-Connect",
+      "category": "Logiciel & OS",
+      "tags": [
+        "Logiciel - OS",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "published_at": "2026-12-30T20:02:39+00:00",
+      "published_ts": 1798660959,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Un utilisateur a sollicité le support technique de Microsoft pour résoudre un problème d'activation de sa licence Windows 11 Pro légitime suite à une mise à jour du BIOS. Le support technique désigne ici les agents mandatés par Microsoft pour assister les clients, tandis que le BIOS est le logiciel de bas niveau qui initialise le matériel de l'ordinateur au démarrage.",
+        "quoi": "Lors d'une prise de contrôle à distance, le technicien Microsoft a utilisé une commande PowerShell pour activer Windows. Cette commande a exécuté un script provenant de 'Massgrave' (MAS), un outil open source illégal utilisé pour contourner les mécanismes d'activation officiels de Microsoft, alors même que l'éditeur cherche activement à bloquer ces méthodes.",
+        "pourquoi": "Cette situation est paradoxale car le support officiel a recours à des outils de piratage que Microsoft combat techniquement, comme en témoigne la neutralisation récente de la méthode KMS38. Ce comportement soulève des questions sur les procédures internes du support et sur la sécurité, car l'exécution de scripts distants via PowerShell expose les systèmes à des risques de détournement par des attaquants.",
+        "consequence": "Pour l'utilisateur, cela signifie que son système est désormais activé via une méthode non officielle, ce qui pose des risques de sécurité majeurs, notamment l'exposition potentielle à des malwares comme des mineurs de cryptomonnaies ou des chevaux de Troie si le script est compromis. Pour les administrateurs et les entreprises, cet incident souligne la nécessité de surveiller strictement les interventions des supports tiers et de privilégier des méthodes d'activation conformes pour garantir l'intégrité et la sécurité du parc informatique.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-3974368",
+      "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
+      "description": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque.",
+      "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Fuite de données"
+      ],
+      "published_at": "2026-12-30T14:12:24+00:00",
+      "published_ts": 1798639944,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Dans la nuit du 29 au 30 décembre 2026, les sites officiels de l'Assemblée nationale et d'elections-legislatives.fr ont été victimes d'une cyberattaque. Un 'défacement' consiste à modifier l'apparence visuelle d'un site web pour y afficher un message de revendication, prouvant ainsi que le pirate a réussi à contourner les mesures de sécurité pour prendre le contrôle de l'affichage public.",
+        "quoi": "Le pirate, identifié sous le pseudonyme 0xRuby, a défiguré les sites institutionnels et affirme avoir exfiltré 35 millions d'enregistrements. Bien qu'une partie des données concerne des travaux parlementaires déjà publics, des informations personnelles sensibles de visiteurs, incluant noms, e-mails, numéros de téléphone et dates de naissance, ont été compromises et mises en vente.",
+        "pourquoi": "L'attaquant 0xRuby, déjà impliqué dans une intrusion récente sur le site du cadastre, cherche probablement à monétiser ces données volées sur le marché noir. L'incident souligne une faille critique dans la surveillance des infrastructures numériques de l'État, le site étant resté compromis pendant plusieurs heures sans détection automatique par les outils de sécurité en place.",
+        "consequence": "Pour les citoyens, cet incident représente un risque accru d'usurpation d'identité et de campagnes de phishing ciblées en raison de la nature des données dérobées. Pour les administrateurs systèmes, cette intrusion met en lumière une défaillance majeure dans les protocoles de monitoring et de réponse aux incidents, imposant une remise en question urgente des mesures de protection des sites institutionnels.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-6096169",
       "title": "Cadastre, amendes et ministère de l’Intérieur : le Noël mouvementé de l’administration",
@@ -2647,120 +2766,6 @@
         "quoi": "Cette édition aborde plusieurs sujets phares de l'actualité professionnelle, incluant le paiement par carte bancaire sur le réseau RATP, l'usage de l'intelligence artificielle par les avocats, ainsi qu'une solution technique visant à limiter les problèmes liés aux courriels.",
         "pourquoi": "Ces thématiques sont mises en avant par les médias spécialisés comme ZDNet France pour informer les acteurs économiques, les techniciens et les décideurs des tendances et des innovations qui transforment leurs méthodes de travail au quotidien.",
         "consequence": "Pour les utilisateurs finaux et les entreprises, ces évolutions apportent de nouveaux services pratiques et des outils d'optimisation, tandis que les professionnels de l'informatique doivent intégrer ces nouveautés logicielles et matérielles dans la gestion de leurs infrastructures et de leurs flux de communication.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-374286",
-      "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-      "description": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA.",
-      "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Blue Team",
-        "IA",
-        "Cybersécurité",
-        "Sécurité"
-      ],
-      "published_at": "2026-12-17T08:15:00+00:00",
-      "published_ts": 1797495300,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "L'essor des agents IA, des programmes capables d'exécuter des tâches autonomes, s'accompagne de l'intégration de 'skills' ou compétences additionnelles. Ces extensions permettent à l'IA d'interagir avec des logiciels ou des fichiers, mais elles introduisent une surface d'attaque inédite où un module malveillant pourrait compromettre la sécurité du système hôte.",
-        "quoi": "NVIDIA a dévoilé SkillSpector, un outil open source conçu pour auditer la sécurité des skills destinés aux agents IA. Ce scanner permet d'analyser ces extensions afin de détecter des comportements suspects, comme la tentative de vol d'identifiants ou l'exécution de code arbitraire sur la machine de l'utilisateur.",
-        "pourquoi": "Face à la prolifération rapide des outils d'IA, NVIDIA cherche à sécuriser l'écosystème en offrant aux développeurs et aux entreprises un moyen de vérifier l'intégrité des composants tiers. Cette initiative répond à une nécessité stratégique de renforcer la confiance dans l'automatisation, en prévenant l'exploitation de vulnérabilités par des attaquants qui pourraient dissimuler des charges malveillantes dans des extensions apparemment légitimes.",
-        "consequence": "Pour les administrateurs systèmes et les entreprises, l'adoption de SkillSpector devient une étape cruciale de la chaîne de déploiement pour valider les outils IA avant leur mise en production. Les utilisateurs finaux bénéficient ainsi d'une protection accrue contre les risques d'exfiltration de données ou de compromission de poste, tandis que les développeurs disposent d'un standard pour garantir la sécurité de leurs propres extensions.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-5168272",
-      "title": "ZD Tech : Contrat sur ChatGPT en 5 minutes, comment l'IA bouleverse les avocats",
-      "description": "Plus de 65 % des clients interrogent désormais une IA avant de consulter un cabinet. Face à ce « moment Doctissimo » du droit, le barreau de Paris lance sa première formation dédiée à l'intelligence artificielle pour redéfinir le conseil juridique et protéger le secret professionnel.",
-      "link": "https://www.zdnet.fr/actualites/zd-tech-contrat-sur-chatgpt-en-5-minutes-comment-lia-bouleverse-les-avocats-509918.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T08:12:54+00:00",
-      "published_ts": 1797495174,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le secteur juridique fait face à une transformation majeure avec l'usage croissant de l'intelligence artificielle générative, des outils capables de créer du contenu textuel ou juridique en quelques secondes. Ce phénomène est comparé à un 'moment Doctissimo', illustrant une tendance où les clients s'auto-informent via des IA avant même de solliciter l'expertise d'un professionnel du droit.",
-        "quoi": "Le barreau de Paris a officiellement lancé sa première formation dédiée à l'intelligence artificielle pour ses membres. Cette initiative vise à accompagner les avocats dans l'intégration de ces outils technologiques tout en garantissant le maintien du secret professionnel et la qualité du conseil juridique.",
-        "pourquoi": "Cette décision est motivée par une statistique marquante : plus de 65 % des clients consultent désormais une IA avant de se rendre en cabinet. Les autorités juridiques cherchent ainsi à adapter la profession face à cette mutation des usages, afin de conserver leur valeur ajoutée et de maîtriser les risques liés à l'utilisation d'outils automatisés dans un domaine régi par la confidentialité.",
-        "consequence": "Pour les avocats, cette formation est cruciale pour redéfinir leur rôle et apprendre à collaborer avec l'IA sans compromettre la déontologie. Pour les clients, cela garantit une meilleure protection de leurs données sensibles tout en bénéficiant d'une expertise humaine augmentée par la technologie, évitant ainsi les erreurs potentielles liées à une utilisation non supervisée des outils d'IA.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-8602221",
-      "title": "Google dévoile Gemini Titanium, un modèle de cybersécurité qui débusque et corrige les failles",
-      "description": "D'après Google, Gemini Titanium détecte cinq fois plus de vulnérabilités vérifiées que des modèles comparables. Son accès reste réservé à des organisations triées sur le volet.",
-      "link": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actualités",
-        "Cybersécurité"
-      ],
-      "published_at": "2026-12-17T08:12:13+00:00",
-      "published_ts": 1797495133,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Google a récemment introduit Gemini Titanium, une nouvelle itération de son modèle d'intelligence artificielle spécialisée dans la cybersécurité. Dans ce domaine, les modèles d'IA sont des outils entraînés sur d'immenses bases de données pour identifier des vulnérabilités, c'est-à-dire des failles ou des points faibles dans le code informatique qu'un pirate pourrait exploiter pour s'introduire dans un système.",
-        "quoi": "Gemini Titanium se distingue par une efficacité accrue, Google affirmant que ce modèle détecte cinq fois plus de vulnérabilités vérifiées que les solutions concurrentes actuelles. Cette technologie ne se contente pas d'identifier les failles, elle propose également des mécanismes pour les corriger, bien que son accès soit pour l'instant restreint à un groupe limité d'organisations sélectionnées par Google.",
-        "pourquoi": "Cette initiative de Google répond à un besoin croissant d'automatisation face à la complexité des menaces informatiques modernes. En développant un outil capable de surpasser les modèles standards, Google cherche à renforcer la posture de sécurité des grandes entreprises tout en conservant un contrôle strict sur le déploiement de cette technologie puissante, probablement pour éviter tout usage détourné ou pour affiner ses capacités en environnement réel avant une ouverture plus large.",
-        "consequence": "Pour les entreprises bénéficiaires, cet outil représente un levier majeur pour réduire la surface d'attaque et accélérer le cycle de remédiation des vulnérabilités. Pour les administrateurs systèmes, cela signifie une aide précieuse dans la gestion quotidienne de la sécurité, bien que la restriction d'accès limite pour le moment l'impact global sur l'écosystème informatique mondial, réservant cet avantage compétitif à une élite technologique.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-7089439",
-      "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-      "description": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger.",
-      "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
-      "source": "IT-Connect",
-      "category": "Cybersécurité",
-      "tags": [
-        "Actu Cybersécurité",
-        "BDD",
-        "Cybersécurité",
-        "Vulnérabilité"
-      ],
-      "published_at": "2026-12-17T08:10:28+00:00",
-      "published_ts": 1797495028,
-      "ai_summary": {
-        "badge": "Alerte / Faille",
-        "contexte": "La faille Oracle24Shell (CVE-2026-127507) concerne Oracle Database, un système de gestion de bases de données largement utilisé en entreprise pour stocker et organiser des informations. Le problème réside dans XML DB (XDB), un composant intégré qui permet d'interagir avec la base via le protocole HTTP, facilitant ainsi les échanges de données sur le réseau.",
-        "quoi": "Il s'agit d'une vulnérabilité critique, notée 9,8 sur 10 sur l'échelle CVSS, présente depuis 24 ans dans le code source d'Oracle Database. Elle permet à un attaquant d'exécuter des commandes à distance sans nécessiter d'identifiants, en exploitant une erreur de calcul lors de l'analyse de l'en-tête HTTP Authorization qui provoque une écriture hors limites dans la mémoire.",
-        "pourquoi": "Découverte par le chercheur Taisic Yun de la société Theori et signalée via la Zero Day Initiative, cette faille a été corrigée par Oracle le 15 décembre 2026. La vulnérabilité était présente depuis la version 9.2.0.1 sortie en 2002 et persistait jusqu'à la version Oracle Database Free 23.26.3, soulignant la persistance de failles historiques dans des composants logiciels complexes.",
-        "consequence": "L'exploitation réussie de cette faille permet à un attaquant d'ouvrir un reverse shell, offrant un accès direct au serveur avec les privilèges du compte système oracle. Pour les administrateurs, cela impose une mise à jour immédiate des instances concernées et une vigilance accrue sur l'exposition réseau du composant XDB, qui constitue le vecteur d'attaque principal.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9253257",
-      "title": "Écarté de Proqcima, C12 riposte avec trois avancées sur les nanotubes de carbone",
-      "description": "Suite à son élimination de la phase 2 du programme Proqcima, la start-up française annonce trois jalons expérimentaux sur ses qubits à nanotubes de carbone. Une prise de parole destinée à rassurer ses investisseurs alors que la DGA concentre désormais ses financements sur Alice & Bob, Quandela et Quobly.",
-      "link": "https://www.zdnet.fr/actualites/ecarte-de-proqcima-c12-riposte-avec-trois-avancees-sur-les-nanotubes-de-carbone-510457.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T06:12:04+00:00",
-      "published_ts": 1797487924,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le programme Proqcima est une initiative stratégique de la Direction générale de l'armement (DGA) visant à soutenir le développement de l'ordinateur quantique souverain en France. Un ordinateur quantique utilise des qubits, des unités d'information bien plus puissantes que les bits classiques, pour effectuer des calculs complexes à une vitesse inédite, tandis que les nanotubes de carbone sont des structures nanométriques étudiées pour servir de support physique à ces qubits.",
-        "quoi": "La start-up française C12, spécialisée dans les technologies quantiques, a annoncé avoir franchi trois jalons expérimentaux majeurs concernant ses qubits basés sur des nanotubes de carbone. Cette communication intervient juste après l'annonce de son élimination de la deuxième phase du programme Proqcima, marquant une volonté de démontrer la viabilité technique de son approche malgré ce revers institutionnel.",
-        "pourquoi": "La DGA a choisi de concentrer ses financements publics sur trois autres acteurs du secteur : Alice & Bob, Quandela et Quobly, laissant C12 en dehors de cette sélection stratégique. Pour C12, cette annonce est une manœuvre cruciale pour rassurer ses investisseurs privés sur la solidité de sa feuille de route technologique et maintenir sa compétitivité dans la course mondiale à l'informatique quantique.",
-        "consequence": "Pour C12, l'enjeu est désormais de prouver que sa technologie peut atteindre une maturité industrielle sans le soutien direct de l'État, sous peine de perdre la confiance de ses partenaires financiers. Pour l'écosystème quantique français, cette situation illustre une sélection drastique des champions nationaux, ce qui pourrait accélérer la consolidation du marché ou, à l'inverse, fragiliser les entreprises écartées des financements publics majeurs.",
         "generated_by": "gemini"
       }
     }
