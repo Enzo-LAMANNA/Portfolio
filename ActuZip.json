@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:18:39.264754+00:00",
+  "updated_at": "2026-12-30T05:42:47.932727+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,54 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-8762606",
+      "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
+      "description": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Proxmox",
+        "Virtualisation"
+      ],
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "published_ts": 1798606800,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Une faille de sécurité majeure a été découverte dans QEMU, un logiciel open source essentiel qui sert d'émulateur et de virtualiseur de matériel, fonctionnant souvent de pair avec l'hyperviseur KVM (Kernel-based Virtual Machine) pour faire tourner des machines virtuelles (VM). Cette vulnérabilité menace directement des solutions très populaires comme Proxmox VE (un système d'exploitation open source dédié à la gestion de serveurs virtuels) et les hébergeurs de VPS (Virtual Private Servers, des serveurs virtuels loués à distance).",
+        "quoi": "Référencée sous l'identifiant CVE-2026-137688 avec un score de gravité élevé de 8,2 sur 10, cette faille de type use-after-free est présente depuis QEMU 5.1.0 sorti en 2020. Elle affecte spécifiquement le mécanisme vhost-net qui gère le trafic réseau des machines virtuelles via les cartes VirtIO pour optimiser les performances. En manipulant la réinitialisation de sa carte réseau virtuelle, un attaquant peut corrompre la mémoire de l'hôte et exécuter du code à distance. L'application d'un correctif logiciel ne suffit pas, car il est également impératif d'éteindre puis de relancer complètement les machines virtuelles concernées.",
+        "pourquoi": "La vulnérabilité a été découverte par le chercheur Özgün Kültekin de l'entreprise Wakefield, qui a rendu son rapport public le 22 décembre 2026 avant que Proxmox ne publie un bulletin de sécurité dès le lendemain. Sur le plan technique, la faille exploite une faiblesse dans la gestion de la mémoire du noyau hôte par le composant vhost-net. Pour réussir son attaque, un individu malveillant a besoin de disposer des privilèges root à l'intérieur de la machine virtuelle, ce qui représente un risque critique pour les hébergeurs où chaque client possède déjà les pleins pouvoirs sur son propre VPS.",
+        "consequence": "Les impacts de cette faille sont critiques puisqu'un attaquant parvenant à compromettre une machine virtuelle peut s'en échapper pour prendre le contrôle total du système hôte sous-jacent, comme l'ont démontré des tests réussis sur des environnements Debian 13, Ubuntu 26.04 et Proxmox VE 9.2. Pour les administrateurs systèmes et les hébergeurs, cela impose une intervention rapide combinant la mise à jour des composants et un redémarrage physique des VM. Cette situation souligne l'importance d'une veille rigoureuse et de procédures de maintenance réactives dans les architectures cloud et de virtualisation.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-7877501",
+      "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+      "description": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Vulnérabilités"
+      ],
+      "published_at": "2026-12-29T23:32:53+00:00",
+      "published_ts": 1798587173,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "PaperCut NG et MF sont des solutions logicielles largement utilisées en entreprise pour la gestion et le contrôle des impressions. Ces outils permettent aux administrateurs système de surveiller les flux d'impression, de sécuriser les documents et de gérer les quotas d'utilisation au sein d'un réseau informatique.",
+        "quoi": "L'éditeur a publié les versions 26.0.8 et 25.0.15 pour corriger sept vulnérabilités distinctes identifiées dans ses logiciels. Parmi ces failles, deux ont été classées comme critiques, nécessitant une intervention immédiate pour sécuriser les serveurs d'impression concernés.",
+        "pourquoi": "Cette mise à jour d'urgence a été déclenchée par la détection d'attaques actives ciblant ces failles, lesquelles sont désormais exploitées de manière automatisée par des outils basés sur l'intelligence artificielle. Cette menace accrue contraint l'éditeur à réagir rapidement pour protéger les infrastructures de ses clients contre des tentatives d'intrusion malveillantes.",
+        "consequence": "Pour les administrateurs systèmes, l'impact est immédiat : ils doivent déployer ces correctifs sans délai pour éviter une compromission de leur réseau. Si ces failles ne sont pas colmatées, les entreprises s'exposent à des risques d'accès non autorisés, pouvant mener à une exfiltration de données ou à une prise de contrôle des serveurs d'impression par des attaquants.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-5336559",
       "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
@@ -2712,50 +2760,6 @@
         "quoi": "L'équipe de sécurité de PHP a publié un troisième correctif critique en moins de soixante jours. Cette série de mises à jour vise à colmater des failles de sécurité qui, bien que nécessitant des configurations système spécifiques pour être exploitées, imposent une vigilance accrue de la part des équipes techniques.",
         "pourquoi": "Cette multiplication rapide des correctifs est motivée par la nécessité de protéger l'écosystème PHP contre des vulnérabilités potentiellement exploitables par des attaquants. Parallèlement, la communauté PHP pousse les DSI à anticiper la fin de vie de la version 8.2, une étape stratégique pour garantir la pérennité et la sécurité des infrastructures serveurs sur le long terme.",
         "consequence": "Pour les administrateurs systèmes, cette situation impose un travail rigoureux de tri et d'analyse pour distinguer les CVE réellement critiques de celles moins urgentes. Les entreprises doivent impérativement planifier la migration de leurs environnements PHP 8.2 vers des versions supportées afin d'éviter de laisser leurs applications exposées à des failles non corrigées après l'arrêt du support officiel.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-5432337",
-      "title": "Gmail ne vous permet plus d'« envoyer en tant que » une autre adresse e-mail, mais il existe une solution de contournement",
-      "description": "Voici ce que vous devez savoir sur les changements que Google s'apprête à apporter à Gmail.",
-      "link": "https://www.zdnet.fr/actualites/gmail-ne-vous-permet-plus-d-envoyer-en-tant-que-une-autre-adresse-e-mail-mais-il-existe-une-solution-de-contournement-510418.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T03:12:49+00:00",
-      "published_ts": 1797477169,
-      "ai_summary": {
-        "badge": "Mise à jour",
-        "contexte": "Gmail est le service de messagerie électronique de Google utilisé par des millions de personnes. La fonctionnalité 'Envoyer en tant que' permettait aux utilisateurs de configurer une adresse e-mail tierce, comme une adresse professionnelle ou personnelle hébergée ailleurs, pour l'utiliser directement depuis l'interface de Gmail.",
-        "quoi": "Google a décidé de restreindre la possibilité d'ajouter de nouvelles adresses e-mail externes via la fonction 'Envoyer en tant que' dans les paramètres de Gmail. Bien que cette option soit limitée, l'article précise qu'il existe des solutions de contournement pour continuer à gérer plusieurs comptes au sein d'une même interface.",
-        "pourquoi": "Cette décision émane de Google, qui cherche probablement à simplifier la gestion de la sécurité et de l'authentification sur sa plateforme. En limitant les configurations externes, l'éditeur réduit les risques liés aux protocoles de messagerie tiers et renforce le contrôle sur les flux de données sortants depuis ses serveurs.",
-        "consequence": "Pour les utilisateurs finaux, cela signifie une complexification de la gestion centralisée de leurs différentes boîtes mail. Les administrateurs systèmes devront désormais orienter les utilisateurs vers des méthodes alternatives ou des outils de redirection plus robustes pour maintenir la continuité de leurs flux de communication professionnelle.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9307533",
-      "title": "Le gestionnaire de fenêtres en mosaïque de Fedora Miracle est (enfin) l'un des meilleurs",
-      "description": "J'avais autrefois qualifié Fedora Miracle de « miracle qui n'en était pas un. » Mais la dernière version en date illustre parfaitement ce que devraient être les gestionnaires de fenêtres en mosaïque.",
-      "link": "https://www.zdnet.fr/actualites/le-gestionnaire-de-fenetres-en-mosaique-de-fedora-miracle-est-enfin-lun-des-meilleurs-510426.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T03:12:22+00:00",
-      "published_ts": 1797477142,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Fedora Miracle est un gestionnaire de fenêtres en mosaïque (tiling window manager) pour Linux. Contrairement aux interfaces classiques où les fenêtres se chevauchent, ce type d'outil organise automatiquement les applications côte à côte sur l'écran, optimisant ainsi l'espace de travail pour les utilisateurs avancés et les développeurs.",
-        "quoi": "La dernière version de Fedora Miracle a connu des améliorations significatives, transformant radicalement l'expérience utilisateur. Ce qui était autrefois critiqué pour son manque de maturité est désormais considéré comme une référence en matière de gestion de fenêtres, offrant une fluidité et une efficacité qui répondent enfin aux attentes des utilisateurs exigeants.",
-        "pourquoi": "Le développement de cet outil est porté par la communauté Fedora, qui cherche à proposer des alternatives modernes et performantes aux environnements de bureau traditionnels. L'évolution de ce projet démontre une volonté stratégique d'améliorer l'ergonomie sous Linux, en répondant aux retours critiques des utilisateurs qui réclamaient une meilleure intégration et une stabilité accrue.",
-        "consequence": "Pour les utilisateurs finaux, cette mise à jour signifie une productivité accrue grâce à une interface plus intuitive et stable. Pour la communauté Linux, cela renforce la crédibilité des gestionnaires de fenêtres en mosaïque comme des solutions viables et professionnelles, incitant potentiellement davantage d'utilisateurs à adopter ces outils pour optimiser leur flux de travail quotidien.",
         "generated_by": "gemini"
       }
     }
