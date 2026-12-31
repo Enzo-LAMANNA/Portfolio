@@ -205,9 +205,10 @@ export default function DiversTabs({ items }) {
               <div className="art-insta-cta">
                 <p className="art-insta-text">{activeItem.instagram.text}</p>
                 <a
-                  href={activeItem.instagram.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  data-href={activeItem.instagram.url}
+                  role="link"
+                  tabIndex={0}
+                  data-tooltip="Ouvrir Instagram (@intakk_iii)"
                   className="btn-insta"
                 >
                   <InstagramIcon />

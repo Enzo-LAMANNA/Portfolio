@@ -23,7 +23,9 @@ export default function BackToTop() {
           transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
         >
           <motion.a
-            href="#accueil"
+            data-href="#accueil"
+            role="link"
+            tabIndex={0}
             id="RevenirenHautButton"
             aria-label="Revenir en haut"
             data-tooltip="Revenir en haut"

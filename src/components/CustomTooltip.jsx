@@ -2,11 +2,80 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 
+function sanitizeAnchors(root = document) {
+  const anchors = root.querySelectorAll('a[href]');
+  anchors.forEach((a) => {
+    const href = a.getAttribute('href');
+    if (href !== null) {
+      a.setAttribute('data-href', href);
+      a.removeAttribute('href');
+      if (!a.hasAttribute('role')) a.setAttribute('role', 'link');
+      if (!a.hasAttribute('tabindex')) a.setAttribute('tabindex', '0');
+    }
+  });
+}
+
+function triggerLinkAction(anchor) {
+  const url = anchor.getAttribute('data-href');
+  if (!url || url === '#') return;
+
+  if (url.startsWith('#')) {
+    const id = url.slice(1);
+    if (id === 'accueil') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState(null, '', url);
+    }
+    return;
+  }
+
+  if (anchor.hasAttribute('download')) {
+    const temp = document.createElement('a');
+    temp.href = url;
+    temp.download = anchor.getAttribute('download') || '';
+    temp.style.display = 'none';
+    document.body.appendChild(temp);
+    temp.click();
+    document.body.removeChild(temp);
+    return;
+  }
+
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
+
 export default function CustomTooltip() {
   const [tooltip, setTooltip] = useState(null);
   const activeElRef = useRef(null);
 
   useEffect(() => {
+    sanitizeAnchors(document);
+
+    const observer = new MutationObserver((mutations) => {
+      for (const m of mutations) {
+        m.addedNodes.forEach((node) => {
+          if (node instanceof Element) {
+            if (node.matches('a[href]')) {
+              const href = node.getAttribute('href');
+              if (href !== null) {
+                node.setAttribute('data-href', href);
+                node.removeAttribute('href');
+                if (!node.hasAttribute('role')) node.setAttribute('role', 'link');
+                if (!node.hasAttribute('tabindex')) node.setAttribute('tabindex', '0');
+              }
+            }
+            sanitizeAnchors(node);
+          }
+        });
+      }
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+
     const showForElement = (el) => {
       const text = el.getAttribute('data-tooltip');
       if (!text) return;
@@ -79,34 +148,56 @@ export default function CustomTooltip() {
       }
     };
 
+    const onClick = (e) => {
+      if (!(e.target instanceof Element)) return;
+      const anchor = e.target.closest('a[data-href]');
+      if (!anchor) return;
+      e.preventDefault();
+      triggerLinkAction(anchor);
+    };
+
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape' && activeElRef.current) {
+        hide();
+        return;
+      }
+      if ((e.key === 'Enter' || e.key === ' ') && e.target instanceof Element) {
+        const anchor = e.target.closest('a[data-href]');
+        if (anchor) {
+          e.preventDefault();
+          triggerLinkAction(anchor);
+        }
+      }
+    };
+
     const onFocusIn = (e) => {
       const target = resolveTarget(e.target);
       if (target) showForElement(target);
     };
 
     const onFocusOut = () => hide();
-    const onScrollOrClick = () => {
+    const onScrollOrPress = () => {
       if (activeElRef.current) hide();
-    };
-    const onKeyDown = (e) => {
-      if (e.key === 'Escape' && activeElRef.current) hide();
     };
 
     document.addEventListener('pointerover', onPointerOver, true);
     document.addEventListener('pointerout', onPointerOut, true);
     document.addEventListener('focusin', onFocusIn, true);
     document.addEventListener('focusout', onFocusOut, true);
-    document.addEventListener('pointerdown', onScrollOrClick, true);
-    window.addEventListener('scroll', onScrollOrClick, { passive: true, capture: true });
+    document.addEventListener('pointerdown', onScrollOrPress, true);
+    document.addEventListener('click', onClick);
+    window.addEventListener('scroll', onScrollOrPress, { passive: true, capture: true });
     window.addEventListener('keydown', onKeyDown);
 
     return () => {
+      observer.disconnect();
       document.removeEventListener('pointerover', onPointerOver, true);
       document.removeEventListener('pointerout', onPointerOut, true);
       document.removeEventListener('focusin', onFocusIn, true);
       document.removeEventListener('focusout', onFocusOut, true);
-      document.removeEventListener('pointerdown', onScrollOrClick, true);
-      window.removeEventListener('scroll', onScrollOrClick, true);
+      document.removeEventListener('pointerdown', onScrollOrPress, true);
+      document.removeEventListener('click', onClick);
+      window.removeEventListener('scroll', onScrollOrPress, true);
       window.removeEventListener('keydown', onKeyDown);
     };
   }, []);

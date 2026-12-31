@@ -34,7 +34,9 @@ export default function Footer({
 
         <div className="footer-right">
           <a
-            href={topHref}
+            data-href={topHref}
+            role="link"
+            tabIndex={0}
             className="footer-back-top"
             data-tooltip="Remonter tout en haut"
           >

@@ -42,9 +42,9 @@ export default function SocialLinks({
       {socials.map((soc) => (
         <motion.a
           key={soc.href}
-          href={soc.href}
-          target="_blank"
-          rel="noopener noreferrer"
+          data-href={soc.href}
+          role="link"
+          tabIndex={0}
           aria-label={soc.ariaLabel}
           data-tooltip={soc.ariaLabel}
           whileHover={{ y: -3, scale: 1.06 }}
@@ -60,7 +60,9 @@ export default function SocialLinks({
       ))}
       {onEmailClick && (
         <motion.a
-          href="#contact"
+          data-href="#contact"
+          role="link"
+          tabIndex={0}
           aria-label="Me contacter par e-mail"
           data-tooltip="Me contacter par e-mail"
           onClick={onEmailClick}
@@ -73,9 +75,9 @@ export default function SocialLinks({
       )}
       {instagramUrl && (
         <motion.a
-          href={instagramUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+          data-href={instagramUrl}
+          role="link"
+          tabIndex={0}
           aria-label="Instagram Pixel Art (@intakk_iii)"
           data-tooltip="Instagram Pixel Art (@intakk_iii)"
           whileHover={{ y: -3, scale: 1.06 }}

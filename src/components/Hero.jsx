@@ -48,7 +48,9 @@ export default function Hero({ data, onEmailClick }) {
           animate="visible"
         >
           <motion.a
-            href={data.latestProject.href}
+            data-href={data.latestProject.href}
+            role="link"
+            tabIndex={0}
             className="latest-project-notif"
             data-tooltip="Voir mes projets"
             variants={itemVariants}

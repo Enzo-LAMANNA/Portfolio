@@ -7,8 +7,10 @@ export default function CvSection({ data }) {
       {/* Colonne gauche : aperçu CV + bouton télécharger */}
       <div className="cv-left-col">
         <a
-          href={data.href}
-          download
+          data-href={data.href}
+          download=""
+          role="link"
+          tabIndex={0}
           className="cv-preview-card"
           aria-label="Télécharger le CV en PDF pour le voir en vrai"
           data-tooltip="Télécharger le CV au format PDF"
@@ -31,8 +33,10 @@ export default function CvSection({ data }) {
 
         <div className="download-button-container">
           <motion.a
-            href={data.href}
-            download
+            data-href={data.href}
+            download=""
+            role="link"
+            tabIndex={0}
             className="btn-download"
             data-tooltip="Télécharger le CV en PDF"
             whileHover={{ y: -3, scale: 1.02 }}

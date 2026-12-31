@@ -54,7 +54,9 @@ export default function Navbar({ data }) {
   return (
     <nav id="navbar" className={scrolled ? 'scrolled' : ''}>
       <a
-        href="#accueil"
+        data-href="#accueil"
+        role="link"
+        tabIndex={0}
         className="nav-logo nav-logo-link"
         data-tooltip="Retour à l'accueil"
       >
@@ -80,7 +82,9 @@ export default function Navbar({ data }) {
           return (
             <li key={link.href}>
               <a
-                href={link.href}
+                data-href={link.href}
+                role="link"
+                tabIndex={0}
                 data-tooltip={link.title}
                 className={isActive ? 'active' : ''}
               >
@@ -113,7 +117,9 @@ export default function Navbar({ data }) {
               return (
                 <li key={link.href}>
                   <a
-                    href={link.href}
+                    data-href={link.href}
+                    role="link"
+                    tabIndex={0}
                     className={isActive ? 'active' : ''}
                     onClick={() => setMenuOpen(false)}
                   >

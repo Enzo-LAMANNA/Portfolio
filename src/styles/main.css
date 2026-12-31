@@ -84,6 +84,10 @@ body {
     color: #fff;
 }
 
+a[data-href] {
+    cursor: pointer;
+}
+
 strong, b {
     color: var(--color-strong);
     font-weight: 600;
