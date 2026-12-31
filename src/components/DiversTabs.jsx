@@ -208,7 +208,7 @@ export default function DiversTabs({ items }) {
                   data-href={activeItem.instagram.url}
                   role="link"
                   tabIndex={0}
-                  data-tooltip="Ouvrir Instagram (@intakk_iii)"
+                  data-tooltip="Ouvrir Instagram (@intakk_pixelart)"
                   className="btn-insta"
                 >
                   <InstagramIcon />

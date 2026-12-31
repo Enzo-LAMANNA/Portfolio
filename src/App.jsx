@@ -173,7 +173,6 @@ export default function App() {
         data={footer}
         socials={hero.socials}
         onEmailClick={handleHeroEmailClick}
-        instagramUrl="https://www.instagram.com/intakk_iii/"
       />
       <CustomTooltip />
     </MotionConfig>

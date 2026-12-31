@@ -17,22 +17,11 @@ function GitHubIcon({ size = 25 }) {
   );
 }
 
-function InstagramIcon({ size = 20 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-    </svg>
-  );
-}
-
 export default function SocialLinks({
   socials,
   id,
   className = 'social-links',
   onEmailClick,
-  instagramUrl,
   compact = false,
 }) {
   const iconSize = compact ? 19 : 24;
@@ -71,20 +60,6 @@ export default function SocialLinks({
           transition={{ type: 'spring', stiffness: 400, damping: 22 }}
         >
           <Mail size={iconSize} aria-hidden="true" />
-        </motion.a>
-      )}
-      {instagramUrl && (
-        <motion.a
-          data-href={instagramUrl}
-          role="link"
-          tabIndex={0}
-          aria-label="Instagram Pixel Art (@intakk_iii)"
-          data-tooltip="Instagram Pixel Art (@intakk_iii)"
-          whileHover={{ y: -3, scale: 1.06 }}
-          whileTap={{ scale: 0.95 }}
-          transition={{ type: 'spring', stiffness: 400, damping: 22 }}
-        >
-          <InstagramIcon size={iconSize} />
         </motion.a>
       )}
     </div>

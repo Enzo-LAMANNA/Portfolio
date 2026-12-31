@@ -545,7 +545,7 @@ export const portfolioData = {
           "text": "Art",
           "className": "date-badge humaine"
         },
-        "contentHtml": "<p class=\"formation-objectif-text spacing-top\">\n                                Le dessin est bien plus qu'un simple passe-temps pour moi : c'est un espace de liberté\n                                et de création. Il entretient ma <strong>soif d'apprendre</strong>, de <strong>me\n                                    perfectionner</strong> et de recommencer, tout en développant un sens aigu de la\n                                <strong>précision</strong>.\n                            </p>\n\n                            <p class=\"formation-objectif-text\">\n                                <br>\n                                Parmi toutes ces disciplines, le <strong>pixel art</strong> occupe une place\n                                privilégiée. Je partage d'ailleurs mes créations sur mon compte Instagram\n                                (<strong>@intakk_iii</strong>), un espace où je représente visuellement l'ensemble des\n                                univers qui me <strong>passionnent</strong>.\n                            </p>",
+        "contentHtml": "<p class=\"formation-objectif-text spacing-top\">\n                                Le dessin est bien plus qu'un simple passe-temps pour moi : c'est un espace de liberté\n                                et de création. Il entretient ma <strong>soif d'apprendre</strong>, de <strong>me\n                                    perfectionner</strong> et de recommencer, tout en développant un sens aigu de la\n                                <strong>précision</strong>.\n                            </p>\n\n                            <p class=\"formation-objectif-text\">\n                                <br>\n                                Parmi toutes ces disciplines, le <strong>pixel art</strong> occupe une place\n                                privilégiée. Je partage d'ailleurs mes créations sur mon compte Instagram\n                                (<strong>@intakk_pixelart</strong>), un espace où je représente visuellement l'ensemble des\n                                univers qui me <strong>passionnent</strong>.\n                            </p>",
         "gallery": [
           {
             "src": "theme/picture/dessin_un_autre_chemin.png",
@@ -565,8 +565,8 @@ export const portfolioData = {
         ],
         "instagram": {
           "text": "Vous souhaitez découvrir davantage de mes créations en pixel art ? Retrouvez l'ensemble de mes œuvres sur mon compte Instagram :",
-          "url": "https://www.instagram.com/intakk_iii/",
-          "label": "Voir plus sur Instagram (@intakk_iii)"
+          "url": "https://www.instagram.com/intakk_pixelart/",
+          "label": "Voir plus sur Instagram (@intakk_pixelart)"
         }
       },
       {

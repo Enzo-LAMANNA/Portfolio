@@ -5,7 +5,6 @@ export default function Footer({
   data,
   socials,
   onEmailClick,
-  instagramUrl,
   topHref = '#accueil',
   showThanks = true,
 }) {
@@ -17,7 +16,6 @@ export default function Footer({
             socials={socials}
             className="footer-socials"
             onEmailClick={onEmailClick}
-            instagramUrl={instagramUrl}
             compact
           />
         </div>
