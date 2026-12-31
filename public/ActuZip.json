@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:26:53.439338+00:00",
+  "updated_at": "2026-12-31T05:44:47.716751+00:00",
   "total": 120,
   "sources": [
     "IT-Connect",
@@ -13,6 +13,54 @@
     "Web"
   ],
   "articles": [
+    {
+      "id": "art-8717855",
+      "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+      "description": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel.",
+      "link": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "published_ts": 1798693200,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Le chercheur en sécurité Juan Agustin Niccolini a révélé l'existence de ConfusedTCP, une vulnérabilité critique référencée sous le nom de CVE-2026-157840 et affectant la pile TCP/IP du noyau Linux. Pour vulgariser, la pile TCP/IP représente l'ensemble des règles et des protocoles logiciels qui permettent à un ordinateur de communiquer sur un réseau, tandis que le noyau Linux est le cœur du système d'exploitation qui gère le matériel et la mémoire. La vulnérabilité touche spécifiquement la gestion des connexions mixtes entre IPv4 et IPv6, qui sont les deux versions du protocole d'adressage permettant d'identifier les machines connectées à Internet.",
+        "quoi": "Il a suffi de 48 minutes à un chercheur pour réussir à faire planter à distance et sans aucune authentification un serveur Ubuntu équipé de NGINX, un logiciel de serveur web très populaire. Cette faille, présente dans le noyau Linux depuis 2012 et affichant un score CVSS critique de 9,8 sur 10, permet à un attaquant d'exploiter la manière dont le système gère les adresses IPv4 associées par défaut aux sockets IPv6. En envoyant un faux message réseau de type ICMP pour perturber le routage, l'attaquant pousse le noyau à lire incorrectement des données en mémoire, provoquant un plantage du système.",
+        "pourquoi": "Cette découverte trouve son origine dans le travail d'analyse d'un autre chercheur, Hyunwoo Kim, qui avait précédemment identifié une faille nommée NoisyTCP. En analysant un correctif proposé par ce dernier à l'aide d'une intelligence artificielle, Juan Agustin Niccolini a réalisé que le bogue pouvait être exploité à distance et a découvert de nouvelles méthodes d'attaque. Sur le plan technique, la vulnérabilité survient parce que le noyau Linux remplit un champ d'adresse IPv4 avec une valeur par défaut, 127.0.0.6, lors de communications IPv6, puis traite cette valeur sans vérification rigoureuse avant de mal interpréter la taille d'une route en mémoire.",
+        "consequence": "Les serveurs vulnérables sont ceux qui prennent en charge à la fois IPv4 et IPv6 avec au moins un port TCP ouvert, ce qui concerne par défaut de nombreux serveurs web standards ou des machines dont les interfaces IPv6 sont actives et exposées selon Red Hat. Pour les administrateurs systèmes et réseaux, cette faille représente une menace critique car elle permet à n'importe quel attaquant distant de paralyser des services sans besoin d'identification préalable. Les entreprises et éditeurs doivent ainsi réagir rapidement en déployant les correctifs nécessaires pour sécuriser leurs infrastructures face à ce risque d'indisponibilité totale.",
+        "generated_by": "gemini"
+      }
+    },
+    {
+      "id": "art-1575941",
+      "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+      "description": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir.",
+      "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+      "source": "IT-Connect",
+      "category": "Cybersécurité",
+      "tags": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "Cybersécurité"
+      ],
+      "published_at": "2026-12-31T02:24:41+00:00",
+      "published_ts": 1798683881,
+      "ai_summary": {
+        "badge": "Alerte / Faille",
+        "contexte": "Cette actualité concerne le domaine de la cybersécurité et de la cryptographie, c'est-à-dire l'ensemble des techniques mathématiques utilisées pour sécuriser et chiffrer nos communications et nos données numériques. Plus précisément, elle met en lumière les algorithmes de chiffrement asymétrique, qui reposent sur des clés publiques et privées pour authentifier et protéger les échanges sur Internet, avec des standards reconnus comme P-256 et Ed25519.",
+        "quoi": "La NSA a officiellement publié une liste d'algorithmes de chiffrement qu'elle estime fragilisés, incluant notamment P-256 et Ed25519. Dans la foulée, le NIST, l'organisme américain de normalisation, a fixé la fin de vie programmée de ces algorithmes à l'horizon 2027.",
+        "pourquoi": "Cette décision est motivée par l'avancée rapide de l'intelligence artificielle et des capacités de calcul, qui menacent la robustesse mathématique des méthodes de chiffrement actuelles. La NSA et le NIST agissent ici en tant qu'autorités de régulation et de sécurité nationale pour anticiper les futures failles majeures et orienter l'industrie vers des standards plus résistants.",
+        "consequence": "Pour les administrateurs systèmes, réseaux et les entreprises, cette annonce impose d'anticiper dès maintenant une transition technique lourde vers de nouveaux algorithmes dits post-quantiques ou renforcés avant l'échéance de 2027. Les utilisateurs finaux, quant à eux, dépendent de la mise à jour des logiciels et des infrastructures par les éditeurs pour garantir la protection continue de leurs données personnelles.",
+        "generated_by": "gemini"
+      }
+    },
     {
       "id": "art-8673907",
       "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
@@ -2722,50 +2770,6 @@
         "quoi": "Une faille de type 'path traversal' permet à un attaquant distant non authentifié de contourner l'authentification et d'exécuter des requêtes en tant qu'administrateur. Bien que Fortinet ait publié un correctif le 9 décembre 2026, des preuves de concept (PoC) ont été diffusées sur GitHub, menant à des attaques actives où des comptes administrateurs pirates sont créés, persistant même après l'application de la mise à jour.",
         "pourquoi": "La vulnérabilité a été identifiée par Gwendal Guegniaud de Fortinet grâce à l'IA Claude Mythos. La situation s'est aggravée suite à la publication d'un PoC le 13 décembre, incitant des attaquants à exploiter la faille dès le 15 décembre, comme l'a observé Lava Security via des honeypots. Il semble que cette faille contourne spécifiquement les protections mises en place pour une vulnérabilité similaire découverte en 2025.",
         "consequence": "Pour les administrateurs, l'impact est majeur car la simple mise à jour du logiciel ne suffit pas à supprimer les comptes pirates déjà créés par les attaquants. Les entreprises doivent donc auditer leurs comptes administrateurs pour détecter des noms suspects comme 'wafadmin' ou 'sys_admin' et réinitialiser les accès, sous peine de laisser une porte dérobée ouverte aux cybercriminels malgré le patch appliqué.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-9298986",
-      "title": "Agents IA : Claude dépasse ChatGPT, dans un web désormais dominé à 60 % par les bots",
-      "description": "Selon le rapport de fin d’année 2026 de Cloudflare, Anthropic a pris l’ascendant sur OpenAI au quatrième trimestre sur le trafic des agents IA, tandis que les requêtes automatisées ont bondi de 94 % en un an.",
-      "link": "https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T11:12:15+00:00",
-      "published_ts": 1797505935,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le rapport de fin d'année 2026 de Cloudflare met en lumière l'évolution du trafic sur Internet. Pour bien comprendre, les agents IA sont des programmes logiciels autonomes capables d'exécuter des tâches complexes sans intervention humaine directe, tandis que le trafic automatisé désigne l'ensemble des requêtes envoyées par des robots sur le web par opposition aux utilisateurs humains.",
-        "quoi": "L'analyse révèle que l'intelligence artificielle Claude, développée par la société Anthropic, a dépassé ChatGPT d'OpenAI au cours du quatrième trimestre en matière de trafic généré par les agents IA. En parallèle, les requêtes automatisées sur l'ensemble du web ont connu une progression spectaculaire de 94 % sur une période d'un an.",
-        "pourquoi": "Cette dynamique est portée par la concurrence intense entre les principaux acteurs de l'intelligence artificielle, à savoir Anthropic et OpenAI, qui cherchent à imposer leurs modèles sur le marché. L'adoption croissante des agents autonomes par les entreprises et les particuliers pour automatiser des flux de travail explique également cette explosion de 94 % du trafic automatisé, qui représente désormais 60 % du trafic total sur le web.",
-        "consequence": "Cette domination des bots pose des défis majeurs pour les administrateurs systèmes et réseaux, qui doivent apprendre à gérer et filtrer un web où 60 % du trafic n'est plus humain. Pour les entreprises et les éditeurs, cela redéfinit la manière dont les services en ligne sont consommés, indexés et sécurisés face à la multiplication de ces requêtes automatisées.",
-        "generated_by": "gemini"
-      }
-    },
-    {
-      "id": "art-2510329",
-      "title": "ZDNET Morning 17/12/2026 : Paiement par carte bancaire RATP, Avocats et IA, Une solution pour limiter la casse côté courriels,...",
-      "description": "Le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-      "link": "https://www.zdnet.fr/actualites/zdnet-morning-17-12-2026-paiement-par-carte-bancaire-ratp-avocats-et-ia-une-solution-pour-limiter-la-casse-cote-courriels-510386.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "Informatique",
-      "tags": [
-        "Actualités",
-        "Informatique"
-      ],
-      "published_at": "2026-12-17T10:12:08+00:00",
-      "published_ts": 1797502328,
-      "ai_summary": {
-        "badge": "Actu / Tendance",
-        "contexte": "Le ZDNET Morning est un rendez-vous d'actualité technologique destiné aux professionnels et publié chaque matin pour résumer les grands sujets du secteur. La transformation numérique et l'intelligence artificielle (IA) y occupent une place centrale pour décrire l'évolution des usages informatiques et matériels.",
-        "quoi": "Cette édition aborde plusieurs sujets phares de l'actualité professionnelle, incluant le paiement par carte bancaire sur le réseau RATP, l'usage de l'intelligence artificielle par les avocats, ainsi qu'une solution technique visant à limiter les problèmes liés aux courriels.",
-        "pourquoi": "Ces thématiques sont mises en avant par les médias spécialisés comme ZDNet France pour informer les acteurs économiques, les techniciens et les décideurs des tendances et des innovations qui transforment leurs méthodes de travail au quotidien.",
-        "consequence": "Pour les utilisateurs finaux et les entreprises, ces évolutions apportent de nouveaux services pratiques et des outils d'optimisation, tandis que les professionnels de l'informatique doivent intégrer ces nouveautés logicielles et matérielles dans la gestion de leurs infrastructures et de leurs flux de communication.",
         "generated_by": "gemini"
       }
     }
