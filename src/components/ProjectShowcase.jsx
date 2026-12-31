@@ -87,6 +87,7 @@ export default function ProjectShowcase({ groups }) {
                 type="button"
                 className="proj-modal-close"
                 aria-label="Fermer la fenêtre"
+                data-tooltip="Fermer"
                 onClick={() => setSelected(null)}
               >
                 <X size={20} />
@@ -115,6 +116,7 @@ export default function ProjectShowcase({ groups }) {
                 key={item.id}
                 type="button"
                 className="proj-card"
+                data-tooltip="Cliquer pour voir les détails"
                 onClick={() => setSelected(item)}
               >
                 <div className="proj-card-top">

@@ -26,6 +26,7 @@ export default function BackToTop() {
             href="#accueil"
             id="RevenirenHautButton"
             aria-label="Revenir en haut"
+            data-tooltip="Revenir en haut"
             whileHover={{ y: -4, scale: 1.06 }}
             whileTap={{ scale: 0.94 }}
           >

@@ -80,6 +80,7 @@ export default function DiversTabs({ items }) {
               type="button"
               className="art-lightbox-close"
               aria-label="Fermer l'aperçu"
+              data-tooltip="Fermer"
               onClick={() => setLightboxIdx(null)}
             >
               <X size={20} />
@@ -91,6 +92,7 @@ export default function DiversTabs({ items }) {
                   type="button"
                   className="art-lightbox-nav art-lightbox-prev"
                   aria-label="Œuvre précédente"
+                  data-tooltip="Œuvre précédente"
                   onClick={() => setLightboxIdx((i) => (i - 1 + gallery.length) % gallery.length)}
                 >
                   <ChevronLeft size={22} />
@@ -108,6 +110,7 @@ export default function DiversTabs({ items }) {
                   type="button"
                   className="art-lightbox-nav art-lightbox-next"
                   aria-label="Œuvre suivante"
+                  data-tooltip="Œuvre suivante"
                   onClick={() => setLightboxIdx((i) => (i + 1) % gallery.length)}
                 >
                   <ChevronRight size={22} />
@@ -177,6 +180,7 @@ export default function DiversTabs({ items }) {
                       className="art-card-btn"
                       onClick={() => setLightboxIdx(idx)}
                       aria-label={`Agrandir et lire l'explication de « ${art.title} »`}
+                      data-tooltip="Agrandir l'œuvre"
                     >
                       <div className="art-frame">
                         <img

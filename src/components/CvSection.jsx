@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { CheckCircle2, Download, FileText } from 'lucide-react';
+import { CheckCircle2, Download } from 'lucide-react';
 
 export default function CvSection({ data }) {
   return (
@@ -11,6 +11,7 @@ export default function CvSection({ data }) {
           download
           className="cv-preview-card"
           aria-label="Télécharger le CV en PDF pour le voir en vrai"
+          data-tooltip="Télécharger le CV au format PDF"
         >
           <img
             src={data.previewImg}
@@ -33,6 +34,7 @@ export default function CvSection({ data }) {
             href={data.href}
             download
             className="btn-download"
+            data-tooltip="Télécharger le CV en PDF"
             whileHover={{ y: -3, scale: 1.02 }}
             whileTap={{ scale: 0.97 }}
           >
@@ -45,10 +47,6 @@ export default function CvSection({ data }) {
       {/* Colonne droite : encart présentation du CV */}
       <div className="cv-right-col">
         <div className="cv-info-card">
-          <span className="cv-info-badge">
-            <FileText size={16} aria-hidden="true" />
-            Curriculum Vitae — Format PDF
-          </span>
           <h3 className="cv-info-title">Retrouvez mon parcours en un coup d&apos;œil</h3>
           <p className="cv-intro-text">
             Retrouvez mon CV ci-contre : survolez l&apos;aperçu ou cliquez sur le bouton pour le télécharger au format PDF et le consulter en haute qualité.

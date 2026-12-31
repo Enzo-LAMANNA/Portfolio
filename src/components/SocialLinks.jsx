@@ -46,6 +46,7 @@ export default function SocialLinks({
           target="_blank"
           rel="noopener noreferrer"
           aria-label={soc.ariaLabel}
+          data-tooltip={soc.ariaLabel}
           whileHover={{ y: -3, scale: 1.06 }}
           whileTap={{ scale: 0.95 }}
           transition={{ type: 'spring', stiffness: 400, damping: 22 }}
@@ -61,6 +62,7 @@ export default function SocialLinks({
         <motion.a
           href="#contact"
           aria-label="Me contacter par e-mail"
+          data-tooltip="Me contacter par e-mail"
           onClick={onEmailClick}
           whileHover={{ y: -3, scale: 1.06 }}
           whileTap={{ scale: 0.95 }}
@@ -75,6 +77,7 @@ export default function SocialLinks({
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Instagram Pixel Art (@intakk_iii)"
+          data-tooltip="Instagram Pixel Art (@intakk_iii)"
           whileHover={{ y: -3, scale: 1.06 }}
           whileTap={{ scale: 0.95 }}
           transition={{ type: 'spring', stiffness: 400, damping: 22 }}

@@ -1,6 +1,4 @@
-import { useRef } from 'react';
 import { ArrowUp } from 'lucide-react';
-import NetworkCanvas from './NetworkCanvas';
 import SocialLinks from './SocialLinks';
 
 export default function Footer({
@@ -9,14 +7,10 @@ export default function Footer({
   onEmailClick,
   instagramUrl,
   topHref = '#accueil',
-  disclaimer = null,
   showThanks = true,
 }) {
-  const footerRef = useRef(null);
-
   return (
-    <footer className="site-footer" ref={footerRef}>
-      <NetworkCanvas containerRef={footerRef} />
+    <footer className="site-footer">
       <div className="footer-inner">
         <div className="footer-left">
           <SocialLinks
@@ -39,18 +33,16 @@ export default function Footer({
         </div>
 
         <div className="footer-right">
-          <a href={topHref} className="footer-back-top">
+          <a
+            href={topHref}
+            className="footer-back-top"
+            data-tooltip="Remonter tout en haut"
+          >
             <ArrowUp size={16} aria-hidden="true" />
             <span>Revenir au début</span>
           </a>
         </div>
       </div>
-
-      {disclaimer && (
-        <div className="footer-disclaimer">
-          <p>{disclaimer}</p>
-        </div>
-      )}
     </footer>
   );
 }

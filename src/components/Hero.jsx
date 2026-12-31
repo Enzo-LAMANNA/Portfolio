@@ -1,7 +1,5 @@
-import { useRef } from 'react';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
-import NetworkCanvas from './NetworkCanvas';
 import SocialLinks from './SocialLinks';
 
 const containerVariants = {
@@ -22,8 +20,6 @@ const itemVariants = {
 };
 
 export default function Hero({ data, onEmailClick }) {
-  const headerRef = useRef(null);
-
   const rawX = useMotionValue(0);
   const rawY = useMotionValue(0);
   const rotateX = useSpring(rawY, { stiffness: 180, damping: 20 });
@@ -43,9 +39,7 @@ export default function Hero({ data, onEmailClick }) {
   };
 
   return (
-    <header id="accueil" ref={headerRef}>
-      <NetworkCanvas containerRef={headerRef} />
-
+    <header id="accueil">
       <div className="header-container">
         <motion.div
           className="header-text"
@@ -56,6 +50,7 @@ export default function Hero({ data, onEmailClick }) {
           <motion.a
             href={data.latestProject.href}
             className="latest-project-notif"
+            data-tooltip="Voir mes projets"
             variants={itemVariants}
             whileHover={{ y: -3 }}
             whileTap={{ scale: 0.98 }}

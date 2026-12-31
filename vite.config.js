@@ -13,7 +13,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
-        actu: resolve(__dirname, 'ActuZip.html'),
       },
       output: {
         manualChunks: {

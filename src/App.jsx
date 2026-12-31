@@ -4,7 +4,7 @@ import { Check, Mail } from 'lucide-react';
 import { portfolioData } from './data/portfolioData';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import GuideSection from './components/GuideSection';
+import CustomTooltip from './components/CustomTooltip';
 import SectionWrapper from './components/SectionWrapper';
 import AccordionItem from './components/AccordionItem';
 import CompetenceGrid from './components/CompetenceGrid';
@@ -50,9 +50,6 @@ export default function App() {
       <Hero data={hero} onEmailClick={handleHeroEmailClick} />
 
       <main>
-        {/* GUIDE DE BIENVENUE (sans onglet dans la navbar) */}
-        <GuideSection />
-
         {/* À PROPOS */}
         <SectionWrapper id="moi" title={moi.title}>
           <div className="cards">
@@ -154,7 +151,7 @@ export default function App() {
                 type="button"
                 className={`contact-email-pill${copied ? ' is-copied' : ''}${isBlinking ? ' is-blinking' : ''}`}
                 onClick={handleCopyEmail}
-                title="Cliquer pour copier l'adresse e-mail"
+                data-tooltip={copied ? 'Adresse copiée !' : "Cliquer pour copier l'adresse e-mail"}
                 whileHover={{ y: -3, scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >
@@ -178,6 +175,7 @@ export default function App() {
         onEmailClick={handleHeroEmailClick}
         instagramUrl="https://www.instagram.com/intakk_iii/"
       />
+      <CustomTooltip />
     </MotionConfig>
   );
 }

@@ -1,6 +1,6 @@
 import { useId, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowDown, ChevronDown, ChevronRight, Plus } from 'lucide-react';
+import { ArrowDown, ChevronDown, ChevronRight } from 'lucide-react';
 
 function ToggleIcon({ variant, isOpen }) {
   if (variant === 'competence') {
@@ -41,12 +41,24 @@ function ToggleIcon({ variant, isOpen }) {
   }
   return (
     <motion.span
-      className="accordion-icon"
-      animate={{ rotate: isOpen ? 135 : 0 }}
-      transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
+      className="accordion-icon accordion-icon-morph"
+      data-tooltip={isOpen ? 'Replier' : 'Déplier'}
+      animate={{
+        scale: isOpen ? [1, 0.86, 1.06, 1] : [1, 0.9, 1],
+        rotate: isOpen ? 180 : 0,
+      }}
+      transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
       aria-hidden="true"
     >
-      <Plus size={16} strokeWidth={2.4} />
+      <span className="plus-bar plus-bar-h" />
+      <motion.span
+        className="plus-bar plus-bar-v"
+        animate={{
+          scaleY: isOpen ? 0 : 1,
+          opacity: isOpen ? 0 : 1,
+        }}
+        transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+      />
     </motion.span>
   );
 }

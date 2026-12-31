@@ -602,6 +602,6 @@ export const portfolioData = {
   },
   "footer": {
     "thanks": "Merci d'avoir parcouru mon portfolio !",
-    "copy": "© 2026 - Enzo LAMANNA. Tous droits réservés."
+    "copy": "© 2027 - Enzo LAMANNA. Tous droits réservés."
   }
 };
